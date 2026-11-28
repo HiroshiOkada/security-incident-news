@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T07:36:39+09:00",
+ "generated_at": "2026-11-29T07:37:38+09:00",
  "incidents": [
   {
    "id": "2026-11-27-sap-github-source-code-breach",
@@ -298,9 +298,17 @@
      "published": "2026-11-25"
     }
    ],
-   "timeline": [],
+   "timeline": [
+    {
+     "date": "2026-11-28",
+     "note": "米空軍のクラウド基盤「Cloud One」が侵害されたと複数メディアが報道。給与・弾薬追跡・防空レーダーを支える系統を含むとされ、Expresswayの脆弱性CVE-2026-76466との関連は現時点で不明。",
+     "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
+     "publisher": "BleepingComputer",
+     "title": "US Air Force cloud platform reportedly hacked in latest federal breach"
+    }
+   ],
    "created_at": "2026-11-24T07:36:12+09:00",
-   "updated_at": "2026-11-26T07:35:22+09:00"
+   "updated_at": "2026-11-29T07:36:36+09:00"
   },
   {
    "id": "2026-11-24-mcdonalds-japan-data-breach",
@@ -627,10 +635,17 @@
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zeEYxYTdmN19CWFFxckoyRk1pbzMxUG5EeGZpd3lrelE2Z2xFZ0k1VU05UE94eC1MeXQ0cGVyTmFQQldEazVkazhuQnd6dlZ1NVRxZ2R0LURHdw?oc=5",
      "publisher": "TBS NEWS DIG",
      "title": "大阪大学でまた情報漏えい 安否確認システムに登録のメアド約5万2000件 メール配信業者への不正アクセスが原因"
+    },
+    {
+     "date": "2026-11-28",
+     "note": "不正アクセス被害のKARTEで、契約終了後に削除されたはずの顧客データの流出が相次ぎ、人的オペレーションと管理の不備が指摘された。KARTEは12億人分のデータを解析しており、漏えいは止まっていない。",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tcmFTM3pJcUtVS0ZpU0dQNHJUc1pacS1hQnhOQ05TMDV5bnhlSy1tbnJsMFRwNGlwTGNlLWZtX3d2NzdqdnRsemU4VnFjLVV1MTJvVVhObnlSMHlyOTBXUXY2UXlwQ3R5blJWcQ?oc=5",
+     "publisher": "日本経済新聞",
+     "title": "不正アクセス被害のKARTE、12億人分のデータ解析 止まらぬ漏洩"
     }
    ],
    "created_at": "2026-11-21T07:37:12+09:00",
-   "updated_at": "2026-11-28T07:36:21+09:00"
+   "updated_at": "2026-11-29T07:36:45+09:00"
   },
   {
    "id": "2026-11-20-gss-government-breach",
@@ -744,10 +759,17 @@
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSHdRR0xsLUFlcC12Wm9VUXBUWkpLTnlqa25zQTQ3ZDNQZElseWV1a3pHeTNRMF9GYVV4TWVsZDc4akh4SC1WRFNjOW5YY29mSTBMYmM4V2gwQjNrR2dBQ3BOSkM2MUp5cFhTdllrS3N1V21jYURnVlh3UEd5azVzc2ZBWVg2S21WS295YjBmaFRMVHh3Z1JheUhMVk1rcWc?oc=5",
      "publisher": "合同会社ロケットボーイズ",
      "title": "ピーチエア、最大約944万件の個人情報漏えい-プレイド「KARTE」のサイバー攻撃で契約終了後も顧客データが残存"
+    },
+    {
+     "date": "2026-11-28",
+     "note": "不正アクセス被害を受けたKARTEが12億人分のデータを解析していることが分かり、関連する情報漏えいがなお止まらない状況にある。",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tcmFTM3pJcUtVS0ZpU0dQNHJUc1pacS1hQnhOQ05TMDV5bnhlSy1tbnJsMFRwNGlwTGNlLWZtX3d2NzdqdnRsemU4VnFjLVV1MTJvVVhObnlSMHlyOTBXUXY2UXlwQ3R5blJWcQ?oc=5",
+     "publisher": "日本経済新聞",
+     "title": "不正アクセス被害のKARTE、12億人分のデータ解析 止まらぬ漏洩"
     }
    ],
    "created_at": "2026-11-22T07:35:54+09:00",
-   "updated_at": "2026-11-27T07:37:08+09:00"
+   "updated_at": "2026-11-29T07:37:11+09:00"
   },
   {
    "id": "2026-11-20-vmware-vcenter-zero-day-apt",
@@ -820,6 +842,13 @@
      "title": "VMware Updates Patch Critical ESX, vCenter Vulnerabilities"
     },
     {
+     "date": "2026-11-25",
+     "note": "IPAは11月25日、VMware vCenter Serverの深刻な脆弱性が9月から悪用されているとして注意喚起を発表した。",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGbkJNVnlIVGJMZFFSVGt6UndLcHVuUW1RdXlmMzl6bG1LblFpNXBSZTZTeTNIZnZLZWl4ck13aTBBVEhqU1NIZm9IZmx5a0RiS2dGTWZZUk1Sa1l6cGZYa1dLRGJzVUdJ?oc=5",
+     "publisher": "マイナビニュース",
+     "title": "VMware vCenter Serverに深刻な脆弱性、9月から悪用 IPAが注意喚起"
+    },
+    {
      "date": "2026-11-26",
      "note": "ブロードコムは11月26日、vCenterの認証バイパス（CVE-2026-123903）を含む計23件の脆弱性を修正するパッチを公開した。",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc01aN2hBT1I4QUZMaTNBZUFZVHA5cG5lWEYzV1MxMzA5YVhUbTVFd201cXprQXhLTEVlQjc0OVdVeC1VXzdvOG9TN21IT0VKY1c1amphdTVScmcyMjlqbXBySldaZUNUNmF3MWxKeFV0cGFpcHdPdFlzQWkxbjB2VGdoNlNrU2JocVVMaFZKMFU3QjhBUm8xY0k4WVU1bjlDUWlGRHdvN2xKRUxGUmc?oc=5",
@@ -828,7 +857,7 @@
     }
    ],
    "created_at": "2026-11-20T07:35:57+09:00",
-   "updated_at": "2026-11-27T07:37:31+09:00"
+   "updated_at": "2026-11-29T07:37:17+09:00"
   },
   {
    "id": "2026-11-19-nginx-cve-2026-123007",
@@ -1030,10 +1059,17 @@
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSHdRR0xsLUFlcC12Wm9VUXBUWkpLTnlqa25zQTQ3ZDNQZElseWV1a3pHeTNRMF9GYVV4TWVsZDc4akh4SC1WRFNjOW5YY29mSTBMYmM4V2gwQjNrR2dBQ3BOSkM2MUp5cFhTdllrS3N1V21jYURnVlh3UEd5azVzc2ZBWVg2S21WS295YjBmaFRMVHh3Z1JheUhMVk1rcWc?oc=5",
      "publisher": "合同会社ロケットボーイズ",
      "title": "ピーチエア、最大約944万件の個人情報漏えい-プレイド「KARTE」のサイバー攻撃で契約終了後も顧客データが残存"
+    },
+    {
+     "date": "2026-11-28",
+     "note": "MUFGの漏えいに関連するKARTEが12億人分のデータを解析しており、不正アクセスによる漏えいが止まらない状況にあると報じられた。",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tcmFTM3pJcUtVS0ZpU0dQNHJUc1pacS1hQnhOQ05TMDV5bnhlSy1tbnJsMFRwNGlwTGNlLWZtX3d2NzdqdnRsemU4VnFjLVV1MTJvVVhObnlSMHlyOTBXUXY2UXlwQ3R5blJWcQ?oc=5",
+     "publisher": "日本経済新聞",
+     "title": "不正アクセス被害のKARTE、12億人分のデータ解析 止まらぬ漏洩"
     }
    ],
    "created_at": "2026-11-19T00:13:44+09:00",
-   "updated_at": "2026-11-27T07:37:49+09:00"
+   "updated_at": "2026-11-29T07:37:24+09:00"
   },
   {
    "id": "2026-11-18-puppet-enterprise-rce-cve-2026-115731",
