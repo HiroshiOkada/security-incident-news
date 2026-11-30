@@ -1,6 +1,55 @@
 {
- "generated_at": "2026-11-30T07:36:49+09:00",
+ "generated_at": "2026-12-01T07:37:14+09:00",
  "incidents": [
+  {
+   "id": "2026-11-30-iij-mail-breach-310k",
+   "event_date": "2026-11-30",
+   "category": "breach",
+   "region": "jp",
+   "severity": "high",
+   "title": "IIJのISP向けメール基盤に不正アクセス、最大約31万件の認証情報が漏えいか",
+   "lead": "インターネットイニシアティブ（IIJ）が提供するISP向けメール基盤に不正アクセスがあり、最大13事業者の利用者約30万9,342件のメールアドレスとパスワード情報が漏えいした可能性があると発表した。NHKなど複数媒体が報じている。",
+   "cause": "IIJのISP向けメールシステムへの不正アクセス。侵入経路や原因の詳細は現時点で公表されていない。",
+   "impact": "最大13事業者、約30万9,342件のメールアドレス・パスワード情報が漏えいした可能性。IIJは影響を受けた事業者と利用者への通知を進めている。",
+   "ai_angle": "AIの関与は確認されていない。AI時代の実務への示唆として、ISPの共通基盤は多数の事業者・利用者を巻き込むため、認証情報の保存形式と侵害検知の監査を共通基盤単位で強化すべき点が挙げられる。",
+   "tags": [
+    "情報漏えい",
+    "ISP",
+    "メール",
+    "認証情報"
+   ],
+   "keywords": [
+    "IIJ",
+    "インターネットイニシアティブ",
+    "ISP向けメール",
+    "不正アクセス",
+    "309342件"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "IIJのメールサービス 不正アクセスで最大30万件漏えいの可能性",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3cElYeGd0UlZSeTdZT1FOcU1vRVpvcEV5WmhJZjZESVpaMDNESWVlXzhoQi1PbVRjSXp1MThPaWVDSzFZejJxemI0SjZIN01BSmItVXU3a3FYN1BpRW1J?oc=5",
+     "publisher": "NHKニュース",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "IIJ、ISP向けメール基盤で不正アクセス 最大13事業者の309,342件が漏えいの可能性（ビジネス＋IT）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVUFhGcm42Q1Zjc1RrX1pXYVQwTUN1V1EtRl93a2hKSzJVMjBydFFyR1VXQ3QxcXBncGdNRkNRQ2FZa3lEWk5iUlpfdjZOdmo3dC15NmR0b2JuQUl6SDlyLUNrSFFNbl95elBmYkU4OUdLSnpYWDJPaEFRek5ycnc?oc=5",
+     "publisher": "Yahoo!ニュース",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "IIJのISP向けメールシステムに不正アクセス、最大約31万件のメールアドレス・パスワード情報が漏えいした可能性",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wcjVHajVESnZvemlDcW9oQlpXbWVYbko0RmRBVjJIelN5SlhpdUEwZFl2TVFTa2I1aXZDcmpjMU91cTc3R1lVQ1pVVi1FeEFzUTVlSUxBajFSUm5yNkY3RU90SDNPWGM4REg0?oc=5",
+     "publisher": "INTERNET Watch",
+     "published": "2026-11-30"
+    }
+   ],
+   "timeline": [],
+   "created_at": "2026-12-01T07:36:15+09:00",
+   "updated_at": "2026-12-01T07:36:15+09:00"
+  },
   {
    "id": "2026-11-30-lolipop-password-breach",
    "event_date": "2026-11-30",
@@ -920,10 +969,17 @@
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc01aN2hBT1I4QUZMaTNBZUFZVHA5cG5lWEYzV1MxMzA5YVhUbTVFd201cXprQXhLTEVlQjc0OVdVeC1VXzdvOG9TN21IT0VKY1c1amphdTVScmcyMjlqbXBySldaZUNUNmF3MWxKeFV0cGFpcHdPdFlzQWkxbjB2VGdoNlNrU2JocVVMaFZKMFU3QjhBUm8xY0k4WVU1bjlDUWlGRHdvN2xKRUxGUmc?oc=5",
      "publisher": "Field Effect",
      "title": "VMware patches 23 flaws, including another critical vCenter authentication bypass"
+    },
+    {
+     "date": "2026-11-30",
+     "note": "7月公表の脆弱性に修正適用済みのvCenterが、別の認証回避脆弱性を突かれ侵害されていたことが判明。攻撃は公表前の9月初旬に始まったという。",
+     "url": "https://www.itmedia.co.jp/enterprise/articles/2611/27/news036.html",
+     "publisher": "ITmedia エンタープライズ",
+     "title": "7月のパッチ適用済みvCenterが破られた 公表前から悪用された認証回避脆弱性、侵入経路は"
     }
    ],
    "created_at": "2026-11-20T07:35:57+09:00",
-   "updated_at": "2026-11-29T07:37:17+09:00"
+   "updated_at": "2026-12-01T07:36:39+09:00"
   },
   {
    "id": "2026-11-19-nginx-cve-2026-123007",
@@ -999,10 +1055,17 @@
      "url": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
      "publisher": "The Hacker News",
      "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories"
+    },
+    {
+     "date": "2026-11-30",
+     "note": "GMOサイバー攻撃ネットde診断ASMがNGINX2Rootへの対応を公開した。自社サーバーの脆弱性有無を確認できるサービスが提供されている。",
+     "url": "https://scan.netsecurity.ne.jp/article/2026/11/30/56923.html",
+     "publisher": "ScanNetSecurity",
+     "title": "NGINX の重大脆弱性「NGINX2Root」への「GMOサイバー攻撃ネットde診断 ASM」の対応を公開"
     }
    ],
    "created_at": "2026-11-19T07:37:15+09:00",
-   "updated_at": "2026-11-27T07:37:34+09:00"
+   "updated_at": "2026-12-01T07:37:01+09:00"
   },
   {
    "id": "2026-11-18-mufg-data-breach-8-million",
@@ -1459,10 +1522,17 @@
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9UVzFPLUVJUzNNbTJLMnpmYXRqWWZCMGFaT2p1ZUJZUEZvd3U1WXUtMVJENk8zTXU4UW1zdEd4Vnppb1RxblMyNlhzZkpEU0VhdHJJVjFENnNqOWpsX0E?oc=5",
      "publisher": "沖縄タイムス社",
      "title": "楽天証券、米株２３時間取引延期 情報漏えいで顧客に不安広がる"
+    },
+    {
+     "date": "2026-12-01",
+     "note": "楽天証券が公表した情報漏えいの第2報で、口座を開設していない人の情報も漏えいしていたことが分かった。保存していないはずの情報が盗まれる事例も起きており、影響範囲の特定が課題となる。",
+     "url": "https://www.itmedia.co.jp/enterprise/articles/2612/01/news029.html",
+     "publisher": "ITmedia エンタープライズ",
+     "title": "次に届く「漏えいのお知らせ」は本物？ メールのリンクを全て無視すべき理由"
     }
    ],
    "created_at": "2026-11-17T19:38:38+09:00",
-   "updated_at": "2026-11-28T07:36:29+09:00"
+   "updated_at": "2026-12-01T07:37:07+09:00"
   },
   {
    "id": "2026-11-17-jins-data-breach",
