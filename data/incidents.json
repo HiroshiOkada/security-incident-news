@@ -1,6 +1,92 @@
 {
- "generated_at": "2026-12-01T07:37:14+09:00",
+ "generated_at": "2026-12-02T07:41:26+09:00",
  "incidents": [
+  {
+   "id": "2026-12-02-canada-ai-attacks-nexcol-dwp",
+   "event_date": "2026-12-02",
+   "category": "breach",
+   "region": "world",
+   "severity": "high",
+   "title": "カナダ政府、AI攻撃で輸出許可システムが侵害 年金部門でも不正アクセス",
+   "lead": "カナダ政府は12月2日、AI（人工知能）を活用したサイバー攻撃により、輸出許可システム「NEXCOL」が侵害され、年金部門でも不正アクセスを確認したと発表した。攻撃にはAIエージェントが自動で侵入を試みるフレームワークが使われたとみられる。",
+   "cause": "カナダ政府の発表によると、NEXCOLシステムへの侵入にはAI駆動のツールが使われた。英国の年金・就労省（DWP）でも同様のAI攻撃が確認されており、いずれも攻撃用AIフレームワーク（AOF）を悪用した可能性が高い。",
+   "impact": "カナダ政府はNEXCOLを停止し、一部の公共ウェブサイトがオフラインになる可能性があると警告。英国DWPでは年金受給者データへのアクセスが試みられた。被害規模は調査中。",
+   "ai_angle": "AIエージェントが攻撃の自動化に使われた。AIによる攻撃の速度と規模が従来の手動攻撃をはるかに上回るため、防御側もAIによる異常検知と自動対応の導入が急務である。",
+   "tags": [
+    "AI攻撃",
+    "政府機関",
+    "カナダ",
+    "英国"
+   ],
+   "keywords": [
+    "カナダ政府",
+    "NEXCOL",
+    "DWP",
+    "AIエージェント",
+    "AOF",
+    "CISA"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "Canada says AI-driven attack breached its export permit system",
+     "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+     "publisher": "BleepingComputer",
+     "published": "2026-12-02"
+    },
+    {
+     "title": "UK probes suspected AI-powered cyberattack on pensions department",
+     "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+     "publisher": "BleepingComputer",
+     "published": "2026-12-02"
+    }
+   ],
+   "timeline": [],
+   "created_at": "2026-12-02T07:40:48+09:00",
+   "updated_at": "2026-12-02T07:40:48+09:00"
+  },
+  {
+   "id": "2026-12-01-jera-data-breach",
+   "event_date": "2026-12-01",
+   "category": "breach",
+   "region": "jp",
+   "severity": "high",
+   "title": "JERA（日本最大の発電会社）に不正アクセス、データ流出を確認",
+   "lead": "日本最大の発電会社JERAは12月1日、サイバー攻撃によりシステムに不正アクセスを受け、データが流出したと発表した。約400件のレコードが流出し、メールアドレスや取引先情報が含まれる可能性がある。",
+   "cause": "攻撃者はJERAのシステムに不正に侵入し、データを外部に持ち出した。侵入経路は調査中だが、標的型攻撃の可能性がある。",
+   "impact": "流出したデータは約400件で、メールアドレスや取引先情報が含まれる。発電業務への影響はなく、電力供給は継続している。",
+   "ai_angle": "AIの関与は確認されていない。重要インフラ事業者は、AIによる攻撃の高速化を想定し、通常のインシデント対応手順をAI時代に合わせて見直す必要がある。",
+   "tags": [
+    "不正アクセス",
+    "重要インフラ",
+    "JERA",
+    "日本"
+   ],
+   "keywords": [
+    "JERA",
+    "不正アクセス",
+    "データ流出",
+    "重要インフラ"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "Japan's largest power company JERA hacked, operations unaffected",
+     "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+     "publisher": "BleepingComputer",
+     "published": "2026-12-01"
+    },
+    {
+     "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+     "url": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
+     "publisher": "SecurityWeek",
+     "published": "2026-12-01"
+    }
+   ],
+   "timeline": [],
+   "created_at": "2026-12-02T07:40:48+09:00",
+   "updated_at": "2026-12-02T07:40:48+09:00"
+  },
   {
    "id": "2026-11-30-iij-mail-breach-310k",
    "event_date": "2026-11-30",
@@ -134,9 +220,17 @@
      "published": "2026-11-27"
     }
    ],
-   "timeline": [],
+   "timeline": [
+    {
+     "date": "2026-11-28",
+     "note": "SAPのソースコード漏えいが新たに報じられた。英国の年金基金侵害やBoobaランサムウェアと並ぶサイバー事件として伝えられている。",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQYnlLWmpONkNpc2NlSGRUTk85VXZuWmt6UFR3WXA2eGVMbVl6QzN5ZFZBUkdMczkxd2pEdlZBNkZWQkcxZTRVWkJqZXo4WjN3WGFweXZ6VmZPOUt1QXVlYU9SMHVDOTQwckY1TTFsTVA3LXc1VXg4ZnhrUWQ3NldOOFdaVzhHQUZhcVM0SEk3VHdsblpkVTFnczRHS2wxZnVmTzkxU3NJUHpCRXhpMnl3T3Z1R3pLQ05TZWt3Y3BLQ2lkMVViM1BBdFJOMlV2d3RCUGRSNHUwdFdybkp2bTB1a2FWNnVCS2lQeEkxTFh6c2FyX3lqUzJLN1diZw?oc=5",
+     "publisher": "Cybersecurity Insiders",
+     "title": "SAP Source Code Leak, UK Pension Breach, Booba Ransomware"
+    }
+   ],
    "created_at": "2026-11-28T07:35:49+09:00",
-   "updated_at": "2026-11-28T07:35:49+09:00"
+   "updated_at": "2026-12-02T07:40:55+09:00"
   },
   {
    "id": "2026-11-27-switzerland-ai-agent-critical-infrastructure",
@@ -409,7 +503,7 @@
     }
    ],
    "created_at": "2026-11-24T07:36:12+09:00",
-   "updated_at": "2026-11-30T07:36:23+09:00"
+   "updated_at": "2026-12-02T07:40:48+09:00"
   },
   {
    "id": "2026-11-24-mcdonalds-japan-data-breach",
@@ -750,10 +844,17 @@
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjM5NVBvVkxZRHFiX3NfR2FyMkJrUkwxUDdUVlpBelR1YlphY1Y2SmdTWWtCYmdod1A5ZFNKSEM5MVRTbDFWTng5RHZRQWJSMHY4cWtwUDRWZk1ST3N5R2ZGTmpYSkx3bFBFOW00WWJSYmZ3bUpPNVJTYk1GcDI1U244R2Z0X2tremZhaGw4X2Joa2ZMb3pPb0ZuMndpRERUZ2tn?oc=5",
      "publisher": "合同会社ロケットボーイズ",
      "title": "au PAY カード・au PAY スマートローン、3万6,416件の個人情報漏洩を確認 プレイド「KARTE」への不正アクセスで"
+    },
+    {
+     "date": "2026-12-01",
+     "note": "プレイド提供のKARTEへの不正アクセスで、みずほ銀行の一部顧客情報が漏えいしたことが新たに判明。被害企業の拡大が続いている。",
+     "url": "https://scan.netsecurity.ne.jp/article/2026/12/01/56940.html",
+     "publisher": "ScanNetSecurity",
+     "title": "みずほ銀行の一部顧客情報が漏えい ～ プレイド提供の「KARTE」に不正アクセス"
     }
    ],
    "created_at": "2026-11-21T07:37:12+09:00",
-   "updated_at": "2026-11-30T07:36:29+09:00"
+   "updated_at": "2026-12-02T07:41:06+09:00"
   },
   {
    "id": "2026-11-20-gss-government-breach",
@@ -1836,10 +1937,17 @@
      "url": "https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/",
      "publisher": "BleepingComputer",
      "title": "Palo Alto Networks warns of Fragnesia flaw exploited in PAN-OS attacks"
+    },
+    {
+     "date": "2026-12-01",
+     "note": "米CISAは12月1日、Rejetto HFSとTYPO3に影響する脆弱性2件を悪用済み脆弱性カタログ（KEV）に追加し、Check Pointサーバーを標的とする攻撃での活発な悪用を確認したと公表した。",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+     "publisher": "The Hacker News",
+     "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws"
     }
    ],
    "created_at": "2026-11-17T19:35:54+09:00",
-   "updated_at": "2026-11-27T07:38:26+09:00"
+   "updated_at": "2026-12-02T07:41:22+09:00"
   },
   {
    "id": "2026-11-11-apache-http2-cve-2026-119618",
