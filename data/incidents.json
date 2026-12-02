@@ -1,6 +1,51 @@
 {
- "generated_at": "2026-12-02T07:41:26+09:00",
+ "generated_at": "2026-12-03T07:41:25+09:00",
  "incidents": [
+  {
+   "id": "2026-12-03-foxconn-whitearmor-ransomware",
+   "event_date": "2026-12-03",
+   "category": "breach",
+   "region": "world",
+   "severity": "high",
+   "title": "鴻海（Foxconn）がサイバー侵害を確認、攻撃者「WhiteArmor」が1500万ドル要求 アクセンチュアも被害",
+   "lead": "世界最大級の電子機器受託製造大手、鴻海（Foxconn）がサイバー侵害を認めた。攻撃グループ「WhiteArmor」が55GBのデータを窃取したと主張し、1500万ドルの身代金を要求している。同日にはアクセンチュアも別のランサムウェア集団による被害を確認しており、大手製造業・IT企業のサプライチェーンを狙う攻撃が相次いでいる。",
+   "cause": "鴻海は侵害の原因や侵入経路を公表していない。攻撃グループ「WhiteArmor」はランサムウェア（身代金要求型マルウェア）に関連するとみられ、窃取したと主張する55GBのデータを公開すると脅迫している。アクセンチュアの事案も別のランサムウェア集団が犯行を主張しており、両社とも現時点で詳細を明らかにしていない。",
+   "impact": "鴻海はアップルなど大手IT企業の製品を製造するEMS（電子機器の受託製造サービス）最大手で、侵害が長期化すれば顧客企業の生産計画や供給網に影響が及ぶ可能性がある。流出したデータの実体や顧客情報の範囲、アクセンチュア側の被害規模はいずれも不明で、両社は調査を続けている。",
+   "ai_angle": "AIの関与は確認されていない。ただし窃取データの公開を盾に取るランサムウェア交渉では、攻撃側がAIで大量の文書を分類・要約し、脅迫材料を短時間で選別するリスクを想定する必要がある。自社の機密文書がどこにどれだけ存在するかを平時から把握しておくことが、被害拡大の抑止と交渉の前提になる。",
+   "tags": [
+    "ランサムウェア",
+    "サプライチェーン",
+    "製造業",
+    "情報漏えい"
+   ],
+   "keywords": [
+    "Foxconn",
+    "鴻海",
+    "WhiteArmor",
+    "Accenture",
+    "アクセンチュア",
+    "ランサムウェア",
+    "EMS"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "Foxconn confirms security breach after hackers demand $15 million",
+     "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+     "publisher": "BleepingComputer",
+     "published": "2026-12-03"
+    },
+    {
+     "title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
+     "url": "https://therecord.media/accenture-foxconn-ransomware-cyber",
+     "publisher": "The Record",
+     "published": "2026-12-03"
+    }
+   ],
+   "timeline": [],
+   "created_at": "2026-12-03T07:39:20+09:00",
+   "updated_at": "2026-12-03T07:39:20+09:00"
+  },
   {
    "id": "2026-12-02-canada-ai-attacks-nexcol-dwp",
    "event_date": "2026-12-02",
@@ -265,9 +310,17 @@
      "published": "2026-11-27"
     }
    ],
-   "timeline": [],
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "note": "米CISAは、AIエージェントが侵入を自動化する攻撃用フレームワークの悪用が政府機関や重要インフラで相次ぎ、攻撃の速度と規模が増していると警告。直ちに取るべき10の対策を示した。",
+     "url": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news042.html",
+     "publisher": "ITmedia エンタープライズ",
+     "title": "攻撃用AIの悪用相次ぐ CISA「手口は同じ」、直ちに取るべき10の対策"
+    }
+   ],
    "created_at": "2026-11-28T07:35:49+09:00",
-   "updated_at": "2026-11-28T07:35:49+09:00"
+   "updated_at": "2026-12-03T07:39:44+09:00"
   },
   {
    "id": "2026-11-26-mext-breach-160k",
@@ -1630,10 +1683,17 @@
      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/01/news029.html",
      "publisher": "ITmedia エンタープライズ",
      "title": "次に届く「漏えいのお知らせ」は本物？ メールのリンクを全て無視すべき理由"
+    },
+    {
+     "date": "2026-12-02",
+     "note": "楽天証券の情報漏えいを受け、顧客離れが加速。一部の競合証券では口座移管額が約6倍に増加したと報じられた。",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fTlJZb3pkMmNoSkszZ2ZMNld3MjJZdmF1U1JvZHpNZTRxdVBvNXVwcmlVc3lqWDJCdmJ5VjZCQlFUOVdqR0hfdWNBX085c1pSelJoOU5CWFdvYTM4ZTY2OGw5elQtaTA?oc=5",
+     "publisher": "朝日新聞",
+     "title": "情報漏洩の楽天証券で顧客離れ 移管額が6倍弱に増えたライバル社も"
     }
    ],
    "created_at": "2026-11-17T19:38:38+09:00",
-   "updated_at": "2026-12-01T07:37:07+09:00"
+   "updated_at": "2026-12-03T07:41:17+09:00"
   },
   {
    "id": "2026-11-17-jins-data-breach",
