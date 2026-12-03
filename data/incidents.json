@@ -1,6 +1,51 @@
 {
- "generated_at": "2026-12-03T07:41:25+09:00",
+ "generated_at": "2026-12-04T07:40:52+09:00",
  "incidents": [
+  {
+   "id": "2026-12-04-linux-cve-2026-139281",
+   "event_date": "2026-12-04",
+   "category": "vulnerability",
+   "region": "world",
+   "severity": "critical",
+   "title": "Linuxカーネルに21年前由来の重大脆弱性、IPv6でファイアウォール回避 CVE-2026-139281",
+   "lead": "LinuxカーネルのNetfilter接続追跡に、約21年前にさかのぼる重大な脆弱性CVE-2026-139281が判明した。細工したIPv6パケットでステートフルファイアウォールの規則を回避し、本来遮断されるべきサービスに到達できる。Red HatはCVSS 9.1と評価しており、認証は不要とされる。",
+   "cause": "原因はLinuxカーネルのNetfilter接続追跡（conntrack）におけるIPv6パケット処理の不備。リモートから認証不要で、特別に細工したIPv6トラフィックを送るだけで、状態監視型ファイアウォールが許可していない通信を通過させられる。脆弱性は約21年前のコードに由来するとされ、Red Hatは深刻度を10段階中9.1と評価している。",
+   "impact": "Linuxはサーバー、クラウド基盤、ネットワーク機器など広範に使われており、ファイアウォールで内部サービスを守っている環境では境界防御が破られる恐れがある。影響範囲や悪用の確認状況は現時点で不明。修正適用とIPv6通信の監視、境界防御の多層化が急務となる。",
+   "ai_angle": "AIの関与は確認されていない。ただし、AIを使った自動スキャンや脆弱性探索が進むと、この種の「認証不要で境界を越える」欠陥は短時間で狙われる可能性があるため、公開情報だけでなく自組織のIPv6露出状況を継続的に棚卸しする運用が重要になる。",
+   "tags": [
+    "脆弱性",
+    "Linux",
+    "ネットワーク",
+    "ファイアウォール"
+   ],
+   "keywords": [
+    "CVE-2026-139281",
+    "Linux kernel",
+    "Netfilter",
+    "conntrack",
+    "IPv6",
+    "firewall bypass",
+    "Red Hat"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+     "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+     "publisher": "BleepingComputer",
+     "published": "2026-12-04"
+    },
+    {
+     "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+     "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+     "publisher": "The Hacker News",
+     "published": "2026-12-04"
+    }
+   ],
+   "timeline": [],
+   "created_at": "2026-12-04T07:39:32+09:00",
+   "updated_at": "2026-12-04T07:39:32+09:00"
+  },
   {
    "id": "2026-12-03-foxconn-whitearmor-ransomware",
    "event_date": "2026-12-03",
@@ -42,9 +87,24 @@
      "published": "2026-12-03"
     }
    ],
-   "timeline": [],
+   "timeline": [
+    {
+     "date": "2026-12-03",
+     "note": "アクセンチュアは、INCランサムウェア集団の窃取主張に対し、被害は1顧客向けサービス提供環境に限定されると説明。INCは35GBのデータ窃取を主張している。",
+     "url": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
+     "publisher": "SecurityWeek",
+     "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims"
+    },
+    {
+     "date": "2026-12-04",
+     "note": "鴻海はサーバーへのハッキングを確認。WhiteArmorは採用情報や従業員記録を窃取したと主張しており、1500万ドルの身代金要求が続いている。",
+     "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+     "publisher": "SecurityWeek",
+     "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt"
+    }
+   ],
    "created_at": "2026-12-03T07:39:20+09:00",
-   "updated_at": "2026-12-03T07:39:20+09:00"
+   "updated_at": "2026-12-04T07:39:37+09:00"
   },
   {
    "id": "2026-12-02-canada-ai-attacks-nexcol-dwp",
