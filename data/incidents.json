@@ -1,6 +1,68 @@
 {
- "generated_at": "2026-12-05T07:37:01+09:00",
+ "generated_at": "2026-12-06T07:37:06+09:00",
  "incidents": [
+  {
+   "id": "2026-12-05-109-cinemas-breach",
+   "event_date": "2026-12-05",
+   "category": "breach",
+   "region": "jp",
+   "severity": "high",
+   "title": "「109シネマズ」不正アクセスで全館休館、新たに約170万件の個人情報流出の可能性",
+   "lead": "東急レクリエーションは、映画館「109シネマズ」の公式ウェブサイトへの不正アクセスにより、新たに約170万件の個人情報が流出した可能性があると明らかにした。全国19か所の劇場は12月8日と9日を全館休館とし、チケット販売も停止している。会員情報の漏えいと興行の停止が同時に起きた事例で、現時点で復旧の見通しは示されていない。",
+   "cause": "同社公式ウェブサイトへの不正アクセス。侵入経路や侵入されたサーバの詳細、攻撃者の特定状況は公表されていない。会員情報を保持するシステムとチケット販売システムの関係も明らかにされておらず、なぜ販売停止・休館にまで至ったのかは不明とみられる。",
+   "impact": "新たに約170万件の個人情報が流出した可能性があるとされ、先行して判明していた分と合わせた被害総額・件数の全容は明らかになっていない。全国19か所の劇場が12月8日・9日の2日間、全館休館となり、オンラインを含むチケット販売も停止。窓口販売も見合わせている。",
+   "ai_angle": "AIの関与は確認されていない。示唆としては、会員データベースと予約・販売系システムが同一基盤に載っている構成では、情報漏えいの被害が業務停止まで連鎖するため、侵害時に「どの系を止めれば被害を最小化できるか」の切り分け手順を平時のインシデント演習で検証しておくべき点が挙げられる。",
+   "tags": [
+    "不正アクセス",
+    "個人情報漏えい",
+    "サービス停止",
+    "国内企業"
+   ],
+   "keywords": [
+    "109シネマズ",
+    "東急レクリエーション",
+    "不正アクセス",
+    "個人情報漏えい",
+    "全館休館",
+    "チケット販売停止"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "「１０９シネマズ」全国１９か所が休館へ…不正アクセスで新たに個人情報１７０万件漏えい可能性（読売新聞オンライン）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ER09uTDQ5TjlNY0QzYXZaYndxaVpiOGpKd01MZUt4ME5TSzJrZnFDNk0yTVJPdGlHblRUQWFqZVBacGVZZ2lVRkFOajJyX2lQTFBLYUNzT3FiMC11LVltN09YVnlnUElMTm5aQW9BaVR6a3RBR2FvMjkxNWxmdWc?oc=5",
+     "publisher": "Yahoo!ニュース",
+     "published": "2026-12-05"
+    },
+    {
+     "title": "109シネマズ 8日、9日は全館休業 約170万件の個人情報 新たに漏洩した可能性",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fTTc4Mk9Gejh6ckllSUVsZ3I0Ry1TMFE5UDZMdVJXaHk2SkZXOTlGam83OGI4eEJCUV9QcDJCVFplbkJ2ZmtOTGxPSHA4NUpUdm80djY2OUtwWkFVdVE4WGRzWHJtX3RtYWpIVjJYT3R6dw?oc=5",
+     "publisher": "テレ朝NEWS",
+     "published": "2026-12-05"
+    },
+    {
+     "title": "109シネマズ、全劇場の休館を12月9日まで延長 不正アクセスで情報漏えいの可能性判明、チケット販売も見合わせ",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBza2R2Z1Rmc3J0cTRta0MwbExBOEUwVER4YWVOYmJSNE1GLXNFdVdDNWI5ZUE5N2VCY2lhd3hKQXVHY1JaelM3Qno3VnlaUG9ZUzlHZWpyS1lvOUxNU3c?oc=5",
+     "publisher": "福井新聞社",
+     "published": "2026-12-05"
+    },
+    {
+     "title": "109シネマズ 不正アクセス影響で8、9日は全劇場を休館 会員情報約170万件漏えいの可能性も報告（スポニチアネックス）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BeGI2WTZNNm9kb2Nya0FJT2I0VlI3NE5ibG1YOXhhMUZNanNXRDYtZHNBeWJGT2FPdERFSjVpNFcteVV5eTg1VmZTeW5NcEZOS0tXNmRDMTV0WkE3U1lveFlVZ0dVdzVhcVVxajhUcUhPOE5YUHhCY2ZhenZ5dGc?oc=5",
+     "publisher": "Yahoo!ニュース",
+     "published": "2026-12-05"
+    },
+    {
+     "title": "「109シネマズ」で個人情報流出か - チケット販売にも影響",
+     "url": "https://www.security-next.com/193709",
+     "publisher": "Security NEXT",
+     "published": "2026-12-03"
+    }
+   ],
+   "timeline": [],
+   "created_at": "2026-12-06T07:35:41+09:00",
+   "updated_at": "2026-12-06T07:35:41+09:00"
+  },
   {
    "id": "2026-12-04-woolworths-data-breach",
    "event_date": "2026-12-04",
@@ -83,6 +145,58 @@
    "timeline": [],
    "created_at": "2026-12-04T07:39:32+09:00",
    "updated_at": "2026-12-04T07:39:32+09:00"
+  },
+  {
+   "id": "2026-12-04-doordash-ai-powered-breach",
+   "event_date": "2026-12-04",
+   "category": "breach",
+   "region": "world",
+   "severity": "high",
+   "title": "DoorDash、自動化されたAIツールを使った攻撃で顧客情報が流出",
+   "lead": "米フードデリバリー大手のDoorDashは、自動化されたAIツールを用いたサイバー攻撃を受け、顧客情報が窃取されたと公表した。同社は影響を受けた利用者への通知を開始しており、攻撃者はAIで侵入作業の一部を自動化したとみられる。大手プラットフォームがAI主導の攻撃で侵害された事例として、同業他社にも波及する可能性がある。",
+   "cause": "攻撃者は自動化されたAIツールを悪用して同社システムへの不正アクセスに成功したとされる。悪用された具体的な脆弱性や侵入経路、AIツールの実体は公表されていない。米FBIも同種の自律型AIフレームワークによる政府・重要インフラへの攻撃を警告しており、一連の活動と関連するかは不明。",
+   "impact": "顧客情報が窃取されたが、対象者数や漏えいした情報の項目は明らかにされていない（不明）。同社は影響を受けた利用者への通知を進めている。決済情報が含まれるかどうかも現時点では不明で、二次被害の範囲は確定していない。",
+   "ai_angle": "AIが攻撃側で実利用された事例である。示唆としては、認証試行や偵察、エラー探索といった「人間の速度では目立つが自動化されると埋もれる」振る舞いを検知軸に据え、同一IP・同一挙動パターンの反復を機械的に相関分析する監視設計へ寄せる必要がある点が挙げられる。",
+   "tags": [
+    "AI攻撃",
+    "データ侵害",
+    "海外大手",
+    "自動化"
+   ],
+   "keywords": [
+    "DoorDash",
+    "automated AI tools",
+    "AI-powered cyberattack",
+    "FBI",
+    "自律型AI",
+    "データ侵害"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+     "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+     "publisher": "BleepingComputer",
+     "published": "2026-12-04"
+    },
+    {
+     "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+     "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+     "publisher": "The Hacker News",
+     "published": "2026-12-06"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-05",
+     "note": "DoorDash clarified that stolen data includes names, phone numbers, and addresses, but not full bank account details, payment card numbers, or passwords.",
+     "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
+     "publisher": "The Record",
+     "title": "DoorDash says AI tools used to steal user data"
+    }
+   ],
+   "created_at": "2026-12-06T07:35:41+09:00",
+   "updated_at": "2026-12-06T07:37:06+09:00"
   },
   {
    "id": "2026-12-04-jetbrains-teamcity-cve-2026-136858",
@@ -599,10 +713,17 @@
      "url": "https://scan.netsecurity.ne.jp/article/2026/11/30/56930.html",
      "publisher": "ScanNetSecurity",
      "title": "京王電鉄にランサムウェア攻撃、マイナンバーやクレジットカード情報を含む個人情報が漏えいした可能性"
+    },
+    {
+     "date": "2026-12-04",
+     "note": "京王電鉄はランサムウェア被害などを受け、通期業績予想を下方修正した。営業収益を30億円、営業利益を20億円引き下げ、京王プレッソインの宿泊収入にも影響した。",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSG84eHpCc3p3OXk0bVZHZEpUaUxVU19ackwtOTc2dlQtQzZJU0tJeV9aN2V6VklpUU55SG1OdVlkNEd3Rjk3ZG9UZXRrZjl0OVpXMFBtaEFrS25KWmVmZi04a2JZcGtOYnRHSWFUZEExYkNKbmJUMmdLOFFHZjZwaHZHOEc2bDdBLTVabktiTWJwV1lSSGNmUXQxbldoRTlvVWc?oc=5",
+     "publisher": "合同会社ロケットボーイズ",
+     "title": "京王電鉄、ランサムウェア被害などで通期業績予想を下方修正 営業収益30億円・営業利益20億円減、京王プレッソインの宿泊収入に影響|セキュリティニュースのセキュリティ対策Lab"
     }
    ],
    "created_at": "2026-11-25T07:37:37+09:00",
-   "updated_at": "2026-12-05T07:36:46+09:00"
+   "updated_at": "2026-12-06T07:36:13+09:00"
   },
   {
    "id": "2026-11-24-cisco-expressway-cve-2026-76466",
@@ -1060,10 +1181,17 @@
      "url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56945.html",
      "publisher": "ScanNetSecurity",
      "title": "エポスカード利用者の個人情報が漏えい ～ 丸井グループが利用するマーケティング支援ツール「KARTE」に不正アクセス"
+    },
+    {
+     "date": "2026-12-05",
+     "note": "ZOZOは、取引先3324社の情報漏えいを公表。うち1506社は振込先の口座情報も含まれる。",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IVkhJbzl3VDBTREVTRG5SanR4MTNJS2pmc0t3bVZjalkxSlAyeUduQ1FHNW51Nm5NUXZFcmxxMWFPZFRRS3I2UEM0UTAwTnZCZ2c?oc=5",
+     "publisher": "CNET Japan",
+     "title": "ZOZO、取引先3324社の情報漏えい 1506社は振込先の口座情報も"
     }
    ],
    "created_at": "2026-11-21T07:37:12+09:00",
-   "updated_at": "2026-12-05T07:36:54+09:00"
+   "updated_at": "2026-12-06T07:36:22+09:00"
   },
   {
    "id": "2026-11-20-gss-government-breach",
@@ -1853,10 +1981,17 @@
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fTlJZb3pkMmNoSkszZ2ZMNld3MjJZdmF1U1JvZHpNZTRxdVBvNXVwcmlVc3lqWDJCdmJ5VjZCQlFUOVdqR0hfdWNBX085c1pSelJoOU5CWFdvYTM4ZTY2OGw5elQtaTA?oc=5",
      "publisher": "朝日新聞",
      "title": "情報漏洩の楽天証券で顧客離れ 移管額が6倍弱に増えたライバル社も"
+    },
+    {
+     "date": "2026-12-05",
+     "note": "楽天証券は情報漏えいの原因を「ステージ環境の脆弱性」と「申請の不備」と公表し、利用者への補償についても検討を始めた。",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPUTVTVlN4TzROQmZaUVFZR2hTazhXVlZCN2g5bjdrdk0tRk42MjNRR2hxV21QeDFlQUs4ZXh4ei12Y2FMbUN4TklKT0MwRTNrak5Rc0pPeVNsNUp4VmhtcGNNT1FQLURTTHJqNXo0d9IBaEFVX3lxTFBGT191SlNpSVF6Y0wtLURoeDRiemE0aG1WaDg3eHVmTXlMRXlCeHZIOC10d3otbEVyeXppcUZzcWxzeEJIVE5EcUJTaml2UmoyNG02YzBhM0s3QTZTRDJEeEQtRndTQUx5?oc=5",
+     "publisher": "ITmedia",
+     "title": "楽天証券の情報漏えい、原因は「ステージ環境の脆弱性」と「申請の不備」 補償についても検討へ - ITmedia Mobile"
     }
    ],
    "created_at": "2026-11-17T19:38:38+09:00",
-   "updated_at": "2026-12-03T07:41:17+09:00"
+   "updated_at": "2026-12-06T07:36:33+09:00"
   },
   {
    "id": "2026-11-17-jins-data-breach",
