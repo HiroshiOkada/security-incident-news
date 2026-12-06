@@ -1,6 +1,44 @@
 {
- "generated_at": "2026-12-06T07:37:06+09:00",
+ "generated_at": "2026-12-07T07:37:08+09:00",
  "incidents": [
+  {
+   "id": "2026-12-06-arara-82m-breach",
+   "event_date": "2026-12-06",
+   "category": "breach",
+   "region": "jp",
+   "severity": "critical",
+   "title": "アララ、不正アクセスで個人情報8203万件の漏えい確定 国内最大級の規模",
+   "lead": "アララは不正アクセスを受け、個人情報の漏えい件数が8203万件で確定したと日本経済新聞が報じた。単一企業による漏えいとしては国内でも最大級の規模となる。漏えいした情報の種類や原因、二次被害の有無などは明らかにされておらず、同社は影響範囲の特定と再発防止策の検討を急いでいるとみられる。",
+   "cause": "外部から不正アクセスを受け、システムが侵害された。侵入経路や悪用された脆弱性、内部不正の有無など技術的な詳細は現時点で公表されていない。同社はフォレンジック調査を進め、原因の特定を急いでいるとみられる。",
+   "impact": "8203万件の個人情報が漏えいした可能性がある。氏名やメールアドレス、住所などの連絡先情報が含まれるとみられるが、詳細は不明。大規模な漏えいだけに、フィッシング詐欺やなりすまし、標的型攻撃への悪用が懸念される。事業への影響や顧客への補償の有無も明らかにされていない。",
+   "ai_angle": "AIの関与は確認されていない。ただし、8203万件規模の漏えいデータは、AIによる詐欺文面の生成や標的型メールの自動化に悪用され得る。漏えい情報を照合した上での偽の本人確認連絡など、AIを組み込んだ二次攻撃への備えとして、顧客向けの注意喚起と不審な連絡の監視を強化すべき局面となる。",
+   "tags": [
+    "情報漏えい",
+    "不正アクセス",
+    "アララ",
+    "大規模漏えい"
+   ],
+   "keywords": [
+    "アララ",
+    "Arara",
+    "8203万件",
+    "個人情報漏えい",
+    "不正アクセス",
+    "日本経済新聞"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "アララ、個人情報漏洩が8203万件で確定 不正アクセス受け",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pZWg5S2VYZHBQMHN6YXE5OGNhcDRlV3NwUFdIZzF5UGV0U3Jyb2VzTFctM0VEM21iTDUtdmZwWnJacUg0VUVfX2xJUGtuVGNpMk5tclROTTJ4TjZnVEx1MWhHMkx6dGpJZWFRcQ?oc=5",
+     "publisher": "日本経済新聞",
+     "published": "2026-12-06"
+    }
+   ],
+   "timeline": [],
+   "created_at": "2026-12-07T07:35:31+09:00",
+   "updated_at": "2026-12-07T07:35:31+09:00"
+  },
   {
    "id": "2026-12-05-109-cinemas-breach",
    "event_date": "2026-12-05",
@@ -59,9 +97,17 @@
      "published": "2026-12-03"
     }
    ],
-   "timeline": [],
+   "timeline": [
+    {
+     "date": "2026-12-06",
+     "note": "109シネマズは不正アクセスの影響で12月7日も一部上映を除き全国で休業し、8日・9日も全館休業、再開時期は未定となっている。",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4c3NMTTROaDAyS1A1TEEtMjdmTTBCbjlmYlpNUHlxM1hJTVRMOUJtZVd2dW9scUZoZ1A5d0FISHlvN1g4U05ZT0dBaFM5TWRJZVNKbU9lNFl6dmlYUTl0NVQyZVhCeV8wdmdVMHd2X28xUk9GeTRYcDV1cjhCXzQ?oc=5",
+     "publisher": "Yahoo!ニュース",
+     "title": "109シネマズ 不正アクセス影響で7日は一部の上映のぞき全国の映画館休業 8日･9日も全館休業 会員情報約170万件漏えいか 再開時期未定（TBS NEWS DIG Powered by JNN）"
+    }
+   ],
    "created_at": "2026-12-06T07:35:41+09:00",
-   "updated_at": "2026-12-06T07:35:41+09:00"
+   "updated_at": "2026-12-07T07:35:35+09:00"
   },
   {
    "id": "2026-12-04-woolworths-data-breach",
@@ -1188,10 +1234,17 @@
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IVkhJbzl3VDBTREVTRG5SanR4MTNJS2pmc0t3bVZjalkxSlAyeUduQ1FHNW51Nm5NUXZFcmxxMWFPZFRRS3I2UEM0UTAwTnZCZ2c?oc=5",
      "publisher": "CNET Japan",
      "title": "ZOZO、取引先3324社の情報漏えい 1506社は振込先の口座情報も"
+    },
+    {
+     "date": "2026-12-07",
+     "note": "KARTEへの不正アクセスで、マツダが顧客の番号最大11万4446件が漏えいした可能性を発表。被害企業の拡大が続いている。",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91a19ybGU0blVDYzMxS1VjOG10YWhQNU9yRlphY1Y5WVktei1yTDRTYy1mV1QyWnV5SG92cWlDS19NZjZOWmlNZEVnaW03dHQxVk9hVVpzel9WdGlqd2FPSnEza0NmUVFnZC1Gb21pM2xQa3Nic09fWERudWFQX0E?oc=5",
+     "publisher": "Yahoo!ニュース",
+     "title": "マツダ、委託先サービス「KARTE」に不正アクセス…顧客の番号が最大11万4446件漏えいの可能性（レスポンス）"
     }
    ],
    "created_at": "2026-11-21T07:37:12+09:00",
-   "updated_at": "2026-12-06T07:36:22+09:00"
+   "updated_at": "2026-12-07T07:36:42+09:00"
   },
   {
    "id": "2026-11-20-gss-government-breach",
@@ -1319,10 +1372,24 @@
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjM5NVBvVkxZRHFiX3NfR2FyMkJrUkwxUDdUVlpBelR1YlphY1Y2SmdTWWtCYmdod1A5ZFNKSEM5MVRTbDFWTng5RHZRQWJSMHY4cWtwUDRWZk1ST3N5R2ZGTmpYSkx3bFBFOW00WWJSYmZ3bUpPNVJTYk1GcDI1U244R2Z0X2tremZhaGw4X2Joa2ZMb3pPb0ZuMndpRERUZ2tn?oc=5",
      "publisher": "合同会社ロケットボーイズ",
      "title": "au PAY カード・au PAY スマートローン、3万6,416件の個人情報漏洩を確認 プレイド「KARTE」への不正アクセスで"
+    },
+    {
+     "date": "2026-12-06",
+     "note": "KARTEへの不正アクセスは1社から2200社の顧客情報流出に波及したと報じられ、外部連携経由のリスクが指摘されている。",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8xT0UzN1k3TTZQcHJ1clB0MVFWNDgyUjRibzkxNS1GbEVHaFFwUno2LThxQl83RXhpZ09STDlEem5KV19HTFNLc0J0dFhSM3U5UnJR?oc=5",
+     "publisher": "東京新聞",
+     "title": "1社への不正アクセスから2200社の顧客情報が流出…プレイド「KARTE」にみる外部連携のリスク"
+    },
+    {
+     "date": "2026-12-07",
+     "note": "マツダは、委託先サービス「KARTE」への不正アクセスにより、顧客番号が最大11万4446件漏えいした可能性があると公表した。",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91a19ybGU0blVDYzMxS1VjOG10YWhQNU9yRlphY1Y5WVktei1yTDRTYy1mV1QyWnV5SG92cWlDS19NZjZOWmlNZEVnaW03dHQxVk9hVVpzel9WdGlqd2FPSnEza0NmUVFnZC1Gb21pM2xQa3Nic09fWERudWFQX0E?oc=5",
+     "publisher": "Yahoo!ニュース",
+     "title": "マツダ、委託先サービス「KARTE」に不正アクセス…顧客の番号が最大11万4446件漏えいの可能性（レスポンス）"
     }
    ],
    "created_at": "2026-11-22T07:35:54+09:00",
-   "updated_at": "2026-11-30T07:36:32+09:00"
+   "updated_at": "2026-12-07T07:36:45+09:00"
   },
   {
    "id": "2026-11-20-vmware-vcenter-zero-day-apt",
@@ -1647,10 +1714,17 @@
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjM5NVBvVkxZRHFiX3NfR2FyMkJrUkwxUDdUVlpBelR1YlphY1Y2SmdTWWtCYmdod1A5ZFNKSEM5MVRTbDFWTng5RHZRQWJSMHY4cWtwUDRWZk1ST3N5R2ZGTmpYSkx3bFBFOW00WWJSYmZ3bUpPNVJTYk1GcDI1U244R2Z0X2tremZhaGw4X2Joa2ZMb3pPb0ZuMndpRERUZ2tn?oc=5",
      "publisher": "合同会社ロケットボーイズ",
      "title": "au PAY カード・au PAY スマートローン、3万6,416件の個人情報漏洩を確認 プレイド「KARTE」への不正アクセスで"
+    },
+    {
+     "date": "2026-12-07",
+     "note": "KARTEへの不正アクセスによる情報漏えいが拡大し、マツダでも顧客の番号が最大11万4446件漏えいした可能性があると発表された。",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91a19ybGU0blVDYzMxS1VjOG10YWhQNU9yRlphY1Y5WVktei1yTDRTYy1mV1QyWnV5SG92cWlDS19NZjZOWmlNZEVnaW03dHQxVk9hVVpzel9WdGlqd2FPSnEza0NmUVFnZC1Gb21pM2xQa3Nic09fWERudWFQX0E?oc=5",
+     "publisher": "Yahoo!ニュース",
+     "title": "マツダ、委託先サービス「KARTE」に不正アクセス…顧客の番号が最大11万4446件漏えいの可能性（レスポンス）"
     }
    ],
    "created_at": "2026-11-19T00:13:44+09:00",
-   "updated_at": "2026-11-30T07:36:40+09:00"
+   "updated_at": "2026-12-07T07:36:58+09:00"
   },
   {
    "id": "2026-11-18-puppet-enterprise-rce-cve-2026-115731",
