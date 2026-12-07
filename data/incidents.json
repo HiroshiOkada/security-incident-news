@@ -1,6 +1,122 @@
 {
- "generated_at": "2026-12-07T07:37:08+09:00",
+ "generated_at": "2026-12-08T07:37:35+09:00",
  "incidents": [
+  {
+   "id": "2026-12-07-exchange-cve-2026-145693",
+   "event_date": "2026-12-07",
+   "category": "vulnerability",
+   "region": "world",
+   "severity": "critical",
+   "title": "Microsoft Exchange Serverに修正未提供のゼロデイ脆弱性CVE-2026-145693、OWAで悪用確認",
+   "lead": "マイクロソフトは、オンプレミスのExchange Serverに修正プログラム未提供のゼロデイ脆弱性「CVE-2026-145693」を公表した。Outlook Web Access（OWA）上で細工したメールを開くと不正なJavaScriptが実行され、未認証の攻撃者が他人のメール閲覧や代理送信を行える。実際の攻撃での悪用が確認され、米CISAは既知の悪用脆弱性（KEV）に追加した。",
+   "cause": "OWAのウェブメール画面におけるクロスサイトスクリプティング（XSS、Webページに不正なスクリプトを埋め込む攻撃）で、細工したメールを開いた閲覧者のセッション内で悪意あるJavaScriptが動く。これにより未認証の攻撃者が受信者のメールを読んだり、本人になりすまして送信したりできる。修正パッチは未提供で、現時点では緩和策の適用が求められている。",
+   "impact": "影響はオンプレミスのExchange ServerをOWAで利用する組織全般に及ぶ。悪用は実際の攻撃で確認済みで、CISAが政府機関に緩和を指示するKEVカタログに追加した。被害組織の数や規模は現時点で不明。メール基盤は認証情報や機密情報の集積点であり、侵害されれば二次的な情報漏えいやなりすましに発展しうる。",
+   "ai_angle": "AIの関与は確認されていない。OWA上のXSSは正規のWebメール操作に紛れるため、AIによる異常検知では「送信元・送信時刻・宛先の急変」など振る舞いのベースライン逸脱を監視する運用が有効になる。",
+   "tags": [
+    "Microsoft",
+    "Exchange Server",
+    "ゼロデイ",
+    "XSS"
+   ],
+   "keywords": [
+    "CVE-2026-145693",
+    "Exchange Server",
+    "Outlook Web Access",
+    "OWA",
+    "Microsoft",
+    "CISA KEV",
+    "zero-day",
+    "XSS"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+     "publisher": "BleepingComputer",
+     "published": "2026-12-07"
+    },
+    {
+     "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+     "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+     "publisher": "SecurityWeek",
+     "published": "2026-12-07"
+    },
+    {
+     "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+     "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+     "publisher": "The Hacker News",
+     "published": "2026-12-07"
+    },
+    {
+     "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+     "publisher": "CISA Advisories",
+     "published": "2026-12-07"
+    },
+    {
+     "title": "「Exchange Server」にゼロデイ脆弱性 - 修正プログラムを準備",
+     "url": "https://www.security-next.com/193839",
+     "publisher": "Security NEXT",
+     "published": "2026-12-07"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-08",
+     "note": "修正パッチは未提供のまま、マイクロソフトは悪用確認を受け緊急緩和策の再適用を呼びかけ、緩和策のブロックが残るサーバーは要確認とされる。",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmUmxWT25lbmNGc0ljVXFUSVlTTV9ocVoxbFhLd1pKRmdfZ0xQbUZlQ2dmNklqWlpPVEpsSVlpbC1NcXA0cXVBU0RGeENvRUNGSUlOdEg1MlF6VW9JLUxZZlAtblcyOHZEcm5kaVpVTDlUN3c?oc=5",
+     "publisher": "innovaTopia",
+     "title": "Exchange Serverに修正のない脆弱性、OWAで悪用 緩和策のブロックが残るサーバーは要確認"
+    }
+   ],
+   "created_at": "2026-12-08T07:36:13+09:00",
+   "updated_at": "2026-12-08T07:37:33+09:00"
+  },
+  {
+   "id": "2026-12-07-lg-energy-cyberattack",
+   "event_date": "2026-12-07",
+   "category": "breach",
+   "region": "world",
+   "severity": "high",
+   "title": "LGエナジーソリューションにサイバー攻撃、全拠点で生産停止 一部再開へ",
+   "lead": "韓国の電池大手LGエナジーソリューションは、週末にサイバー攻撃を検知し、予防措置として世界各地の全工場で生産を一時停止した。現在は一部工場で生産を段階的に再開している。電気自動車（EV）向け電池の主要サプライヤーであり、攻撃の手口や被害範囲の詳細は明らかにされていない。",
+   "cause": "攻撃の侵入経路や手口は公表されていない。同社は週末にサイバー攻撃を検知したとしており、原因の特定と影響調査を進めているとみられる。ランサムウェアかどうかも現時点では不明。",
+   "impact": "世界各地の全生産拠点が一時停止し、一部で段階的に再開した。EV向け電池の主要サプライヤーであるため、自動車メーカーの生産計画への波及が懸念される。流出した情報の有無や規模は不明。",
+   "ai_angle": "AIの関与は確認されていない。OT（制御系）とITを分離していても全拠点一斉停止のような判断が生じるため、AIによるログ相関で「平常時と異なる停止・再接続の順序」を早期に捉える監視設計が実務上の要点になる。",
+   "tags": [
+    "LG Energy Solution",
+    "電池",
+    "生産停止",
+    "サイバー攻撃"
+   ],
+   "keywords": [
+    "LG Energy Solution",
+    "LG에너지솔루션",
+    "battery",
+    "EV",
+    "production halt",
+    "サイバー攻撃"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "LG Energy Solution cyberattack disrupts global production",
+     "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+     "publisher": "BleepingComputer",
+     "published": "2026-12-08"
+    },
+    {
+     "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
+     "url": "https://therecord.media/lg-energy-cyberattack-factories",
+     "publisher": "The Record",
+     "published": "2026-12-07"
+    }
+   ],
+   "timeline": [],
+   "created_at": "2026-12-08T07:36:13+09:00",
+   "updated_at": "2026-12-08T07:36:13+09:00"
+  },
   {
    "id": "2026-12-06-arara-82m-breach",
    "event_date": "2026-12-06",
@@ -143,9 +259,17 @@
      "published": "2026-12-04"
     }
    ],
-   "timeline": [],
+   "timeline": [
+    {
+     "date": "2026-12-07",
+     "note": "Woolworthsから流出した約1000万人分の顧客個人情報がダークウェブ上で販売されていることが明らかになった。最大1400万人とされる被害規模の一部が確認された形だ。",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbk1ieG9fVG5FWXcyVFdseFlKUkJ4YlYtRktvejMteVdQaTRieEkwbV9KNExyaVFQSk9HZjdlRHVoakdCSDR2aUFkd3QzTDJNczBKeGJCRklfUWNvTUhaM196aWxfQU1GcHEtSzFlZVRvVk1RVTVJMnB4OXkwWTI0Sk5Ma2dCMG1yMzBPRlh0TndncFJIMzBhRHVRamFXOWpsZXN0ZWhFRWlhd2prY0dVWG01SjRTT3J6c1Q0U1JKd0N1TzZf?oc=5",
+     "publisher": "The Guardian",
+     "title": "Hacked personal data of 10m Woolworths customers offered for sale on dark web"
+    }
+   ],
    "created_at": "2026-12-05T07:36:34+09:00",
-   "updated_at": "2026-12-05T07:36:34+09:00"
+   "updated_at": "2026-12-08T07:36:23+09:00"
   },
   {
    "id": "2026-12-04-linux-cve-2026-139281",
@@ -239,10 +363,17 @@
      "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
      "publisher": "The Record",
      "title": "DoorDash says AI tools used to steal user data"
+    },
+    {
+     "date": "2026-12-07",
+     "note": "Have I Been Pwnedに、DoorDashの侵害から得られたとされる2億7400万件のメールアドレスが登録された。被害規模が従来の想定より大幅に大きいとみられる。",
+     "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+     "publisher": "BleepingComputer",
+     "title": "DoorDash hack allegedly exposed 274 million email addresses"
     }
    ],
    "created_at": "2026-12-06T07:35:41+09:00",
-   "updated_at": "2026-12-06T07:37:06+09:00"
+   "updated_at": "2026-12-08T07:36:46+09:00"
   },
   {
    "id": "2026-12-04-jetbrains-teamcity-cve-2026-136858",
@@ -2062,10 +2193,24 @@
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPUTVTVlN4TzROQmZaUVFZR2hTazhXVlZCN2g5bjdrdk0tRk42MjNRR2hxV21QeDFlQUs4ZXh4ei12Y2FMbUN4TklKT0MwRTNrak5Rc0pPeVNsNUp4VmhtcGNNT1FQLURTTHJqNXo0d9IBaEFVX3lxTFBGT191SlNpSVF6Y0wtLURoeDRiemE0aG1WaDg3eHVmTXlMRXlCeHZIOC10d3otbEVyeXppcUZzcWxzeEJIVE5EcUJTaml2UmoyNG02YzBhM0s3QTZTRDJEeEQtRndTQUx5?oc=5",
      "publisher": "ITmedia",
      "title": "楽天証券の情報漏えい、原因は「ステージ環境の脆弱性」と「申請の不備」 補償についても検討へ - ITmedia Mobile"
+    },
+    {
+     "date": "2026-12-07",
+     "note": "ダークウェブへの情報漏えい報道について、楽天は「現時点で関連性は確認されていない」とコメントした。",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHZDhqQ21LWE95LUI2a3hRdlg4aWU4Q2dLOGRQczhVWGszcF92ZlY4NmtzSVE3TW1VXzJKd0xjTldlWm1CaW5VcnNtRHVfNmVCWjlvNnl6RElHbG9yTFlDVkRxRHhlTzg?oc=5",
+     "publisher": "ケータイ Watch",
+     "title": "楽天、ダークウェブへの情報漏えい報道に「現時点で関連性は確認されていない」"
+    },
+    {
+     "date": "2026-12-08",
+     "note": "楽天証券は第3報で、不正アクセスの原因をWAFの設定不備とデータの管理不備と公表した。",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DV2JLY2s2U1BzckdDS085eHYwYW4ycE1jVFN6dkszeDY3TFY1Z3F6WG1iRHo3NGpKZ0pzZ1U1eE5PSTF0UXBkSjFOVDNIT2NfWHZzZmRBUU1xWEY3LUlWb2RIb3dLbjVoZUlOdXJ0UVJOTE1YRXc?oc=5",
+     "publisher": "INTERNET Watch",
+     "title": "楽天証券、不正アクセスの原因はWAFの設定不備とデータの管理不備。第3報発表の記事に注目が集まる【アクセスランキング】"
     }
    ],
    "created_at": "2026-11-17T19:38:38+09:00",
-   "updated_at": "2026-12-06T07:36:33+09:00"
+   "updated_at": "2026-12-08T07:37:23+09:00"
   },
   {
    "id": "2026-11-17-jins-data-breach",
