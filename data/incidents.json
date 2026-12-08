@@ -1,6 +1,44 @@
 {
- "generated_at": "2026-12-08T07:37:35+09:00",
+ "generated_at": "2026-12-09T07:37:55+09:00",
  "incidents": [
+  {
+   "id": "2026-12-09-australia-post-breach-5-million",
+   "event_date": "2026-12-09",
+   "category": "breach",
+   "region": "world",
+   "severity": "high",
+   "title": "豪Australia Postで約500万人分の情報流出、給与・退職基金名も 従業員の被害が顧客より深刻",
+   "lead": "オーストラリア郵便公社（Australia Post）で大規模なデータ侵害が発生し、現旧従業員と顧客を合わせ約500万人分の情報が流出したと報じられた。盗まれたデータには給与情報や退職年金基金（スーパーアニュエーション）の名称が含まれ、顧客より従業員側の被害が深刻だとされる。",
+   "cause": "侵害の原因や侵入経路は現時点で公表されていない。報道で確認されているのは、同社が保持する現旧従業員および顧客の情報が外部に持ち出されたという事実で、攻撃者の特定や手口の詳細は明らかにされていない。",
+   "impact": "影響規模は約500万人。流出した情報には従業員の給与情報や退職年金基金の名称が含まれ、顧客側より従業員側の被害が大きいと報じられている。流出した顧客データの種類や件数の内訳、業務・配送事業への影響は不明。同社は顧客に対し、身に覚えのないメールやSMS（ショートメッセージ）に注意するよう呼びかけている。",
+   "ai_angle": "AIの関与は確認されていない。AI時代の実務への示唆としては、給与・人事系のデータはAPIや参照権限の設定不備から一括で持ち出されやすく、侵害時に「顧客データより従業員データが多く抜かれる」逆転が起きるため、従業員向けシステムのアクセス権限と出力ログを顧客系と同水準で監査すべき点が挙げられる。",
+   "tags": [
+    "情報漏えい",
+    "海外",
+    "重要インフラ",
+    "従業員情報"
+   ],
+   "keywords": [
+    "Australia Post",
+    "オーストラリア郵便公社",
+    "500万人",
+    "給与情報",
+    "スーパーアニュエーション",
+    "data breach"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
+     "url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
+     "publisher": "The Record",
+     "published": "2026-12-09"
+    }
+   ],
+   "timeline": [],
+   "created_at": "2026-12-09T07:35:52+09:00",
+   "updated_at": "2026-12-09T07:35:52+09:00"
+  },
   {
    "id": "2026-12-07-exchange-cve-2026-145693",
    "event_date": "2026-12-07",
@@ -220,10 +258,17 @@
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4c3NMTTROaDAyS1A1TEEtMjdmTTBCbjlmYlpNUHlxM1hJTVRMOUJtZVd2dW9scUZoZ1A5d0FISHlvN1g4U05ZT0dBaFM5TWRJZVNKbU9lNFl6dmlYUTl0NVQyZVhCeV8wdmdVMHd2X28xUk9GeTRYcDV1cjhCXzQ?oc=5",
      "publisher": "Yahoo!ニュース",
      "title": "109シネマズ 不正アクセス影響で7日は一部の上映のぞき全国の映画館休業 8日･9日も全館休業 会員情報約170万件漏えいか 再開時期未定（TBS NEWS DIG Powered by JNN）"
+    },
+    {
+     "date": "2026-12-08",
+     "note": "109シネマズは、不正アクセスに伴うサービス停止を受け、各種サービスの有効期限を延長すると発表した。全館休館が続く中での利用者向けの措置となる。",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pSEdxUkNaT095UVlacVpsOWR1YUNHcVgwdGw1Y3lwTzUwWHJ1aDFFSkZlazBxQUFrUGdacFUyd0YxYTMyOWYyTTBocnowYkZtTWk3LWVybkZQcEtZaDNfbk5OS24zWFhLd0lITkVrUk9qSEFGempQakJSTnZlWnM?oc=5",
+     "publisher": "Yahoo!ニュース",
+     "title": "109シネマズ、各種サービスの有効期限を延長へ 不正アクセスによるサービス停止受け（アスキー）"
     }
    ],
    "created_at": "2026-12-06T07:35:41+09:00",
-   "updated_at": "2026-12-07T07:35:35+09:00"
+   "updated_at": "2026-12-09T07:36:41+09:00"
   },
   {
    "id": "2026-12-04-woolworths-data-breach",
@@ -266,10 +311,17 @@
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbk1ieG9fVG5FWXcyVFdseFlKUkJ4YlYtRktvejMteVdQaTRieEkwbV9KNExyaVFQSk9HZjdlRHVoakdCSDR2aUFkd3QzTDJNczBKeGJCRklfUWNvTUhaM196aWxfQU1GcHEtSzFlZVRvVk1RVTVJMnB4OXkwWTI0Sk5Ma2dCMG1yMzBPRlh0TndncFJIMzBhRHVRamFXOWpsZXN0ZWhFRWlhd2prY0dVWG01SjRTT3J6c1Q0U1JKd0N1TzZf?oc=5",
      "publisher": "The Guardian",
      "title": "Hacked personal data of 10m Woolworths customers offered for sale on dark web"
+    },
+    {
+     "date": "2026-12-08",
+     "note": "Woolworthsは新たなセキュリティ侵害を受け、12月8日にウェブサイトとオンラインショッピングを停止した。新規侵害の詳細は明らかにされていない。",
+     "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+     "publisher": "BleepingComputer",
+     "title": "Woolworths shuts down website, online shopping after new breach"
     }
    ],
    "created_at": "2026-12-05T07:36:34+09:00",
-   "updated_at": "2026-12-08T07:36:23+09:00"
+   "updated_at": "2026-12-09T07:36:43+09:00"
   },
   {
    "id": "2026-12-04-linux-cve-2026-139281",
@@ -370,10 +422,17 @@
      "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
      "publisher": "BleepingComputer",
      "title": "DoorDash hack allegedly exposed 274 million email addresses"
+    },
+    {
+     "date": "2026-12-08",
+     "note": "複数報道で、流出したメールアドレスは約2億7400万件、住所は2億7300万人分に上ることが確認された。被害規模は当初想定を大幅に超えており、影響範囲の全容解明が続いている。",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUVRBdEdtNFlGenVMaGhyQm1FX3BTd0RBZXpQR2dfaTF5UE9zZ2dacEhBa2JQRDg3WHlRU0ZST0tLWGdZWEI4d0Z3cVN4cjFuNjBSS0I2cEdYaW5uV2tpeDUwajgxNDRNZHA5d0MxSm00cWRyWkM2VGhRaFlZMGhWdWtxQ3BDVGRPRmtTYTZHTFUxY3Zsbm5Td9IBngFBVV95cUxPZkZuZk5ud2g3cDlMTjRfWEdTZWo2ZEJuUzF6Qk4tWXpUVElKMjNHOEh2d0Y2YjN6eC1pYlR1QXZtT2Y4aklkSG5JeUc5NUQwQ2Q4NWktOWhSN1RrMEpmUkkxMGxEVUJlTGxPd2xTS3VYcENvQXU5RlJfMTVGeTZLVUhucm0zeFZxUEdlNjFBNGRKMkZ4VVZCb1RNTVRHZw?oc=5",
+     "publisher": "SecurityWeek",
+     "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach"
     }
    ],
    "created_at": "2026-12-06T07:35:41+09:00",
-   "updated_at": "2026-12-08T07:36:46+09:00"
+   "updated_at": "2026-12-09T07:36:58+09:00"
   },
   {
    "id": "2026-12-04-jetbrains-teamcity-cve-2026-136858",
@@ -1705,10 +1764,17 @@
      "url": "https://scan.netsecurity.ne.jp/article/2026/11/30/56923.html",
      "publisher": "ScanNetSecurity",
      "title": "NGINX の重大脆弱性「NGINX2Root」への「GMOサイバー攻撃ネットde診断 ASM」の対応を公開"
+    },
+    {
+     "date": "2026-12-08",
+     "note": "シーメンスは産業用エッジ製品「Industrial Edge」に対するnginx2root（CVE-2026-123007など5件）の影響を評価中で、修正版を準備するとともに、未修正製品向けの緩和策を推奨している。",
+     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
+     "publisher": "CISA Advisories",
+     "title": "Siemens Industrial Edge"
     }
    ],
    "created_at": "2026-11-19T07:37:15+09:00",
-   "updated_at": "2026-12-01T07:37:01+09:00"
+   "updated_at": "2026-12-09T07:37:34+09:00"
   },
   {
    "id": "2026-11-18-mufg-data-breach-8-million",
@@ -2040,10 +2106,24 @@
      "url": "https://www.itmedia.co.jp/enterprise/articles/2611/19/news055.html",
      "publisher": "ITmedia エンタープライズ",
      "title": "認証なしでリモートコード実行の恐れ、Javaに脆弱性「Java4Shell」 JiraやJenkinsで攻撃実証の報告も"
+    },
+    {
+     "date": "2026-12-08",
+     "note": "シーメンスは12月8日、Java4ShellについてIndustrial Edge Managementへの影響を評価中と公表し、脆弱性に露出する条件を示した。",
+     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+     "publisher": "CISA Advisories",
+     "title": "Siemens Industrial Edge Management Pro/Virtual"
+    },
+    {
+     "date": "2026-12-08",
+     "note": "シュナイダー・エレクトリックも同日、Oracle Java SEやOpenJDKベースの一部製品がJava4Shellの影響を受けると認識していると明らかにした。",
+     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+     "publisher": "CISA Advisories",
+     "title": "Schneider Electric Oracle Java SE and OpenJDK"
     }
    ],
    "created_at": "2026-11-18T07:36:50+09:00",
-   "updated_at": "2026-11-24T07:38:05+09:00"
+   "updated_at": "2026-12-09T07:37:49+09:00"
   },
   {
    "id": "2026-11-17-rakuten-securities-breach",
