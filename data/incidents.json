@@ -1,6 +1,85 @@
 {
- "generated_at": "2026-12-09T07:37:55+09:00",
+ "generated_at": "2026-12-10T07:38:22+09:00",
  "incidents": [
+  {
+   "id": "2026-12-09-nemesiis-cve-2026-142748",
+   "event_date": "2026-12-09",
+   "category": "vulnerability",
+   "region": "world",
+   "severity": "critical",
+   "title": "Microsoft IIS/ASP.NETに最大級のゼロクリックRCE「NemesIIS」、公開数時間で悪用開始",
+   "lead": "MicrosoftのWebサーバー「IIS」と旧世代の「ASP.NET」に、認証不要で任意コード実行につながる重大な脆弱性「NemesIIS（CVE-2026-142748、CVSS 9.8）」が判明した。細工したHTTPリクエスト1回で成立するゼロクリック型で、公開から数時間で悪用が観測され、米CISAのKEVカタログや英NCSCの警告にも掲載されている。",
+   "cause": "原因は、IIS上で動作するクラシックASP.NET（.NET Framework）の入力処理の不備。認証を経ずに細工したHTTPリクエストを送るだけでサーバー上のコードを実行できる。公開直後からスキャンと悪用が始まり、PoCも出回ったとされ、ランサムウェア攻撃への転用も報告されている。",
+   "impact": "影響はIIS上に構築されたExchange、RD Web Access、社内Webアプリなど多岐にわたり、侵害されればサーバー権限の奪取や内部ネットワークへの横展開につながる。具体的な被害組織数・件数は本稿時点で不明。12月のMicrosoft月例更新は記録的な1329件に達し、対応負荷が現場に集中している。",
+   "ai_angle": "AIの関与は確認されていない。ただし公開から数時間で悪用が始まる速度は、AIによる脆弱性解析・エクスプロイト生成の自動化を前提とすると、月次パッチサイクルでは追いつかない。IIS/ASP.NETのような外部公開資産は、ベンダー公開と同時に緊急適用できる体制（配信の自動化、暫定的な遮断ルールの即時投入）を平時から用意すべきだ。",
+   "tags": [
+    "Microsoft",
+    "脆弱性",
+    "RCE",
+    "悪用確認"
+   ],
+   "keywords": [
+    "NemesIIS",
+    "CVE-2026-142748",
+    "IIS",
+    "ASP.NET",
+    "Microsoft",
+    "CISA KEV",
+    "NCSC",
+    "ゼロクリック"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+     "publisher": "BleepingComputer",
+     "published": "2026-12-09"
+    },
+    {
+     "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+     "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+     "publisher": "The Hacker News",
+     "published": "2026-12-09"
+    },
+    {
+     "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
+     "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+     "publisher": "SecurityWeek",
+     "published": "2026-12-09"
+    },
+    {
+     "title": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
+     "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
+     "publisher": "The Record",
+     "published": "2026-12-10"
+    },
+    {
+     "title": "Attackers pounce on critical Microsoft vulnerability within hours of disclosure",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdnBNNXNza3ZMYzd4MEVSOXl4ZlhaM0lZcEROWDNlSGV1MHpkNzBqVFFJUXBvWUQtazVKUk1EVEgxYUJ0V0dpN0o3UDhqb1pLSzZ1SlhVNmUxd3pWbHZYT3JXdmVyaEd2czlzSjlPNzQwOFdYSDF5dGkzYURqSFRHVWlpVGM0LXN5dFhxdHFiWGhQbThBYWRlQU00RElHWkh1S0NpWVNoMDZyUQ?oc=5",
+     "publisher": "Cybersecurity Dive",
+     "published": "2026-12-10"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-10",
+     "note": "PoCコードが公開され、ランサムウェア攻撃への悪用が確認された。",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaE1IdkQ3WURNU3ROSkxtblUtRXZoTU5zWlgzZlVsb19KNkRtSlJNY2Q2N2xwN1d6QTZaTVdMaDM1V1RCOW1JVnp3bGZ1R2lXT1hnOXE1cjVMT1VDWmFyY2tDOGxxZU5LakU3VEJrbWJEMjJPcTR4TEFOaFNyRjBaTGF3SGRpTkdGTUt2cEQ1RmZPZ1ZKVGpyVnNQc0lqdjF0UHlaZkZwc1RoUjg?oc=5",
+     "publisher": "合同会社ロケットボーイズ",
+     "title": "Microsoftの重大脆弱性「NemesIIS（CVE-2026-142748）」がサイバー攻撃で悪用、CVSS 9.8 PoCも公開、ランサムウェア攻撃に悪用|セキュリティニュースのセキュリティ対策Lab"
+    },
+    {
+     "date": "2026-12-10",
+     "note": "BBCが企業に対しシステムのパッチ適用を呼びかけた。",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jRk9VYXQydXZjVHRsNWxlaFhwSGdrSlVwWGxrazZCZFpycFk0ZmFSM2ZkNG1KSUFWak5xdUF0S29oaDlhUnFGZ3FhVUFyc25xZHRlb2htc19halk?oc=5",
+     "publisher": "BBC",
+     "title": "Businesses told to patch systems over vulnerability in Microsoft software"
+    }
+   ],
+   "created_at": "2026-12-10T07:36:52+09:00",
+   "updated_at": "2026-12-10T07:38:22+09:00"
+  },
   {
    "id": "2026-12-09-australia-post-breach-5-million",
    "event_date": "2026-12-09",
@@ -35,9 +114,17 @@
      "published": "2026-12-09"
     }
    ],
-   "timeline": [],
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "note": "豪Australia Postのデータ侵害は影響人数が530万人に上ると報じられ、流出したのは個人・連絡先・雇用情報で、銀行口座やクレジットカード情報は含まれないという。",
+     "url": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
+     "publisher": "SecurityWeek",
+     "title": "Australia Post Data Breach Impacts 5.3 Million People"
+    }
+   ],
    "created_at": "2026-12-09T07:35:52+09:00",
-   "updated_at": "2026-12-09T07:35:52+09:00"
+   "updated_at": "2026-12-10T07:36:55+09:00"
   },
   {
    "id": "2026-12-07-exchange-cve-2026-145693",
@@ -620,9 +707,17 @@
      "published": "2026-12-01"
     }
    ],
-   "timeline": [],
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "note": "JERAへの不正アクセスで、発電所設備に関する情報なども漏えいしたことが明らかになった。流出情報はメールアドレスや取引先情報に限らない可能性がある。",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wajV5TXlFaHZQdXJLcmttZHVZTy14YTdZR01VWFFsR05fdDM5RVMzcjlaNzhwUnI0QS01WWkwWWdQYS03cnFESUZGakswbzVuVWNTZkpqZjljVVRDZElR?oc=5",
+     "publisher": "NHKニュース",
+     "title": "火力発電大手JERA 不正アクセスで発電所設備の情報など漏えい"
+    }
+   ],
    "created_at": "2026-12-02T07:40:48+09:00",
-   "updated_at": "2026-12-02T07:40:48+09:00"
+   "updated_at": "2026-12-10T07:37:19+09:00"
   },
   {
    "id": "2026-11-30-iij-mail-breach-310k",
@@ -2120,10 +2215,17 @@
      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
      "publisher": "CISA Advisories",
      "title": "Schneider Electric Oracle Java SE and OpenJDK"
+    },
+    {
+     "date": "2026-12-08",
+     "note": "CISAはSiemensのDesigo CCとSiveillance Controlに関するCSAFアドバイザリを公開した。Java4Shell（CVE-2026-114938）ではOpenJDKが11月17日に修正版を公開している。",
+     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+     "publisher": "CISA Advisories",
+     "title": "Siemens Desigo CC, Siveillance Control"
     }
    ],
    "created_at": "2026-11-18T07:36:50+09:00",
-   "updated_at": "2026-12-09T07:37:49+09:00"
+   "updated_at": "2026-12-10T07:37:48+09:00"
   },
   {
    "id": "2026-11-17-rakuten-securities-breach",
