@@ -1,6 +1,153 @@
 {
- "generated_at": "2026-12-10T07:38:22+09:00",
+ "generated_at": "2026-12-11T07:42:11+09:00",
  "incidents": [
+  {
+   "id": "2026-12-11-fortinet-fortimanager-cve-2026-147577",
+   "event_date": "2026-12-11",
+   "category": "vulnerability",
+   "region": "world",
+   "severity": "critical",
+   "title": "Fortinet FortiManagerに認証バイパスの重大脆弱性、悪用確認",
+   "lead": "Fortinetは11日、統合管理ツール「FortiManager」および「FortiAnalyzer」に認証バイパスの脆弱性（CVE-2026-147577、CVSS 9.6）が存在し、実際に悪用されていると警告した。攻撃者は認証なしで管理インターフェースにアクセスし、任意のコードを実行できる可能性がある。",
+   "cause": "FortiManagerおよびFortiAnalyzerの管理インターフェースにおける認証バイパスの脆弱性。細工したHTTP/HTTPSリクエストを送信することで、認証を回避して管理者権限を取得できる。CVSSスコアは9.6と極めて深刻で、リモートから認証不要で攻撃が可能。",
+   "impact": "FortiManagerは複数のFortiGateファイアウォールを一元管理する製品であり、本脆弱性を悪用されると、管理下にあるすべてのネットワーク機器の設定変更や監視データの窃取が可能になる。世界中の企業・政府機関で広く利用されており、影響範囲は極めて大きい。Fortinetは緊急のパッチ適用を呼びかけている。",
+   "ai_angle": "AIの関与は確認されていない。ただし、本脆弱性は管理インターフェースへの認証バイパスであり、AIによる自動探索ツールを使えば、攻撃者は脆弱なデバイスを短時間で大量に発見・悪用できる。AI時代の実務では、管理インターフェースへのアクセス制御を多層化し、AIによる異常なアクセスパターンの検知を組み合わせることで、ゼロデイ悪用のリスクを低減すべきである。",
+   "tags": [
+    "脆弱性",
+    "認証バイパス",
+    "Fortinet",
+    "FortiManager"
+   ],
+   "keywords": [
+    "Fortinet",
+    "FortiManager",
+    "FortiAnalyzer",
+    "CVE-2026-147577",
+    "認証バイパス"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+     "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+     "publisher": "The Hacker News",
+     "published": "2026-12-11"
+    },
+    {
+     "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+     "publisher": "BleepingComputer",
+     "published": "2026-12-11"
+    },
+    {
+     "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
+     "url": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
+     "publisher": "SecurityWeek",
+     "published": "2026-12-10"
+    }
+   ],
+   "timeline": [],
+   "created_at": "2026-12-11T07:38:07+09:00",
+   "updated_at": "2026-12-11T07:38:07+09:00"
+  },
+  {
+   "id": "2026-12-11-zenshinkyo-breach-8000",
+   "event_date": "2026-12-11",
+   "category": "breach",
+   "region": "jp",
+   "severity": "high",
+   "title": "全銀協システムに不正アクセス、約8000人分の借り入れ情報が流出か",
+   "lead": "全国銀行協会（全銀協）の運営組織が不正アクセスを受け、約8000人分のローンの借り入れ情報などが流出した可能性があることが明らかになった。全銀協は11日午後に記者会見を開き、詳細を説明する予定。",
+   "cause": "全銀協のシステムに対する不正アクセスにより、外部からサーバーに侵入された。具体的な侵入経路や手法は調査中だが、借り入れ情報を含むデータベースが閲覧された可能性があるとみられる。",
+   "impact": "約8000人分の借り入れ情報（氏名、借入額、返済状況など）が流出した可能性がある。金融機関の信用情報に関わる極めてセンシティブなデータであり、二次被害（なりすまし融資や詐欺）のリスクが懸念される。現時点で不正利用の報告はないが、全銀協は該当者への個別連絡を準備している。",
+   "ai_angle": "AIの関与は確認されていない。ただし、金融機関のシステムではAIによる不正アクセス検知や異常行動分析が導入されつつある。今回の事例は、AIによる防御が不十分なレガシーシステムのリスクを浮き彫りにしており、AI時代の実務では、従来の境界防御に加えて、AIを用いた行動ベースの異常検知を早期に導入する必要がある。",
+   "tags": [
+    "不正アクセス",
+    "情報漏えい",
+    "金融",
+    "全銀協"
+   ],
+   "keywords": [
+    "全銀協",
+    "全国銀行協会",
+    "不正アクセス",
+    "借り入れ情報",
+    "情報漏えい"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "【速報】全銀協の運営組織に不正アクセス 約8000人分の借り入れ情報など漏えいの恐れ",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tbHg2Tlg1dnFURFJRR0VsbllYeG1PdzVaTFpacFUtR21Ja2xTcEVldHpNN0hiY1F4amNyX1FlNE9RN0RIR2g5ME5QbHNwM1lHUm5DMS1IMU9XT256Q19lVFNzbFpDaEpwcG5vUk15bVFmdw?oc=5",
+     "publisher": "テレ朝NEWS",
+     "published": "2026-12-11"
+    },
+    {
+     "title": "全銀協システムに不正アクセス 約8000人分のローンの借り入れ情報が漏えいか 11日午後に記者会見へ",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1aDFZYVNTdkJkbzBsZEtzSUFZWk9ZalJsOEpSVDhXZDFxT2syWk9WcDdkOG9mUDdwUEZiU1hXUi1HLWFDcjRJcHlFWTMtMV9OZ3BsUkViT19FVzRnbkM1VmhlSEotZWdwT2hVcUpyZGxEY1BH?oc=5",
+     "publisher": "TBS NEWS DIG",
+     "published": "2026-12-11"
+    },
+    {
+     "title": "全銀協、借り入れ情報流出か 不正アクセス、8千人分（共同通信）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wR0RxMjN5WkwtV2RXRmtyX3dOemNzVmlvX1JCVXljSm02QzZnVkN2c1ppT1E4Y3p5WkprSV9jY3FhWkk4dTQ4UlpPR21heWw3dkhjdmlLSXlqX01HV0FEVGdCSEVOcFFjbGk1Tmdqa1EyM1R1bTJ0SlpNcFVjOFE?oc=5",
+     "publisher": "Yahoo!ニュース",
+     "published": "2026-12-10"
+    }
+   ],
+   "timeline": [],
+   "created_at": "2026-12-11T07:38:07+09:00",
+   "updated_at": "2026-12-11T07:38:07+09:00"
+  },
+  {
+   "id": "2026-12-11-rakuten-securities-breach-1-6m",
+   "event_date": "2026-12-11",
+   "category": "breach",
+   "region": "jp",
+   "severity": "high",
+   "title": "楽天証券の外部委託先に不正アクセス、顧客情報最大163万件が漏えい",
+   "lead": "楽天証券は11日、顧客情報管理システム「KARTE」を提供する外部委託先が不正アクセスを受け、最大で約163万2000件の顧客情報が流出した可能性があると発表した。流出した情報には年齢や性別などが含まれるが、口座番号やパスワードは含まれていないとしている。",
+   "cause": "楽天証券が顧客分析などに利用していた「KARTE」のシステムが不正アクセスを受けた。KARTEは顧客の行動データを収集・分析するSaaS型のマーケティングプラットフォームであり、攻撃者は同システムに保存されていた楽天証券の顧客情報にアクセスしたとみられる。",
+   "impact": "最大で約163万2000件の顧客情報（氏名、年齢、性別、取引履歴の一部など）が流出した可能性がある。金融商品の取引情報が含まれるため、標的型の投資詐欺やフィッシングに悪用されるリスクがある。楽天証券は該当する顧客に順次連絡し、経過を報告する方針。",
+   "ai_angle": "AIの関与は確認されていない。ただし、本件は外部のSaaSベンダー経由での情報漏えいであり、AI時代のサプライチェーンリスク管理の重要性を示している。企業は自社だけでなく、委託先のセキュリティ対策やAIツールの利用状況を定期的に監査し、データアクセス権限を最小化する仕組みを導入すべきである。",
+   "tags": [
+    "不正アクセス",
+    "情報漏えい",
+    "金融",
+    "楽天証券"
+   ],
+   "keywords": [
+    "楽天証券",
+    "KARTE",
+    "不正アクセス",
+    "情報漏えい",
+    "外部委託先"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "楽天証券 KARTE不正アクセスで156万件余の情報漏えいの可能性",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5Mm40MHFNY1hQU29lUnI4YXo0dWV0RW90cE1NV1E3WWtOUWNrREVXeXNTZU0yOXRQYURUUjRmRjlFZi1ZSTFrRmtTUVVmQVdmcUpQalZ3Ym5Fa1o4VjVn?oc=5",
+     "publisher": "NHKニュース",
+     "published": "2026-12-11"
+    },
+    {
+     "title": "楽天証券の外部委託先へ不正アクセス、顧客情報最大計１６３万２０００件漏えい（読売新聞オンライン）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93Y1ZELUJBSWI1aC12czl3SVl3VkhZS1U5RzgzQkM1c2w2djlvMmd2NTFTeDU4dmVDOUlEOGpVZXI0X3JqM2d5X1hUUDhYbDhBTDhXVXNPOXhzQzFyYVV5dGdWQUJrNUp4WVJWeXlBaGswVG1iVU1MRlhfYWdVVnM?oc=5",
+     "publisher": "Yahoo!ニュース",
+     "published": "2026-12-11"
+    },
+    {
+     "title": "楽天証券、KARTE不正アクセスで顧客情報156万件漏洩 年齢・性別など",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yMmYwMXVjQU94bEhLU3FKNTJBcS1tMEZBR1lsMHExdGhlQ1k5SW03cURBNnh2YWxiVDhWWGt0eGZtS04zaHotRVdLWnNrWEJUUV9oTDJHMWVmMkJWdjRjeGIxcXo2ZVFPMVdCRw?oc=5",
+     "publisher": "日本経済新聞",
+     "published": "2026-12-10"
+    }
+   ],
+   "timeline": [],
+   "created_at": "2026-12-11T07:38:07+09:00",
+   "updated_at": "2026-12-11T07:38:07+09:00"
+  },
   {
    "id": "2026-12-09-nemesiis-cve-2026-142748",
    "event_date": "2026-12-09",
@@ -75,10 +222,31 @@
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jRk9VYXQydXZjVHRsNWxlaFhwSGdrSlVwWGxrazZCZFpycFk0ZmFSM2ZkNG1KSUFWak5xdUF0S29oaDlhUnFGZ3FhVUFyc25xZHRlb2htc19halk?oc=5",
      "publisher": "BBC",
      "title": "Businesses told to patch systems over vulnerability in Microsoft software"
+    },
+    {
+     "date": "2026-12-10",
+     "note": "CISAが組織に対し、本脆弱性の即時パッチ適用を強く勧告するアラートを発出した。",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+     "publisher": "CISA Advisories",
+     "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching"
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Microsoftが緊急の帯域外セキュリティ更新プログラムをリリースし、本脆弱性のパッチを公開した。",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+     "publisher": "BleepingComputer",
+     "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks"
+    },
+    {
+     "date": "2026-12-11",
+     "note": "攻撃が拡大し、2,200以上のサーバー、2,000以上の組織に影響が及んでいることが判明した。",
+     "url": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
+     "publisher": "SecurityWeek",
+     "title": "Exploitation of NemesIIS .NET Framework Flaw Surges"
     }
    ],
    "created_at": "2026-12-10T07:36:52+09:00",
-   "updated_at": "2026-12-10T07:38:22+09:00"
+   "updated_at": "2026-12-11T07:38:29+09:00"
   },
   {
    "id": "2026-12-09-australia-post-breach-5-million",
@@ -352,10 +520,17 @@
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pSEdxUkNaT095UVlacVpsOWR1YUNHcVgwdGw1Y3lwTzUwWHJ1aDFFSkZlazBxQUFrUGdacFUyd0YxYTMyOWYyTTBocnowYkZtTWk3LWVybkZQcEtZaDNfbk5OS24zWFhLd0lITkVrUk9qSEFGempQakJSTnZlWnM?oc=5",
      "publisher": "Yahoo!ニュース",
      "title": "109シネマズ、各種サービスの有効期限を延長へ 不正アクセスによるサービス停止受け（アスキー）"
+    },
+    {
+     "date": "2026-12-10",
+     "note": "109シネマズは第3報を発表し、流出可能性のある個人情報は約170万件で、氏名・住所・電話番号・メールアドレス・生年月日・性別・会員番号・パスワード等が含まれると特定した。現時点で二次被害は確認されていない。",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CbUJBLWRYWGFjYk5JenhXNHZkU19nS2VYV0VJYTRQTjVINGFYemhCS1haVlNlNkpNWHMyUVVqYkJNNDdPQ1EtRUk1OXN2bkE?oc=5",
+     "publisher": "１０９シネマズ",
+     "title": "１０９シネマズ公式ウェブサイトへの不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ（第３報）"
     }
    ],
    "created_at": "2026-12-06T07:35:41+09:00",
-   "updated_at": "2026-12-09T07:36:41+09:00"
+   "updated_at": "2026-12-11T07:38:52+09:00"
   },
   {
    "id": "2026-12-04-woolworths-data-breach",
@@ -904,10 +1079,24 @@
      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news042.html",
      "publisher": "ITmedia エンタープライズ",
      "title": "攻撃用AIの悪用相次ぐ CISA「手口は同じ」、直ちに取るべき10の対策"
+    },
+    {
+     "date": "2026-12-10",
+     "note": "正規のAIコーディングエージェントをClickFix手口に組み込む新たな攻撃手法が確認された。",
+     "url": "https://www.itmedia.co.jp/enterprise/articles/2612/10/news038.html",
+     "publisher": "ITmedia エンタープライズ",
+     "title": "拡張機能を消しても止まらない 正規AIエージェントを“実行役”にするClickFixの新手口"
+    },
+    {
+     "date": "2026-12-11",
+     "note": "Apereo CASの脆弱性を悪用したAIエージェントにより3社が侵入された事例が確認された。",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUHdjMzNrOWlJVmRYaC1fVkpfU3d5UTNWWTFVcGJkWGp5cXI2Mk0wTHBfV0pTLWdVeUo0UGxLR29UUTVpQXFyMmg2THlxUDd0NG9oNDZvNlYyenlOcVJPbEw4NGZ0TkJzSEVrWUlMMGJiVlNoOGJCYUNLbmd0UFVyTjFXZ091ZG42R1MyYWNFdkJ6Z3cwZGx6eXd3?oc=5",
+     "publisher": "Pasquale Pillitteri",
+     "title": "Apereo CAS、AIエージェントが脆弱性を悪用し3社に侵入"
     }
    ],
    "created_at": "2026-11-28T07:35:49+09:00",
-   "updated_at": "2026-12-03T07:39:44+09:00"
+   "updated_at": "2026-12-11T07:39:43+09:00"
   },
   {
    "id": "2026-11-26-mext-breach-160k",
@@ -1526,10 +1715,24 @@
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91a19ybGU0blVDYzMxS1VjOG10YWhQNU9yRlphY1Y5WVktei1yTDRTYy1mV1QyWnV5SG92cWlDS19NZjZOWmlNZEVnaW03dHQxVk9hVVpzel9WdGlqd2FPSnEza0NmUVFnZC1Gb21pM2xQa3Nic09fWERudWFQX0E?oc=5",
      "publisher": "Yahoo!ニュース",
      "title": "マツダ、委託先サービス「KARTE」に不正アクセス…顧客の番号が最大11万4446件漏えいの可能性（レスポンス）"
+    },
+    {
+     "date": "2026-12-08",
+     "note": "ニューバランス公式オンラインストアが、KARTE不正アクセスにより最大約374万件の会員情報漏えいを発表。被害企業の拡大が続いている。",
+     "url": "https://scan.netsecurity.ne.jp/article/2026/12/08/56987.html",
+     "publisher": "ScanNetSecurity",
+     "title": "「KARTE」への不正アクセス、最大約374万件の「ニューバランス公式オンラインストア」会員情報が漏えい"
+    },
+    {
+     "date": "2026-12-11",
+     "note": "楽天証券がKARTE不正アクセスにより約156万件の顧客情報（年齢・性別など）が漏えいした可能性を発表。被害企業の拡大が続いている。",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5Mm40MHFNY1hQU29lUnI4YXo0dWV0RW90cE1NV1E3WWtOUWNrREVXeXNTZU0yOXRQYURUUjRmRjlFZi1ZSTFrRmtTUVVmQVdmcUpQalZ3Ym5Fa1o4VjVn?oc=5",
+     "publisher": "NHKニュース",
+     "title": "楽天証券 KARTE不正アクセスで156万件余の情報漏えいの可能性"
     }
    ],
    "created_at": "2026-11-21T07:37:12+09:00",
-   "updated_at": "2026-12-07T07:36:42+09:00"
+   "updated_at": "2026-12-11T07:41:01+09:00"
   },
   {
    "id": "2026-11-20-gss-government-breach",
@@ -1671,10 +1874,17 @@
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91a19ybGU0blVDYzMxS1VjOG10YWhQNU9yRlphY1Y5WVktei1yTDRTYy1mV1QyWnV5SG92cWlDS19NZjZOWmlNZEVnaW03dHQxVk9hVVpzel9WdGlqd2FPSnEza0NmUVFnZC1Gb21pM2xQa3Nic09fWERudWFQX0E?oc=5",
      "publisher": "Yahoo!ニュース",
      "title": "マツダ、委託先サービス「KARTE」に不正アクセス…顧客の番号が最大11万4446件漏えいの可能性（レスポンス）"
+    },
+    {
+     "date": "2026-12-11",
+     "note": "KARTEへの不正アクセスをめぐり、楽天証券の外部委託先でも被害が確認され、年齢・性別などを含む顧客情報が最大計163万2000件漏えいした可能性があると公表された。",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93Y1ZELUJBSWI1aC12czl3SVl3VkhZS1U5RzgzQkM1c2w2djlvMmd2NTFTeDU4dmVDOUlEOGpVZXI0X3JqM2d5X1hUUDhYbDhBTDhXVXNPOXhzQzFyYVV5dGdWQUJrNUp4WVJWeXlBaGswVG1iVU1MRlhfYWdVVnM?oc=5",
+     "publisher": "Yahoo!ニュース",
+     "title": "楽天証券の外部委託先へ不正アクセス、顧客情報最大計１６３万２０００件漏えい（読売新聞オンライン）"
     }
    ],
    "created_at": "2026-11-22T07:35:54+09:00",
-   "updated_at": "2026-12-07T07:36:45+09:00"
+   "updated_at": "2026-12-11T07:41:11+09:00"
   },
   {
    "id": "2026-11-20-vmware-vcenter-zero-day-apt",
@@ -2013,10 +2223,17 @@
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91a19ybGU0blVDYzMxS1VjOG10YWhQNU9yRlphY1Y5WVktei1yTDRTYy1mV1QyWnV5SG92cWlDS19NZjZOWmlNZEVnaW03dHQxVk9hVVpzel9WdGlqd2FPSnEza0NmUVFnZC1Gb21pM2xQa3Nic09fWERudWFQX0E?oc=5",
      "publisher": "Yahoo!ニュース",
      "title": "マツダ、委託先サービス「KARTE」に不正アクセス…顧客の番号が最大11万4446件漏えいの可能性（レスポンス）"
+    },
+    {
+     "date": "2026-12-11",
+     "note": "KARTEへの不正アクセスによる情報漏えいが拡大し、楽天証券でも外部委託先を通じ最大163万2000件の顧客情報が漏えいした可能性があると発表された。",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93Y1ZELUJBSWI1aC12czl3SVl3VkhZS1U5RzgzQkM1c2w2djlvMmd2NTFTeDU4dmVDOUlEOGpVZXI0X3JqM2d5X1hUUDhYbDhBTDhXVXNPOXhzQzFyYVV5dGdWQUJrNUp4WVJWeXlBaGswVG1iVU1MRlhfYWdVVnM?oc=5",
+     "publisher": "Yahoo!ニュース",
+     "title": "楽天証券の外部委託先へ不正アクセス、顧客情報最大計１６３万２０００件漏えい（読売新聞オンライン）"
     }
    ],
    "created_at": "2026-11-19T00:13:44+09:00",
-   "updated_at": "2026-12-07T07:36:58+09:00"
+   "updated_at": "2026-12-11T07:41:26+09:00"
   },
   {
    "id": "2026-11-18-puppet-enterprise-rce-cve-2026-115731",
@@ -2389,10 +2606,24 @@
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DV2JLY2s2U1BzckdDS085eHYwYW4ycE1jVFN6dkszeDY3TFY1Z3F6WG1iRHo3NGpKZ0pzZ1U1eE5PSTF0UXBkSjFOVDNIT2NfWHZzZmRBUU1xWEY3LUlWb2RIb3dLbjVoZUlOdXJ0UVJOTE1YRXc?oc=5",
      "publisher": "INTERNET Watch",
      "title": "楽天証券、不正アクセスの原因はWAFの設定不備とデータの管理不備。第3報発表の記事に注目が集まる【アクセスランキング】"
+    },
+    {
+     "date": "2026-12-11",
+     "note": "楽天証券は外部委託先「KARTE」への不正アクセスにより、顧客情報が最大156万件余り漏えいした可能性があると発表した。",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5Mm40MHFNY1hQU29lUnI4YXo0dWV0RW90cE1NV1E3WWtOUWNrREVXeXNTZU0yOXRQYURUUjRmRjlFZi1ZSTFrRmtTUVVmQVdmcUpQalZ3Ym5Fa1o4VjVn?oc=5",
+     "publisher": "NHKニュース",
+     "title": "楽天証券 KARTE不正アクセスで156万件余の情報漏えいの可能性"
+    },
+    {
+     "date": "2026-12-11",
+     "note": "読売新聞は、楽天証券の外部委託先への不正アクセスで顧客情報が最大計163万2000件漏えいしたと報じた。",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93Y1ZELUJBSWI1aC12czl3SVl3VkhZS1U5RzgzQkM1c2w2djlvMmd2NTFTeDU4dmVDOUlEOGpVZXI0X3JqM2d5X1hUUDhYbDhBTDhXVXNPOXhzQzFyYVV5dGdWQUJrNUp4WVJWeXlBaGswVG1iVU1MRlhfYWdVVnM?oc=5",
+     "publisher": "Yahoo!ニュース",
+     "title": "楽天証券の外部委託先へ不正アクセス、顧客情報最大計１６３万２０００件漏えい（読売新聞オンライン）"
     }
    ],
    "created_at": "2026-11-17T19:38:38+09:00",
-   "updated_at": "2026-12-08T07:37:23+09:00"
+   "updated_at": "2026-12-11T07:41:50+09:00"
   },
   {
    "id": "2026-11-17-jins-data-breach",
@@ -2762,10 +2993,17 @@
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04VEx1WEF4dkk3UFQ4QWh5c21VUDRUdk9xaFRlTFp5S3FoWk5SbEhQZGZqMUxjR1VjQ2pVMGtGQVRBWG1pb25yQ1EyVndLcHFVcUdjU05WdVZjMkxkN1d4dy1VdVRmbjJSY1RzRmFnQXVBUdIBd0FVX3lxTFBkZ1ZLOE5CM0pFcFozcjNfZllybWtheW1PTWZ0cmJBTkwyWnhFbjZ4ZVNmcThBYnF1UXNMX1FaVXlOdG5rcGRtbmUxMENpMWN1TjNBckEtejZFRUg2SGdyaGlDRFVpZzc0MGFYM2VuZmN2RnZkN244?oc=5",
      "publisher": "GBHackers News",
      "title": "Critical Apache HTTP Server Vulnerability Exploited in the Wild to Gain Remote Code Execution"
+    },
+    {
+     "date": "2026-12-10",
+     "note": "ASFは2026年12月9日、2.4系の複数脆弱性に対応した2.4.72を公開した。HTTP/2を有効化しクライアントの逆引きDNSを行うサーバーでは、メモリ破壊や子プロセスのクラッシュ、RCEにつながるおそれがある。",
+     "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+     "publisher": "The Hacker News",
+     "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups"
     }
    ],
    "created_at": "2026-11-17T19:36:10+09:00",
-   "updated_at": "2026-11-19T07:37:57+09:00"
+   "updated_at": "2026-12-11T07:42:09+09:00"
   }
  ]
 }
