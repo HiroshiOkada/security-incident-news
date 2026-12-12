@@ -1,6 +1,80 @@
 {
- "generated_at": "2026-12-11T07:42:11+09:00",
+ "generated_at": "2026-12-13T07:38:04+09:00",
  "incidents": [
+  {
+   "id": "2026-12-13-sourcenext-22m-breach",
+   "event_date": "2026-12-13",
+   "category": "breach",
+   "region": "jp",
+   "severity": "critical",
+   "title": "ソースネクスト、2252万件の情報漏えい パスワードが平文で流出",
+   "lead": "ソースネクストは、同社サービスで最大2252万件の個人情報が漏えいした問題について、経緯を説明した。流出した情報にはパスワードが平文（暗号化されていない状態）で含まれていたとされ、原因の特定と再発防止策が焦点となっている。",
+   "cause": "不正アクセスによるものとみられるが、具体的な侵入経路は現時点で明らかになっていない。問題とされているのは、パスワードをハッシュ化（不可逆な変換）せず平文に近い状態で保持していた点で、漏えい時にそのまま読み取られる状態だったとみられる。",
+   "impact": "約2252万件の個人情報が漏えいした可能性がある。国内では近年でも最大級の規模で、会員アカウントの乗っ取りや、他サービスでのパスワード使い回しによる二次被害が懸念される。",
+   "ai_angle": "AIの関与は確認されていない。平文パスワードの大量流出は、攻撃者がAIでクレデンシャルスタッフィング（認証情報の使い回し攻撃）を自動化する際の格好の材料になり得るため、影響を受けた利用者へのパスワード変更と多要素認証の強制が実務上の急務となる。",
+   "tags": [
+    "情報漏えい",
+    "日本",
+    "パスワード",
+    "個人情報"
+   ],
+   "keywords": [
+    "ソースネクスト",
+    "2252万件",
+    "平文パスワード",
+    "情報漏えい",
+    "不正アクセス"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "ソースネクスト、なぜパスワードが平文で流出したのか 2252万件の情報漏えいの経緯説明",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1INDNiVnVnQ0JpMEJyQ0JyazFXeXN0Zy1UNUpQUUpJbndrN0tIRkhPNmZDbHhVeHJlSGtvZDNiUi1mek16RUhtWnlDS25VbmV1akE?oc=5",
+     "publisher": "CNET Japan",
+     "published": "2026-12-13"
+    }
+   ],
+   "timeline": [],
+   "created_at": "2026-12-13T07:36:11+09:00",
+   "updated_at": "2026-12-13T07:36:11+09:00"
+  },
+  {
+   "id": "2026-12-13-uk-nuclear-agency-cyberattack",
+   "event_date": "2026-12-13",
+   "category": "breach",
+   "region": "world",
+   "severity": "critical",
+   "title": "英原子力機関、サイバー攻撃で業務停止 重要インフラに打撃",
+   "lead": "英国の原子力機関がサイバー攻撃を受け、業務の一部を停止する事態となった。原子力を所管する重要インフラ機関でのインシデントとあり、被害範囲や攻撃者の特定が急がれている。",
+   "cause": "侵入経路や手口の詳細は明らかになっていない。原子力関連の重要インフラを狙った攻撃とみられ、原因の特定が進められている。",
+   "impact": "機関は安全確保のため業務を一時停止した。被害規模や情報流出の有無は現時点で不明で、原子力施設の運用への影響が注視されている。",
+   "ai_angle": "AIの関与は確認されていない。重要インフラの運用停止は、復旧判断を人手に頼らざるを得ない現実を示しており、AIによる異常検知だけでなく、停止時に事業を継続できる体制（BCP）の整備が問われる。",
+   "tags": [
+    "重要インフラ",
+    "英国",
+    "原子力",
+    "サイバー攻撃"
+   ],
+   "keywords": [
+    "UK",
+    "nuclear agency",
+    "原子力機関",
+    "業務停止",
+    "重要インフラ"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "UK’s nuclear agency forced to suspend operations after cybersecurity breach | Cybercrime",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUUZVZ2otc0FwY1BMdWR2akxKTnYtdW9uLUtnLWJOc2RMQy1TZWdFbjFYaHVNZFl5Z29QaDh1TGFGa3d2bU1HX0l4QnpyY3ZlbkxEeW5zNE1HbUozREpjc3ZvOXBCZ1Z4TjhTS1JIZW92UDVKVGZOWk1EbDN4dklUc2dSOTgyV1hpSWdRdEVtVldsS04taEx3ZlhSYlg5SHM?oc=5",
+     "publisher": "The Guardian",
+     "published": "2026-12-13"
+    }
+   ],
+   "timeline": [],
+   "created_at": "2026-12-13T07:36:11+09:00",
+   "updated_at": "2026-12-13T07:36:11+09:00"
+  },
   {
    "id": "2026-12-11-fortinet-fortimanager-cve-2026-147577",
    "event_date": "2026-12-11",
@@ -46,9 +120,17 @@
      "published": "2026-12-10"
     }
    ],
-   "timeline": [],
+   "timeline": [
+    {
+     "date": "2026-12-11",
+     "note": "露出したランサムウェアのステージングサーバーから、攻撃者が27カ国で238台のFortiGateファイアウォールを侵害し、認証情報を窃取して企業ネットワークへの侵入に悪用していたことが判明した。",
+     "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+     "publisher": "BleepingComputer",
+     "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls"
+    }
+   ],
    "created_at": "2026-12-11T07:38:07+09:00",
-   "updated_at": "2026-12-11T07:38:07+09:00"
+   "updated_at": "2026-12-13T07:36:41+09:00"
   },
   {
    "id": "2026-12-11-zenshinkyo-breach-8000",
@@ -243,10 +325,24 @@
      "url": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
      "publisher": "SecurityWeek",
      "title": "Exploitation of NemesIIS .NET Framework Flaw Surges"
+    },
+    {
+     "date": "2026-12-11",
+     "note": "NemesIISの攻撃は3,200台以上のサーバーに拡大し、新たに修正されたIIS2Bleed（CVE-2026-145705）の偵察も観測された。",
+     "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+     "publisher": "The Hacker News",
+     "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Microsoftは、NemesIIS経由で侵害したサーバー上で、攻撃者がARTEX AIフレームワークを使いマシンキーやDB認証情報を探索していたと公表した。",
+     "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+     "publisher": "The Hacker News",
+     "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access"
     }
    ],
    "created_at": "2026-12-10T07:36:52+09:00",
-   "updated_at": "2026-12-11T07:38:29+09:00"
+   "updated_at": "2026-12-13T07:36:53+09:00"
   },
   {
    "id": "2026-12-09-australia-post-breach-5-million",
@@ -736,9 +832,24 @@
      "published": "2026-12-04"
     }
    ],
-   "timeline": [],
+   "timeline": [
+    {
+     "date": "2026-12-09",
+     "note": "JPCERT/CCも週次レポートで、TeamCityオンプレミス版の認証回避脆弱性について注意喚起している。",
+     "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html",
+     "publisher": "JPCERT/CC 注意喚起",
+     "title": "Weekly Report: JetBrains TeamCity（オンプレミス版）に認証回避の脆弱性"
+    },
+    {
+     "date": "2026-12-11",
+     "note": "米当局がTeamCityを含む4件の悪用脆弱性について注意喚起を発出し、CISAはこれらを悪用済み脆弱性（KEV）カタログに追加した。",
+     "url": "https://www.security-next.com/194038",
+     "publisher": "Security NEXT",
+     "title": "Fortinet製品や「IIS」など悪用脆弱性4件に注意喚起 - 米当局"
+    }
+   ],
    "created_at": "2026-12-05T07:36:34+09:00",
-   "updated_at": "2026-12-05T07:36:34+09:00"
+   "updated_at": "2026-12-13T07:37:02+09:00"
   },
   {
    "id": "2026-12-03-foxconn-whitearmor-ransomware",
@@ -1034,10 +1145,24 @@
      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQYnlLWmpONkNpc2NlSGRUTk85VXZuWmt6UFR3WXA2eGVMbVl6QzN5ZFZBUkdMczkxd2pEdlZBNkZWQkcxZTRVWkJqZXo4WjN3WGFweXZ6VmZPOUt1QXVlYU9SMHVDOTQwckY1TTFsTVA3LXc1VXg4ZnhrUWQ3NldOOFdaVzhHQUZhcVM0SEk3VHdsblpkVTFnczRHS2wxZnVmTzkxU3NJUHpCRXhpMnl3T3Z1R3pLQ05TZWt3Y3BLQ2lkMVViM1BBdFJOMlV2d3RCUGRSNHUwdFdybkp2bTB1a2FWNnVCS2lQeEkxTFh6c2FyX3lqUzJLN1diZw?oc=5",
      "publisher": "Cybersecurity Insiders",
      "title": "SAP Source Code Leak, UK Pension Breach, Booba Ransomware"
+    },
+    {
+     "date": "2026-12-11",
+     "note": "GitHubは5月のサイバー攻撃で約4,300の内部リポジトリがコピーされ、顧客の氏名やビジネス連絡先などのデータが漏洩したと確認した。",
+     "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+     "publisher": "SecurityWeek",
+     "title": "GitHub Confirms Customer Data Stolen in May Cyberattack"
+    },
+    {
+     "date": "2026-12-11",
+     "note": "GitHubは5月のサプライチェーン攻撃で約4,300の内部リポジトリが侵害され、エンタープライズ顧客の情報が露出したと発表。影響を受けた顧客には前日通知済み。",
+     "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+     "publisher": "The Hacker News",
+     "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories"
     }
    ],
    "created_at": "2026-11-28T07:35:49+09:00",
-   "updated_at": "2026-12-02T07:40:55+09:00"
+   "updated_at": "2026-12-13T07:37:31+09:00"
   },
   {
    "id": "2026-11-27-switzerland-ai-agent-critical-infrastructure",
@@ -1479,10 +1604,17 @@
      "url": "https://therecord.media/fbi-cyberattack-data-breach",
      "publisher": "The Record",
      "title": "FBI reportedly facing second data breach involving National Crime Information Center"
+    },
+    {
+     "date": "2026-12-11",
+     "note": "米議員によると、FBIポータルへの不正アクセスで少なくとも10万人分の個人データが流出した。被害規模が明らかになり、捜査は続いている。",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUW1kWUo2em5IbW9kMG5SRW5uSTNnblVXS0RYMHZmdXVhSHlvU0hFTHFSNjZnWEZMM2s5eGxXVmRyN0E0Vll3MDUwZWxxemNRaGdfUFJpX1l0Vy1kRXF4eFNNakJtN09MVFBmb2d4Z2ZIdVBEVXQ2VG9mSDliSVpSQnZFdk5SbmZKVUhBZFZOTEUxODFxMW9Xb0dNQU9SZWF4WjZyRTRIdXJaZVpMZFBUX2Q3UUlVS3htUFVN?oc=5",
+     "publisher": "PBS",
+     "title": "FBI portal hack compromised personal data of at least 100,000 people, lawmaker says"
     }
    ],
    "created_at": "2026-11-23T07:36:01+09:00",
-   "updated_at": "2026-11-24T07:36:23+09:00"
+   "updated_at": "2026-12-13T07:37:39+09:00"
   },
   {
    "id": "2026-11-22-tower-records-breach",
