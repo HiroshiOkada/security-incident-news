@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T07:38:04+09:00",
+ "generated_at": "2026-12-14T07:38:04+09:00",
  "incidents": [
   {
    "id": "2026-12-13-sourcenext-22m-breach",
@@ -25,7 +25,7 @@
     "情報漏えい",
     "不正アクセス"
    ],
-   "status": "ongoing",
+   "status": "resolved",
    "sources": [
     {
      "title": "ソースネクスト、なぜパスワードが平文で流出したのか 2252万件の情報漏えいの経緯説明",
@@ -34,9 +34,17 @@
      "published": "2026-12-13"
     }
    ],
-   "timeline": [],
+   "timeline": [
+    {
+     "date": "2026-12-14",
+     "note": "ソースネクストは不正アクセスの最終報を公表し、流出件数が2251万9986件、2023年から会員情報が取得可能な状態だったと判明した。",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wWEZOMjFjYzNEZ0VtLUIwV2V6X2luTGxHaEotd0I3NG5KQ3RXc2xKTWYyNHFRN3pXYklKWEM3SENlVHU4N3U3TEdYMUZSMU9vX2ppT1NuSXlrc0puM2dpUk9BY3hZbkdJcF9F?oc=5",
+     "publisher": "INTERNET Watch",
+     "title": "ソースネクストが不正アクセスで最終報、2023年から会員情報が取得可能な状態だった 情報流出件数は2251万9986件"
+    }
+   ],
    "created_at": "2026-12-13T07:36:11+09:00",
-   "updated_at": "2026-12-13T07:36:11+09:00"
+   "updated_at": "2026-12-14T07:36:23+09:00"
   },
   {
    "id": "2026-12-13-uk-nuclear-agency-cyberattack",
@@ -74,6 +82,45 @@
    "timeline": [],
    "created_at": "2026-12-13T07:36:11+09:00",
    "updated_at": "2026-12-13T07:36:11+09:00"
+  },
+  {
+   "id": "2026-12-13-gakken-id-breach",
+   "event_date": "2026-12-13",
+   "category": "breach",
+   "region": "jp",
+   "severity": "high",
+   "title": "学研「Gakken ID」に不正アクセス、最大262万件漏えい 9社の連携サービス停止",
+   "lead": "学研ホールディングスの共通ID「Gakken ID」が不正アクセスを受け、最大262万5,279件の情報が漏えいした可能性がある。影響はグループ内にとどまらず、ID連携する9社のサービスが相次いで停止。教育・出版大手の認証基盤を狙った攻撃が、外部サービスにまで波及した形だ。",
+   "cause": "公表されているのは「第三者による不正アクセス」という点までで、侵入経路や悪用された脆弱性の詳細は不明。複数社のサービスをつなぐ共通ID基盤が標的になったとみられる。",
+   "impact": "最大262万5,279件の情報が漏えいした可能性があり、9社の連携サービスが停止した。流出した情報の種類やパスワードの平文保存有無、原因の特定状況は不明。",
+   "ai_angle": "AIの関与は確認されていない。ID連携でつながる外部サービスの影響範囲を、AIによるログ相関で初日に自動で洗い出せるかどうかが、「どこまで止めるか」の判断を左右する。",
+   "tags": [
+    "情報漏えい",
+    "不正アクセス",
+    "ID連携",
+    "国内"
+   ],
+   "keywords": [
+    "Gakken ID",
+    "学研",
+    "学研ホールディングス",
+    "262万5279件",
+    "不正アクセス",
+    "ID連携",
+    "情報漏えい"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "学研「Gakken ID」に不正アクセス、最大262万5,279件漏えい 9社の連携サービス停止",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1T1FRc2hMVjFyUGwwWFlnUFQzQkZFNWxyMW9EUXUxcTk5SDNJX2EtQV9BNmRmbWlxMk1MU0R0dTlISFJCWEoyRHUxa0VCZ3B1aEFj?oc=5",
+     "publisher": "ビジネス+IT",
+     "published": "2026-12-13"
+    }
+   ],
+   "timeline": [],
+   "created_at": "2026-12-14T07:36:20+09:00",
+   "updated_at": "2026-12-14T07:36:20+09:00"
   },
   {
    "id": "2026-12-11-fortinet-fortimanager-cve-2026-147577",
@@ -127,10 +174,17 @@
      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
      "publisher": "BleepingComputer",
      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls"
+    },
+    {
+     "date": "2026-12-11",
+     "note": "米当局が、Fortinet製品やMicrosoft IIS、Palo Alto Networks、JetBrainsの悪用脆弱性4件について注意喚起を行った。",
+     "url": "https://www.security-next.com/194038",
+     "publisher": "Security NEXT",
+     "title": "Fortinet製品や「IIS」など悪用脆弱性4件に注意喚起 - 米当局"
     }
    ],
    "created_at": "2026-12-11T07:38:07+09:00",
-   "updated_at": "2026-12-13T07:36:41+09:00"
+   "updated_at": "2026-12-14T07:36:27+09:00"
   },
   {
    "id": "2026-12-11-zenshinkyo-breach-8000",
@@ -339,10 +393,24 @@
      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
      "publisher": "The Hacker News",
      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "日米の公的機関が対応を呼びかけ、更新プログラム適用後の確認事項を指摘した。",
+     "url": "https://www.itmedia.co.jp/enterprise/articles/2612/12/news007.html",
+     "publisher": "ITmedia エンタープライズ",
+     "title": "Microsoft「.NET Framework」の脆弱性悪用が拡大 適用済みでも必要な確認とは"
+    },
+    {
+     "date": "2026-12-13",
+     "note": "悪用が急拡大していると報じられた。",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMMFZpbkZ4SkRRd2hDbmpXVWxCZkczUkNNbGpLUTB5OTcwRUhGek9uR3EtdXFzS3lpUjF3RUNMNFlHOHlWbE95eDA1cGF3T21pc1E?oc=5",
+     "publisher": "サイバーセキュリティ.com",
+     "title": "Microsoft .NET FrameworkのNemesIIS脆弱性 悪用が急拡大"
     }
    ],
    "created_at": "2026-12-10T07:36:52+09:00",
-   "updated_at": "2026-12-13T07:36:53+09:00"
+   "updated_at": "2026-12-14T07:37:03+09:00"
   },
   {
    "id": "2026-12-09-australia-post-breach-5-million",
@@ -1861,10 +1929,17 @@
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5Mm40MHFNY1hQU29lUnI4YXo0dWV0RW90cE1NV1E3WWtOUWNrREVXeXNTZU0yOXRQYURUUjRmRjlFZi1ZSTFrRmtTUVVmQVdmcUpQalZ3Ym5Fa1o4VjVn?oc=5",
      "publisher": "NHKニュース",
      "title": "楽天証券 KARTE不正アクセスで156万件余の情報漏えいの可能性"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "楽天証券の情報漏えいは約441万件に上り、資産情報が漏れた約271万人に見舞金2000円相当を提示。管理体制の不備を巡り経営陣の責任も焦点となっている。",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FSlBkWXF3WlE3S3Z6djhjcWxKUE15WV9VMDJYR1o4Mm9vdGRXS0xkamd2dzF3SlNSVkljbmExWW5INlVvZXNNQmhnWXo0SURyVXpvUm5nTENJR29CWnRj?oc=5",
+     "publisher": "NHKニュース",
+     "title": "楽天証券 情報漏えい 管理体制不備で経営陣の責任も焦点に"
     }
    ],
    "created_at": "2026-11-21T07:37:12+09:00",
-   "updated_at": "2026-12-11T07:41:01+09:00"
+   "updated_at": "2026-12-14T07:37:48+09:00"
   },
   {
    "id": "2026-11-20-gss-government-breach",
