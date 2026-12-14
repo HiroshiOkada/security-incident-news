@@ -1,6 +1,117 @@
 {
- "generated_at": "2026-12-14T07:38:04+09:00",
+ "generated_at": "2026-12-15T07:40:08+09:00",
  "incidents": [
+  {
+   "id": "2026-12-15-justsystem-breach-148m",
+   "event_date": "2026-12-15",
+   "category": "breach",
+   "region": "jp",
+   "severity": "high",
+   "title": "ジャストシステム直販サイトに不正アクセス、最大148万件の会員情報が閲覧可能に",
+   "lead": "ジャストシステムは12月15日、同社の直販サイト「ジャストオンラインショップ」が第三者による不正アクセスを受け、最大148万件の会員情報が閲覧可能な状態になったと発表した。クレジットカード情報は保存されていないが、氏名や住所、電話番号などが流出した可能性がある。",
+   "cause": "外部からの不正アクセスにより、直販サイトのデータベースに保存されていた会員情報が閲覧可能な状態にされた。侵入経路や手法は調査中だが、同社は「システムの脆弱性を突かれた可能性が高い」と説明している。",
+   "impact": "最大148万件の会員情報（氏名、住所、電話番号、メールアドレス、購入履歴など）が流出した可能性がある。クレジットカード情報は保存していないため流出はないとしているが、個人情報の悪用リスクが懸念される。同社は該当サイトを一時停止し、パスワードの変更を呼びかけている。",
+   "ai_angle": "AIの関与は確認されていない。ただし、大規模な個人情報データベースを標的にした攻撃は、AIによる自動化された認証情報収集や標的型フィッシングの前段階として悪用されるリスクがある。企業はAIによる異常検知や行動分析を導入し、不正アクセスの早期発見に努めるべきだ。",
+   "tags": [
+    "情報漏えい",
+    "不正アクセス",
+    "ジャストシステム",
+    "直販サイト"
+   ],
+   "keywords": [
+    "ジャストシステム",
+    "ジャストオンラインショップ",
+    "情報漏えい",
+    "不正アクセス",
+    "会員情報"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "ジャストシステム直販サイトに不正アクセス 最大148万件の会員情報が閲覧可能な状態に",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PSUx2eUNBN0huTXNVWGxtc3FWVXBGY2V1Yl9yMFl6UmFPczNWSjI5SGFyQUt3TUg3djRGYUVHcHRGYVdveUN4R1VvSkhiTExSSGZOY2tZakVjRGR3OW1jUDVYMUFQenpBTEE?oc=5",
+     "publisher": "ITmedia",
+     "published": "2026-12-15"
+    }
+   ],
+   "timeline": [],
+   "created_at": "2026-12-15T07:38:25+09:00",
+   "updated_at": "2026-12-15T07:38:25+09:00"
+  },
+  {
+   "id": "2026-12-15-kakuyasu-breach-129m",
+   "event_date": "2026-12-15",
+   "category": "breach",
+   "region": "jp",
+   "severity": "high",
+   "title": "「カクヤス」通販サイトに不正アクセス、129万件の個人情報漏えい",
+   "lead": "酒類通販大手「カクヤス」は12月15日、同社の通販サイトが不正アクセスを受け、最大129万件の個人情報が漏えいした可能性があると発表した。同社は7月にセキュリティテストを実施していたが、発見されなかった脆弱性を突かれたという。",
+   "cause": "カクヤスの通販サイトのシステムに存在した脆弱性を悪用され、第三者による不正アクセスを受けた。同社は「7月のセキュリティテストでは発見されなかった不備」と説明しており、侵入経路は現在も調査中。",
+   "impact": "最大129万件の個人情報（氏名、住所、電話番号、メールアドレス、購入履歴など）が流出した可能性がある。クレジットカード情報は対象外としているが、個人情報の悪用リスクが懸念される。同社は該当サイトを一時停止し、パスワードの変更を呼びかけている。",
+   "ai_angle": "AIの関与は確認されていない。しかし、セキュリティテストで発見されなかった脆弱性を突かれた事例は、AIによる自動脆弱性スキャンやファジングが攻撃者に利用されるリスクを示している。企業は定期的なテストに加え、AIを活用した継続的な脆弱性管理とパッチ適用の迅速化が重要だ。",
+   "tags": [
+    "情報漏えい",
+    "不正アクセス",
+    "カクヤス",
+    "通販サイト"
+   ],
+   "keywords": [
+    "カクヤス",
+    "通販サイト",
+    "不正アクセス",
+    "情報漏えい",
+    "個人情報"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "「カクヤス」通販サイトに不正アクセス、129万件分の個人情報漏えい 「7月のセキュリティテストで発見されなかった不備」突かれ",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iZGVnN2ZyT0dDZFRuUkRtMzdkT1ZlNWZXdzhvZC1yYTliWkJkMjlMMmJoUnlBYVBGRkwtaDVPclhRTUtCUHd2V204cnpsbVB6UFdHY04xMHFidzhkVzd2SEJ3NDRQMlE0dVE?oc=5",
+     "publisher": "ITmedia",
+     "published": "2026-12-15"
+    }
+   ],
+   "timeline": [],
+   "created_at": "2026-12-15T07:38:25+09:00",
+   "updated_at": "2026-12-15T07:38:25+09:00"
+  },
+  {
+   "id": "2026-12-14-ntt-west-certificate-breach",
+   "event_date": "2026-12-14",
+   "category": "breach",
+   "region": "jp",
+   "severity": "high",
+   "title": "NTT西日本の大学向け証明書発行サービスが侵害、証明書が流出か",
+   "lead": "NTT西日本は12月14日、大学などに提供している証明書発行サービスが第三者によって侵害された可能性が高いと発表した。このサービスを通じて発行された証明書が外部に流出した可能性があるという。",
+   "cause": "NTT西日本の大学向け証明書発行サービスが第三者による不正アクセスを受け、システムが侵害された。侵入経路や手法は調査中だが、同社は「可能性が高い」と表現しており、詳細は不明。",
+   "impact": "証明書発行サービスを通じて発行された証明書が外部に流出した可能性がある。証明書の種類や件数は明らかにされていないが、大学の卒業証明書や成績証明書などが含まれる可能性があり、個人情報の悪用リスクが懸念される。同社は該当サービスを一時停止し、調査を進めている。",
+   "ai_angle": "AIの関与は確認されていない。しかし、教育機関向けのクラウドサービスが標的となった事例は、AIによる自動化された攻撃がサプライチェーン全体に拡大するリスクを示している。サービス提供者はAIを活用した異常検知とインシデント対応の自動化を強化し、顧客への影響を最小限に抑えるべきだ。",
+   "tags": [
+    "情報漏えい",
+    "不正アクセス",
+    "NTT西日本",
+    "証明書発行サービス"
+   ],
+   "keywords": [
+    "NTT西日本",
+    "証明書発行サービス",
+    "不正アクセス",
+    "情報漏えい",
+    "大学"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "NTT西の大学向け証明書発行サービスで侵害 - 証明書が流出か",
+     "url": "https://www.security-next.com/194161",
+     "publisher": "Security NEXT",
+     "published": "2026-12-14"
+    }
+   ],
+   "timeline": [],
+   "created_at": "2026-12-15T07:38:25+09:00",
+   "updated_at": "2026-12-15T07:38:25+09:00"
+  },
   {
    "id": "2026-12-13-sourcenext-22m-breach",
    "event_date": "2026-12-13",
@@ -280,9 +391,17 @@
      "published": "2026-12-10"
     }
    ],
-   "timeline": [],
+   "timeline": [
+    {
+     "date": "2026-12-15",
+     "note": "楽天証券の情報漏えいを巡り、会社とIT担当役員個人を被告とする集団訴訟の準備が進み、参加登録は1カ月足らずで9万7000件を超えた。請求額は1人当たり最大11万円。",
+     "url": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news069.html",
+     "publisher": "ITmedia エンタープライズ",
+     "title": "楽天証券の情報漏えいで集団訴訟へ、IT担当役員も被告に"
+    }
+   ],
    "created_at": "2026-12-11T07:38:07+09:00",
-   "updated_at": "2026-12-11T07:38:07+09:00"
+   "updated_at": "2026-12-15T07:38:42+09:00"
   },
   {
    "id": "2026-12-09-nemesiis-cve-2026-142748",
@@ -407,10 +526,31 @@
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMMFZpbkZ4SkRRd2hDbmpXVWxCZkczUkNNbGpLUTB5OTcwRUhGek9uR3EtdXFzS3lpUjF3RUNMNFlHOHlWbE95eDA1cGF3T21pc1E?oc=5",
      "publisher": "サイバーセキュリティ.com",
      "title": "Microsoft .NET FrameworkのNemesIIS脆弱性 悪用が急拡大"
+    },
+    {
+     "date": "2026-12-15",
+     "note": "国内企業「電算インフォメーション」がNemesIISの悪用によるサイバー攻撃被害を公表。国内公表からわずか2日で被害が明らかになった。",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbmVFb1ZJYU1qOWpRWXFrUmVkSnI0eEotblVCSGVvbExtODNGb1pkSTN0N2YtQ2tUc1VnOVpUdEQyWlVSMzBEVkpfaE9XVC1OdFI2NmNRRFprck5qdTNhYnNHczlXMTVPMEZVUHg2UWJhTGZ3dDh5RkVBNFctSEp4QmV4TUxTX0paZFlMSm0zUmZYNjlQamMtQU9la1lOVG10dy1z?oc=5",
+     "publisher": "合同会社ロケットボーイズ",
+     "title": "電算インフォメーションにサイバー攻撃、IISの重大脆弱性「NemesIIS（CVE-2026-142748）」が悪用 国内公表からわずか2日で被害を公表|セキュリティニュースのセキュリティ対策Lab"
+    },
+    {
+     "date": "2026-12-15",
+     "note": "ブロックチェーン分析サイトEtherscanが、NemesIIS脆弱性に関連するサーバー悪用を確認したと発表。",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTWN5alRtaU45WTNHd0U5UU16WHZ2OERXSFNodFBMTTRZbFRvVE9jdDJmQU9HSGhtSkxfcDJzTG83eTRMMzdneHAxXzliOEFNaEZva2d5M2g4Si15QVdVcGg2Y1hueE5tcEtKN2hsNU9zelI4N1c0TDY2SFQxYVBnNVVvd2w5NW9VTWR5WUozZEdKQVBPM3h3?oc=5",
+     "publisher": "CoinMarketCap",
+     "title": "Etherscan、Microsoft IISの脆弱性に関連するサーバー悪用を確認"
+    },
+    {
+     "date": "2026-12-15",
+     "note": "AI支援のハッカー集団がNemesIISを悪用し、米航空宇宙局（NASA）や米エネルギー省など政府機関に侵入したと報じられた。",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14WU5lOWhySmVjWldKT2NIWkFBN010RVNrM2JONnQ5NmNOQmNnZmtBNm5VSldNaGU1NzdnTEwxM3c2YzRlMmpqVUQ2VTFPTUs2ZkNRSDBKZnV3RDg3TF9nU3N5eFFNQXBrSzFQdGNOVldoTDBV?oc=5",
+     "publisher": "BigGo ファイナンス",
+     "title": "AI支援のハッカー集団、米Microsoft IISの脆弱性悪用で米航空宇宙局（NASA）や米エネルギー省などに侵入"
     }
    ],
    "created_at": "2026-12-10T07:36:52+09:00",
-   "updated_at": "2026-12-14T07:37:03+09:00"
+   "updated_at": "2026-12-15T07:39:06+09:00"
   },
   {
    "id": "2026-12-09-australia-post-breach-5-million",
@@ -453,10 +593,17 @@
      "url": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
      "publisher": "SecurityWeek",
      "title": "Australia Post Data Breach Impacts 5.3 Million People"
+    },
+    {
+     "date": "2026-12-14",
+     "note": "豪Australia Postから流出した顧客データがオンラインで販売に出されていることが報じられた。記事では被害規模の確定や原因特定、対応完了には触れていない。",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWGNlcGpyUFRiclRwWHNyQS1IdU1MS1pMMXRoSV8zd0NDRWJqc3RmMnZNRUdUUzVXOTZnYVZXZlFlQTBDaDFiRWp4ZEpTSGwwbVNhNnRTU1RJVTJjV3RhNVQzdTEtallRNGU3Z0RzV055V3FyLVdLMDJJamNGYlljTzQ1SHRuTEVBNU5GaVpEeEY2c3NiQVpoRUpya0NzTTc5cDRscmRDOHdWSFF5ZE9fU3VTX1dhRTBYOXlHQWlTTERzZnU1Wk5jWTJCYWdBSlE?oc=5",
+     "publisher": "The Guardian",
+     "title": "Woolworths suffers $180m hit after cyber-attack as Australia Post stolen customer data offered for sale online"
     }
    ],
    "created_at": "2026-12-09T07:35:52+09:00",
-   "updated_at": "2026-12-10T07:36:55+09:00"
+   "updated_at": "2026-12-15T07:39:09+09:00"
   },
   {
    "id": "2026-12-07-exchange-cve-2026-145693",
@@ -744,10 +891,17 @@
      "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
      "publisher": "BleepingComputer",
      "title": "Woolworths shuts down website, online shopping after new breach"
+    },
+    {
+     "date": "2026-12-14",
+     "note": "Woolworthsはサイバー攻撃を受けた影響で約1億8000万ドル規模の損失を被ったことが明らかになった。顧客情報流出への対応が続く中、被害の金銭的規模が判明した形だ。",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWGNlcGpyUFRiclRwWHNyQS1IdU1MS1pMMXRoSV8zd0NDRWJqc3RmMnZNRUdUUzVXOTZnYVZXZlFlQTBDaDFiRWp4ZEpTSGwwbVNhNnRTU1RJVTJjV3RhNVQzdTEtallRNGU3Z0RzV055V3FyLVdLMDJJamNGYlljTzQ1SHRuTEVBNU5GaVpEeEY2c3NiQVpoRUpya0NzTTc5cDRscmRDOHdWSFF5ZE9fU3VTX1dhRTBYOXlHQWlTTERzZnU1Wk5jWTJCYWdBSlE?oc=5",
+     "publisher": "The Guardian",
+     "title": "Woolworths suffers $180m hit after cyber-attack as Australia Post stolen customer data offered for sale online"
     }
    ],
    "created_at": "2026-12-05T07:36:34+09:00",
-   "updated_at": "2026-12-09T07:36:43+09:00"
+   "updated_at": "2026-12-15T07:39:16+09:00"
   },
   {
    "id": "2026-12-04-linux-cve-2026-139281",
@@ -1215,6 +1369,13 @@
      "title": "SAP Source Code Leak, UK Pension Breach, Booba Ransomware"
     },
     {
+     "date": "2026-12-09",
+     "note": "SAPはログイン不要で悪用可能なCVSS 10.0の脆弱性を含む重大な脆弱性の修正プログラムを公開した。今回のインシデントとの直接の関連は明らかにされていない。",
+     "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+     "publisher": "The Hacker News",
+     "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login"
+    },
+    {
      "date": "2026-12-11",
      "note": "GitHubは5月のサイバー攻撃で約4,300の内部リポジトリがコピーされ、顧客の氏名やビジネス連絡先などのデータが漏洩したと確認した。",
      "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
@@ -1230,7 +1391,7 @@
     }
    ],
    "created_at": "2026-11-28T07:35:49+09:00",
-   "updated_at": "2026-12-13T07:37:31+09:00"
+   "updated_at": "2026-12-15T07:39:30+09:00"
   },
   {
    "id": "2026-11-27-switzerland-ai-agent-critical-infrastructure",
@@ -1936,10 +2097,17 @@
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FSlBkWXF3WlE3S3Z6djhjcWxKUE15WV9VMDJYR1o4Mm9vdGRXS0xkamd2dzF3SlNSVkljbmExWW5INlVvZXNNQmhnWXo0SURyVXpvUm5nTENJR29CWnRj?oc=5",
      "publisher": "NHKニュース",
      "title": "楽天証券 情報漏えい 管理体制不備で経営陣の責任も焦点に"
+    },
+    {
+     "date": "2026-12-15",
+     "note": "楽天証券の情報漏えいを巡り、会社とIT担当役員個人を被告とする集団訴訟の準備が進み、参加登録は1カ月足らずで9万7000件を超えた。請求額は1人当たり最大11万円。",
+     "url": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news069.html",
+     "publisher": "ITmedia エンタープライズ",
+     "title": "楽天証券の情報漏えいで集団訴訟へ、IT担当役員も被告に"
     }
    ],
    "created_at": "2026-11-21T07:37:12+09:00",
-   "updated_at": "2026-12-14T07:37:48+09:00"
+   "updated_at": "2026-12-15T07:39:40+09:00"
   },
   {
    "id": "2026-11-20-gss-government-breach",
@@ -2283,10 +2451,17 @@
      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
      "publisher": "CISA Advisories",
      "title": "Siemens Industrial Edge"
+    },
+    {
+     "date": "2026-12-14",
+     "note": "nginxのセキュリティアップデートが公開され、6件の脆弱性が修正された。nginx2rootとの関連は明示されていない。",
+     "url": "https://www.security-next.com/194116",
+     "publisher": "Security NEXT",
+     "title": "「nginx」のアップデートが公開 - 脆弱性6件を修正"
     }
    ],
    "created_at": "2026-11-19T07:37:15+09:00",
-   "updated_at": "2026-12-09T07:37:34+09:00"
+   "updated_at": "2026-12-15T07:39:44+09:00"
   },
   {
    "id": "2026-11-18-mufg-data-breach-8-million",
@@ -2827,10 +3002,17 @@
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93Y1ZELUJBSWI1aC12czl3SVl3VkhZS1U5RzgzQkM1c2w2djlvMmd2NTFTeDU4dmVDOUlEOGpVZXI0X3JqM2d5X1hUUDhYbDhBTDhXVXNPOXhzQzFyYVV5dGdWQUJrNUp4WVJWeXlBaGswVG1iVU1MRlhfYWdVVnM?oc=5",
      "publisher": "Yahoo!ニュース",
      "title": "楽天証券の外部委託先へ不正アクセス、顧客情報最大計１６３万２０００件漏えい（読売新聞オンライン）"
+    },
+    {
+     "date": "2026-12-15",
+     "note": "楽天証券の情報漏えいを巡り、会社に加えIT担当役員個人も被告とする集団訴訟の準備が進み、参加登録は1カ月足らずで9万7000件を超えた。請求額は1人当たり最大11万円。",
+     "url": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news069.html",
+     "publisher": "ITmedia エンタープライズ",
+     "title": "楽天証券の情報漏えいで集団訴訟へ、IT担当役員も被告に"
     }
    ],
    "created_at": "2026-11-17T19:38:38+09:00",
-   "updated_at": "2026-12-11T07:41:50+09:00"
+   "updated_at": "2026-12-15T07:39:50+09:00"
   },
   {
    "id": "2026-11-17-jins-data-breach",
