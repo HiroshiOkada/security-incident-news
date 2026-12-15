@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T07:40:08+09:00",
+ "generated_at": "2026-12-16T07:40:07+09:00",
  "incidents": [
   {
    "id": "2026-12-15-justsystem-breach-148m",
@@ -461,6 +461,24 @@
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdnBNNXNza3ZMYzd4MEVSOXl4ZlhaM0lZcEROWDNlSGV1MHpkNzBqVFFJUXBvWUQtazVKUk1EVEgxYUJ0V0dpN0o3UDhqb1pLSzZ1SlhVNmUxd3pWbHZYT3JXdmVyaEd2czlzSjlPNzQwOFdYSDF5dGkzYURqSFRHVWlpVGM0LXN5dFhxdHFiWGhQbThBYWRlQU00RElHWkh1S0NpWVNoMDZyUQ?oc=5",
      "publisher": "Cybersecurity Dive",
      "published": "2026-12-10"
+    },
+    {
+     "title": "トレンドマイクロ、顧客情報が流出 - 脆弱性「NemesIIS」悪用で",
+     "url": "https://www.security-next.com/194244",
+     "publisher": "Security NEXT",
+     "published": "2026-12-15"
+    },
+    {
+     "title": "Trend Micro discloses data breach after NemesIIS attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+     "publisher": "BleepingComputer",
+     "published": "2026-12-16"
+    },
+    {
+     "title": "トレンドマイクロにサイバー攻撃、利用者情報が漏えい…マイクロソフトの脆弱性悪用され防ぎきれず",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xUE1nOExaSzhIcm03aXBUZzdPWVZqeHJQWUhqOHItcVNLUTR2alZUUnpqTVdENjVkTzVSejRIN0lLMVM4ODlKZmVGUGVRdklkWExiWWdfN0RiR2lvUXhqZHRGSW0?oc=5",
+     "publisher": "読売新聞",
+     "published": "2026-12-15"
     }
    ],
    "timeline": [
@@ -547,10 +565,24 @@
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14WU5lOWhySmVjWldKT2NIWkFBN010RVNrM2JONnQ5NmNOQmNnZmtBNm5VSldNaGU1NzdnTEwxM3c2YzRlMmpqVUQ2VTFPTUs2ZkNRSDBKZnV3RDg3TF9nU3N5eFFNQXBrSzFQdGNOVldoTDBV?oc=5",
      "publisher": "BigGo ファイナンス",
      "title": "AI支援のハッカー集団、米Microsoft IISの脆弱性悪用で米航空宇宙局（NASA）や米エネルギー省などに侵入"
+    },
+    {
+     "date": "2026-12-16",
+     "note": "トレンドマイクロが、パートナー向けサイトでNemesIISを悪用されパスワードが漏洩したと公表。",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wajVrRlJDd3B1UmU3U1JOWUg1aHBfY1R4X2FQelhCSWpDRzZYTUs4QVBINjh0TEY3ell1NkFNQjJjZ2xDeEp2WUJqbVFhSnpObmFhT0FYclBWVVMxZGo5b0xvVkM2ZG85OHc?oc=5",
+     "publisher": "ITmedia",
+     "title": "トレンドマイクロ、パートナー向けサイトのパスワード漏洩 .NET Framework脆弱性「NemesIIS」悪用され"
+    },
+    {
+     "date": "2026-12-16",
+     "note": "複数のランサムウェアグループがNemesIIS脆弱性を標的に攻撃を仕掛けていると報じられた。",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTEJra180RjA4Q2ctcWZtZ3MzWVVrNjFPNzZ0YjJZVUcxT0lWcG5PdUFXYnVLbmR4UUJQTlJISWs4ZDNWcjNkOWVqRDVUZVV0TmxPVldERU1qRUsyeVlrOFAwWmVPUkJCXzg5QkxpZmg0Zy1EVlFFeVhOWVQ2WG81ZVhzc1RWX0o2dzk0cFpGd3ROMHJqQ01aQUp2cHRPd09D?oc=5",
+     "publisher": "Cybersecurity Dive",
+     "title": "Multiple ransomware groups hit Microsoft NemesIIS vulnerability"
     }
    ],
    "created_at": "2026-12-10T07:36:52+09:00",
-   "updated_at": "2026-12-15T07:39:06+09:00"
+   "updated_at": "2026-12-16T07:38:33+09:00"
   },
   {
    "id": "2026-12-09-australia-post-breach-5-million",
@@ -898,10 +930,17 @@
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWGNlcGpyUFRiclRwWHNyQS1IdU1MS1pMMXRoSV8zd0NDRWJqc3RmMnZNRUdUUzVXOTZnYVZXZlFlQTBDaDFiRWp4ZEpTSGwwbVNhNnRTU1RJVTJjV3RhNVQzdTEtallRNGU3Z0RzV055V3FyLVdLMDJJamNGYlljTzQ1SHRuTEVBNU5GaVpEeEY2c3NiQVpoRUpya0NzTTc5cDRscmRDOHdWSFF5ZE9fU3VTX1dhRTBYOXlHQWlTTERzZnU1Wk5jWTJCYWdBSlE?oc=5",
      "publisher": "The Guardian",
      "title": "Woolworths suffers $180m hit after cyber-attack as Australia Post stolen customer data offered for sale online"
+    },
+    {
+     "date": "2026-12-15",
+     "note": "サイバー攻撃の影響でWoolworthsの店舗では棚が空になり、オンラインショッピングも停止。食料供給への懸念からオーストラリア国内と隣国NZで注目が集まっている。",
+     "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+     "publisher": "SecurityWeek",
+     "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores"
     }
    ],
    "created_at": "2026-12-05T07:36:34+09:00",
-   "updated_at": "2026-12-15T07:39:16+09:00"
+   "updated_at": "2026-12-16T07:38:39+09:00"
   },
   {
    "id": "2026-12-04-linux-cve-2026-139281",
@@ -1310,9 +1349,17 @@
      "published": "2026-11-30"
     }
    ],
-   "timeline": [],
+   "timeline": [
+    {
+     "date": "2026-12-15",
+     "note": "ロリポップ！を運営するGMOが、不正アクセスを受けて一時停止していたレンタルサーバーサービスを再開すると発表した。侵入経路や流出全容の解明は引き続き進められているとみられる。",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LbDVOcjZGOXN6bnRoc1M4WVpEd25mcXMxcHNaMl9tMm5jeldTejZUNndSWFhCNjR5bm4ycWl5Z0ZESmctdjBMQk9WV1c0Q2lFZzQ1b2VZdU5kc1lKRVNPTnZzTE9CYUx2Mm51SmxuTWcwcXcwUVd4WHNpY1ktSDQ?oc=5",
+     "publisher": "Yahoo!ニュース",
+     "title": "GMO、レンタルサーバー再開へ 不正アクセスで一時停止（時事通信）"
+    }
+   ],
    "created_at": "2026-11-30T07:35:42+09:00",
-   "updated_at": "2026-11-30T07:35:42+09:00"
+   "updated_at": "2026-12-16T07:38:48+09:00"
   },
   {
    "id": "2026-11-27-sap-github-source-code-breach",
@@ -1594,10 +1641,17 @@
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSG84eHpCc3p3OXk0bVZHZEpUaUxVU19ackwtOTc2dlQtQzZJU0tJeV9aN2V6VklpUU55SG1OdVlkNEd3Rjk3ZG9UZXRrZjl0OVpXMFBtaEFrS25KWmVmZi04a2JZcGtOYnRHSWFUZEExYkNKbmJUMmdLOFFHZjZwaHZHOEc2bDdBLTVabktiTWJwV1lSSGNmUXQxbldoRTlvVWc?oc=5",
      "publisher": "合同会社ロケットボーイズ",
      "title": "京王電鉄、ランサムウェア被害などで通期業績予想を下方修正 営業収益30億円・営業利益20億円減、京王プレッソインの宿泊収入に影響|セキュリティニュースのセキュリティ対策Lab"
+    },
+    {
+     "date": "2026-12-16",
+     "note": "警察庁は、京王攻撃に関与したランサムウェアグループ「AKIRA」のインフラ運営者を国際共同捜査で拘束したと発表した。",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15VUt2TkVQRDlRS3JwQmZlcnB3d0Z4ZkYzWjBRVDd1dVhNdGFOUjhkN2YtalZUYzdLLWRYSEdSb2F4d2NMNTNjX3NnYmQwUDdaeERkVWNSZ1Brd0hPY2xLajRoOF9KSllaS0dFN2Qtb0hOMjZmeFFSeURLQlRCdE0?oc=5",
+     "publisher": "Yahoo!ニュース",
+     "title": "ランサムウェアグループ「AKIRA」インフラ運営者の身柄を国際共同捜査により拘束、警察庁が発表（INTERNET Watch）"
     }
    ],
    "created_at": "2026-11-25T07:37:37+09:00",
-   "updated_at": "2026-12-06T07:36:13+09:00"
+   "updated_at": "2026-12-16T07:39:37+09:00"
   },
   {
    "id": "2026-11-24-cisco-expressway-cve-2026-76466",
@@ -2358,10 +2412,17 @@
      "url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56960.html",
      "publisher": "ScanNetSecurity",
      "title": "VMware vCenter Server にVMware Directory Serviceにおける認証回避の脆弱性、脅威アクターによる悪用を確認"
+    },
+    {
+     "date": "2026-12-15",
+     "note": "米CISAは12月15日、vCenterの認証バイパス脆弱性CVE-2026-123903をKEVカタログに追加し、活発な悪用の証拠があると明らかにした。",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+     "publisher": "CISA Advisories",
+     "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog"
     }
    ],
    "created_at": "2026-11-20T07:35:57+09:00",
-   "updated_at": "2026-12-05T07:36:57+09:00"
+   "updated_at": "2026-12-16T07:39:56+09:00"
   },
   {
    "id": "2026-11-19-nginx-cve-2026-123007",
@@ -2821,10 +2882,17 @@
      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
      "publisher": "CISA Advisories",
      "title": "Siemens Desigo CC, Siveillance Control"
+    },
+    {
+     "date": "2026-12-15",
+     "note": "シーメンスは12月15日、Java4Shell（CVE-2026-114938）に関し、Private Mendix Platform向けのCSAFアドバイザリを公開した。",
+     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
+     "publisher": "CISA Advisories",
+     "title": "Siemens Private Mendix Platform"
     }
    ],
    "created_at": "2026-11-18T07:36:50+09:00",
-   "updated_at": "2026-12-10T07:37:48+09:00"
+   "updated_at": "2026-12-16T07:40:00+09:00"
   },
   {
    "id": "2026-11-17-rakuten-securities-breach",
