@@ -1,6 +1,49 @@
 {
- "generated_at": "2026-12-16T07:40:07+09:00",
+ "generated_at": "2026-12-17T07:39:34+09:00",
  "incidents": [
+  {
+   "id": "2026-12-17-cisco-asa-ftd-rce-cve-2026-131524",
+   "event_date": "2026-12-17",
+   "category": "vulnerability",
+   "region": "world",
+   "severity": "critical",
+   "title": "Cisco ASA/FTDファイアウォールにCVSS 10.0のリモートコード実行脆弱性、悪用確認",
+   "lead": "Ciscoは12月17日、Secure Firewall ASAおよびFTDソフトウェアにCVSSスコア10.0（最大深刻度）のリモートコード実行（RCE）脆弱性が存在し、すでに悪用が確認されていると警告した。認証不要で遠隔から攻撃可能なこの脆弱性は、デバイスの完全な乗っ取りを許す恐れがある。",
+   "cause": "脆弱性CVE-2026-131524は、Cisco Secure Firewall ASAおよびFTDのVPN機能に関連するコンポーネントに存在する。認証を必要とせずにリモートから攻撃可能で、細工したパケットを送信することで任意のコードをroot権限で実行できる。",
+   "impact": "影響を受けるデバイスは完全に制御を奪われる可能性があり、ネットワーク境界の防御が無力化される。Ciscoはすでに悪用を確認しており、世界中の企業・組織で広範な影響が懸念される。",
+   "ai_angle": "AIの関与は確認されていない。AI時代の実務への示唆として、CVSS 10.0の脆弱性が公表と同時に悪用されるケースが増えており、AIによる自動攻撃が一般化する前に、パッチ適用プロセスを完全自動化する仕組みの導入が急務である。",
+   "tags": [
+    "Cisco",
+    "ASA",
+    "FTD",
+    "RCE"
+   ],
+   "keywords": [
+    "CVE-2026-131524",
+    "Cisco ASA",
+    "Cisco FTD",
+    "Secure Firewall",
+    "VPN RCE"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+     "publisher": "BleepingComputer",
+     "published": "2026-12-17"
+    },
+    {
+     "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+     "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+     "publisher": "The Hacker News",
+     "published": "2026-12-17"
+    }
+   ],
+   "timeline": [],
+   "created_at": "2026-12-17T07:36:33+09:00",
+   "updated_at": "2026-12-17T07:36:33+09:00"
+  },
   {
    "id": "2026-12-15-justsystem-breach-148m",
    "event_date": "2026-12-15",
@@ -579,10 +622,31 @@
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTEJra180RjA4Q2ctcWZtZ3MzWVVrNjFPNzZ0YjJZVUcxT0lWcG5PdUFXYnVLbmR4UUJQTlJISWs4ZDNWcjNkOWVqRDVUZVV0TmxPVldERU1qRUsyeVlrOFAwWmVPUkJCXzg5QkxpZmg0Zy1EVlFFeVhOWVQ2WG81ZVhzc1RWX0o2dzk0cFpGd3ROMHJqQ01aQUp2cHRPd09D?oc=5",
      "publisher": "Cybersecurity Dive",
      "title": "Multiple ransomware groups hit Microsoft NemesIIS vulnerability"
+    },
+    {
+     "date": "2026-12-16",
+     "note": "トレンドマイクロがNemesIISを悪用され、パートナーポータルのユーザー名やパスワードが漏洩したと正式に公表。",
+     "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
+     "publisher": "SecurityWeek",
+     "title": "Trend Micro Hacked via NemesIIS Vulnerability"
+    },
+    {
+     "date": "2026-12-16",
+     "note": "トレンドマイクロ副社長が、5万台超の対策を1台がすり抜けたと説明し、自社も侵害を受けたことを認めた。",
+     "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news086.html",
+     "publisher": "ITmedia エンタープライズ",
+     "title": "トレンドマイクロ情報漏えい、副社長「われわれでさえ」侵害受けた 5万台超の対策を1台がすり抜ける"
+    },
+    {
+     "date": "2026-12-17",
+     "note": "ランサムウェアグループがNemesIISを悪用し、侵入から1分以内にランサムウェアを展開する攻撃手法が確認された。",
+     "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+     "publisher": "The Record",
+     "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug"
     }
    ],
    "created_at": "2026-12-10T07:36:52+09:00",
-   "updated_at": "2026-12-16T07:38:33+09:00"
+   "updated_at": "2026-12-17T07:37:12+09:00"
   },
   {
    "id": "2026-12-09-australia-post-breach-5-million",
@@ -1386,7 +1450,7 @@
     "S/4HANA",
     "サプライチェーン"
    ],
-   "status": "ongoing",
+   "status": "resolved",
    "sources": [
     {
      "title": "Software giant SAP confirms cyber incident amid reports of source code breach",
@@ -1435,10 +1499,17 @@
      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
      "publisher": "The Hacker News",
      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories"
+    },
+    {
+     "date": "2026-12-15",
+     "note": "GitHubが5月の社内リポジトリ流出の最終報告を発表。VS Code拡張機能で社員のトークンを盗まれ、約4300件のリポジトリが複製されたと確定。",
+     "url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57050.html",
+     "publisher": "ScanNetSecurity",
+     "title": "GitHubが5月の社内リポジトリ流出の最終報告、VS Code拡張機能で社員のトークンを盗んでリポジトリ約4300件複製"
     }
    ],
    "created_at": "2026-11-28T07:35:49+09:00",
-   "updated_at": "2026-12-15T07:39:30+09:00"
+   "updated_at": "2026-12-17T07:37:57+09:00"
   },
   {
    "id": "2026-11-27-switzerland-ai-agent-critical-infrastructure",
@@ -2419,10 +2490,17 @@
      "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
      "publisher": "CISA Advisories",
      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog"
+    },
+    {
+     "date": "2026-12-16",
+     "note": "公開PoCを複製した脅威アクターが、公表から5日後の11月29日からvCenterの脆弱性を悪用し始めたと報じられた。",
+     "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
+     "publisher": "SecurityWeek",
+     "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack"
     }
    ],
    "created_at": "2026-11-20T07:35:57+09:00",
-   "updated_at": "2026-12-16T07:39:56+09:00"
+   "updated_at": "2026-12-17T07:38:44+09:00"
   },
   {
    "id": "2026-11-19-nginx-cve-2026-123007",
@@ -3391,10 +3469,17 @@
      "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
      "publisher": "The Hacker News",
      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws"
+    },
+    {
+     "date": "2026-12-17",
+     "note": "PHP2Shell公表後、約550社がセキュリティベンダーに緊急対策を相談。相談企業の環境分析では、OSの延長サポートだけではPHPの脆弱性を修正できない構造が明らかになった。",
+     "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news087.html",
+     "publisher": "ITmedia エンタープライズ",
+     "title": "「10年前のPHP」が商用システムで動いている PHP2Shellで駆け込んだ550社の現実"
     }
    ],
    "created_at": "2026-11-17T19:35:54+09:00",
-   "updated_at": "2026-12-02T07:41:22+09:00"
+   "updated_at": "2026-12-17T07:38:55+09:00"
   },
   {
    "id": "2026-11-11-apache-http2-cve-2026-119618",
@@ -3457,10 +3542,24 @@
      "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
      "publisher": "The Hacker News",
      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups"
+    },
+    {
+     "date": "2026-12-10",
+     "note": "ASFがApache HTTP Server 2.4.72を公開。複数の脆弱性に対応し、HTTP/2有効サーバーでは更新が急務。",
+     "url": "https://jvn.jp/vu/JVNVU94419353/",
+     "publisher": "JVN 脆弱性情報",
+     "title": "Apache HTTP Server 2.4における複数の脆弱性（2026年12月09日）"
+    },
+    {
+     "date": "2026-12-15",
+     "note": "Apache HTTP Server 2.4に複数の脆弱性が報告され、2.4.72への更新が推奨されている。",
+     "url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57041.html",
+     "publisher": "ScanNetSecurity",
+     "title": "Apache HTTP Server 2.4に複数の脆弱性"
     }
    ],
    "created_at": "2026-11-17T19:36:10+09:00",
-   "updated_at": "2026-12-11T07:42:09+09:00"
+   "updated_at": "2026-12-17T07:39:25+09:00"
   }
  ]
 }
