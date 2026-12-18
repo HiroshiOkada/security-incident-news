@@ -1,6 +1,133 @@
 {
- "generated_at": "2026-12-18T07:37:56+09:00",
+ "generated_at": "2026-12-19T07:39:19+09:00",
  "incidents": [
+  {
+   "id": "2026-12-19-hmrc-breach-8-5-million",
+   "event_date": "2026-12-19",
+   "category": "breach",
+   "region": "world",
+   "severity": "critical",
+   "title": "英歳入関税庁（HMRC）、850万人のデータ流出を被害者に通知せず",
+   "lead": "英国のデータ保護監督機関である情報コミッショナー事務所（ICO）は、歳入関税庁（HMRC）が2017年に公表されたOracle WebLogic Serverの既知の脆弱性（CVE-2017-10271）を放置した結果、最大850万人分の個人情報が流出したにもかかわらず、被害者に通知していなかったとして、HMRCを厳しく非難した。",
+   "cause": "HMRCは2017年に公開されたOracle WebLogic Serverの脆弱性CVE-2017-10271（「容易に悪用可能」と評価）を長期間放置。攻撃者はこの脆弱性を悪用し、システムに侵入してデータを窃取した。",
+   "impact": "最大850万人の納税者の個人情報が流出したが、HMRCは被害者への通知を行わず、ICOの調査により今回明らかになった。流出したデータの種類や悪用状況は現時点で不明。",
+   "ai_angle": "AIの関与は確認されていない。本件は、AI時代においても基本的な脆弱性管理の徹底が不可欠であることを示している。AIによる自動パッチ適用や脆弱性スキャンの導入が、人的ミスや放置を防ぐ有効な手段となり得る。",
+   "tags": [
+    "データ漏えい",
+    "政府機関",
+    "脆弱性管理",
+    "WebLogic"
+   ],
+   "keywords": [
+    "HMRC",
+    "英国歳入関税庁",
+    "CVE-2017-10271",
+    "Oracle WebLogic",
+    "ICO",
+    "情報コミッショナー事務所",
+    "個人情報流出"
+   ],
+   "status": "resolved",
+   "sources": [
+    {
+     "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+     "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+     "publisher": "The Record",
+     "published": "2026-12-19"
+    }
+   ],
+   "timeline": [],
+   "created_at": "2026-12-19T07:36:50+09:00",
+   "updated_at": "2026-12-19T07:36:50+09:00"
+  },
+  {
+   "id": "2026-12-19-poland-energy-cyberattack",
+   "event_date": "2026-12-19",
+   "category": "breach",
+   "region": "world",
+   "severity": "high",
+   "title": "ポーランドのエネルギー大手2社がサイバー攻撃、ガソリンスタンドの販売に支障",
+   "lead": "ポーランドのエネルギー大手オルレン（Orlen）とタウロン（Tauron）がサイバー攻撃を受け、オルレンではランサムウェアにより燃料・ガス取引が停止、タウロンではデータ漏えいの可能性が調査されている。両社とも数千のガソリンスタンドを運営しており、販売業務に支障が出ている。",
+   "cause": "オルレンはランサムウェア攻撃を受け、システムが暗号化され業務が停止。タウロンは不正アクセスによるデータ漏えいの可能性を調査中。攻撃者の詳細や侵入経路は現時点で不明。",
+   "impact": "オルレンは欧州全域に数千のガソリンスタンドを展開しており、燃料・ガス取引が停止。タウロンでもサービス障害が発生し、両社とも顧客データの漏えいリスクに直面している。",
+   "ai_angle": "AIの関与は確認されていない。重要インフラ事業者は、AIを活用した異常検知システムを導入し、ランサムウェアなどの攻撃を早期に検知・封じ込める体制を整備することが急務である。",
+   "tags": [
+    "ランサムウェア",
+    "重要インフラ",
+    "エネルギー",
+    "業務停止"
+   ],
+   "keywords": [
+    "Orlen",
+    "Tauron",
+    "ポーランド",
+    "エネルギー",
+    "ランサムウェア",
+    "サイバー攻撃",
+    "ガソリンスタンド"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+     "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+     "publisher": "BleepingComputer",
+     "published": "2026-12-19"
+    },
+    {
+     "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+     "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+     "publisher": "The Record",
+     "published": "2026-12-19"
+    }
+   ],
+   "timeline": [],
+   "created_at": "2026-12-19T07:36:50+09:00",
+   "updated_at": "2026-12-19T07:36:50+09:00"
+  },
+  {
+   "id": "2026-12-19-kabaya-foods-cyberattack",
+   "event_date": "2026-12-19",
+   "category": "breach",
+   "region": "jp",
+   "severity": "high",
+   "title": "カバヤ食品に不正アクセス、全商品の出荷を停止",
+   "lead": "菓子メーカーのカバヤ食品は、不正アクセスを受け基幹システムを遮断したと発表した。これにより全商品のオンライン受注と製品出荷が停止しており、復旧時期は未定。",
+   "cause": "カバヤ食品のシステムに不正アクセスが発生。詳細な侵入経路や攻撃手法は調査中だが、基幹システムに影響が及んだため、同社はシステムを遮断した。",
+   "impact": "「タフグミ」など全商品の出荷が停止。オンライン受注も不能となり、復旧の見通しは立っていない。取引先や消費者への影響は長期化する可能性がある。",
+   "ai_angle": "AIの関与は確認されていない。本件は、製造業においてもサプライチェーン全体のサイバーセキュリティ対策が不可欠であることを示している。AIによる異常検知や自動復旧システムの導入が、事業継続性の向上に寄与する可能性がある。",
+   "tags": [
+    "不正アクセス",
+    "業務停止",
+    "製造業",
+    "サプライチェーン"
+   ],
+   "keywords": [
+    "カバヤ食品",
+    "不正アクセス",
+    "出荷停止",
+    "基幹システム",
+    "タフグミ"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "カバヤ食品が基幹システムを遮断 オンライン受注と製品出荷に影響し、復旧時期は未定 ｜Seizo Trend",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81R0pyRUhTbHBmdEdvZkdhMUtYR0hGdncwb2NYRER1cTNLRk5iMGY5aVFJLTF5bmxJOVhrOTJNNHk1dXN1aHFPdzhIaGxpVnc?oc=5",
+     "publisher": "ビジネス+IT",
+     "published": "2026-12-19"
+    },
+    {
+     "title": "カバヤ食品に不正アクセス 全商品の出荷停止（共同通信）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tYjRqTjF5WDd0MmUyTXAycWlXaDFhenk5NTdZQW5CUjh2R1NmNXI4dGlHbFNTN05KZ3FHV1ZqM0dTNkZ6T0dxSGZqWG82ZHRLNzlqRW5RNGRXVVdCYzFGYzJNbC1jY3M4QlYyendYUmFWcXNLeHJEaHJ5OFRiQXM?oc=5",
+     "publisher": "Yahoo!ニュース",
+     "published": "2026-12-18"
+    }
+   ],
+   "timeline": [],
+   "created_at": "2026-12-19T07:36:50+09:00",
+   "updated_at": "2026-12-19T07:36:50+09:00"
+  },
   {
    "id": "2026-12-17-alberta-cyberattack-data",
    "event_date": "2026-12-17",
