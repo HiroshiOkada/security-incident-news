@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T07:39:19+09:00",
+ "generated_at": "2026-12-20T07:37:22+09:00",
  "incidents": [
   {
    "id": "2026-12-19-hmrc-breach-8-5-million",
@@ -39,6 +39,44 @@
    "timeline": [],
    "created_at": "2026-12-19T07:36:50+09:00",
    "updated_at": "2026-12-19T07:36:50+09:00"
+  },
+  {
+   "id": "2026-12-19-nojima-data-breach",
+   "event_date": "2026-12-19",
+   "category": "breach",
+   "region": "jp",
+   "severity": "high",
+   "title": "ノジマ、モバイル会員の情報が最大1848万件漏えいか 社内のデータ分析システムに不正アクセス",
+   "lead": "家電量販店大手のノジマで、モバイル会員のメールアドレスなど最大1848万件の個人情報が漏えいした可能性があることが明らかになった。同社は社内のデータ分析用システムへの不正アクセスを確認したとしており、なぜ大量の顧客情報が一つの分析基盤から流出したのか、経緯の解明が焦点となる。",
+   "cause": "公表されている内容によれば、不正アクセスの入口は社内のデータ分析用システム。顧客情報を扱う基盤が外部から到達可能な形で運用されていた可能性があるとみられるが、侵入経路や認証情報の窃取方法などの技術的詳細は明らかにされていない。分析用途のシステムは利便性を優先して広い読み取り権限が付与されやすく、顧客データを一括して保持していた場合、一度の侵害で大量流出につながる。",
+   "impact": "漏えいした可能性があるのはモバイル会員のメールアドレスなど最大1848万件。氏名・住所・電話番号・決済情報などが含まれるかは不明で、被害規模の全容は確定していない。会員基盤のほぼ全体に相当する規模で、対象者への通知と、漏えい情報を悪用したフィッシング（偽メールによる認証情報の窃取）への注意喚起が課題となる。",
+   "ai_angle": "AIの関与は確認されていない。ただしデータ分析基盤はBI・AIツールとの連携のために外部接続と広い読み取り権限を持ちやすく、顧客データの「一括保管庫」になりがちである。分析用の複製データは機密区分ごとに分離し、抽出権限を最小化する設計が実務上の要点になる。",
+   "tags": [
+    "情報漏えい",
+    "不正アクセス",
+    "日本企業",
+    "小売"
+   ],
+   "keywords": [
+    "ノジマ",
+    "Nojima",
+    "モバイル会員",
+    "データ分析システム",
+    "不正アクセス",
+    "1848万件"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "ノジマ、モバイル会員のメアドなど最大1848万件漏えい 社内のデータ分析用システムに不正アクセス",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSTXRUNjAzSXdMSnZnME1lVHRlYm43YmNKdndHNjhOV185eHpBcktINlZSNldpNnFoRWk4YnVrUXd6ZVZ2TVdLR1R1LVZKSDgxaWpiQXRUS3R6MzBNc09aektGZTBLSHVqQmc?oc=5",
+     "publisher": "ITmedia",
+     "published": "2026-12-19"
+    }
+   ],
+   "timeline": [],
+   "created_at": "2026-12-20T07:35:29+09:00",
+   "updated_at": "2026-12-20T07:35:29+09:00"
   },
   {
    "id": "2026-12-19-poland-energy-cyberattack",
@@ -162,9 +200,17 @@
      "published": "2026-12-18"
     }
    ],
-   "timeline": [],
+   "timeline": [
+    {
+     "date": "2026-12-20",
+     "note": "アルバータ州の情報流出で、個人情報が影響を受けた可能性があるのは約35万人と報じられた。州が当初警告した500万人超を下回る規模となる可能性がある。",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XZTVHbm1PQzRBR0dFTUdueDkxS0RseHlwRU9xZUlzLWxzVzFGa3NoeXJySzdxTDNmZ05SLXpkT0FoLXREcTZVYUpNam9JblV6ZDRnYlhDOUx2SldZNzBXcXJ5R0MzUjNDQ0lrM1Q0djJUUnBzcEZhVE5tR3RSNDA?oc=5",
+     "publisher": "Yahoo Lifestyle Canada",
+     "title": "Alberta data breach may affect personal info for 350,000 people"
+    }
+   ],
    "created_at": "2026-12-18T07:35:27+09:00",
-   "updated_at": "2026-12-18T07:35:27+09:00"
+   "updated_at": "2026-12-20T07:35:34+09:00"
   },
   {
    "id": "2026-12-17-sap-netweaver-auth-bypass",
@@ -875,10 +921,31 @@
      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
      "publisher": "BleepingComputer",
      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks"
+    },
+    {
+     "date": "2026-12-17",
+     "note": "Microsoftは、パッチ適用後も残るリスクへの対処法として3つの対策を提言した。",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xTUZmSjRXSWVtVmp5ZXJqc2R1T2dQZzNZNnRwWldIdHp4b2ZjZG91V2N4dmxtLXFvd0YweXBmUUNOb0tEdThKeDRsTzZ4dTF5SkpEMm1rZVBYZUQ0aWJReTF2LU9ubUdlU2J5eW9NVW94QQ?oc=5",
+     "publisher": "ITmedia",
+     "title": "ARTEX、早速ASP.NETの脆弱性を悪用 Microsoftが提言する3つの対処法：パッチ適用でも残るリスク"
+    },
+    {
+     "date": "2026-12-18",
+     "note": "NemesIIS脆弱性を悪用したワーム型攻撃が確認された。",
+     "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+     "publisher": "SecurityWeek",
+     "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft"
+    },
+    {
+     "date": "2026-12-18",
+     "note": "NemesIISの悪用が2日で約3000組織に拡大した。",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFUjBfOVc5dWZLVHZjc1EtSGpxUVlIbkdlS09YZVYxRW10cjBoQzhSYmVSZlZCcGVzMWNYb0ZKX01TWl9ZLU9IbExzeXZiN2Iwcmcw?oc=5",
+     "publisher": "ZDNET Japan",
+     "title": "「NemesIIS」悪用が2日で約3000組織に拡大--AIで加速するサイバー攻撃への対応"
     }
    ],
    "created_at": "2026-12-10T07:36:52+09:00",
-   "updated_at": "2026-12-18T07:36:34+09:00"
+   "updated_at": "2026-12-20T07:36:16+09:00"
   },
   {
    "id": "2026-12-09-australia-post-breach-5-million",
@@ -2729,10 +2796,17 @@
      "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
      "publisher": "SecurityWeek",
      "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack"
+    },
+    {
+     "date": "2026-12-16",
+     "note": "米CISAは12月16日、vCenterの認証バイパス脆弱性CVE-2026-123903をKEVカタログに追加し、実際の悪用を確認したと発表した。",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+     "publisher": "The Hacker News",
+     "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks"
     }
    ],
    "created_at": "2026-11-20T07:35:57+09:00",
-   "updated_at": "2026-12-17T07:38:44+09:00"
+   "updated_at": "2026-12-20T07:37:11+09:00"
   },
   {
    "id": "2026-11-19-nginx-cve-2026-123007",
