@@ -25,7 +25,7 @@ scripts/build.py            … index.html と incidents/<id>.html を生成
 GitHub Pages (Actions でデプロイ)
 ```
 
-- 選定は LLM（既定: `deepseek/deepseek-v4.1-flash-1017`、失敗時 `deepseek/deepseek-v4-flash`）。`CURATOR_MODELS` で変更可。
+- 選定は LLM（既定: `deepseek/deepseek-v4.1-flash-1214`、失敗時 `deepseek/deepseek-v4-flash`）。`CURATOR_MODELS` で変更可。
 - 選ばれなかった候補は 5 日間スキップ（その後、成長した事件として再評価されます）。
 - 生成 HTML もリポジトリにコミットするので、ローカルで開けばそのまま読めます。
 

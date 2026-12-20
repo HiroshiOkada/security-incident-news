@@ -31,7 +31,7 @@ API_URL = "https://openrouter.ai/api/v1/chat/completions"
 MODELS = [
     m.strip()
     for m in os.environ.get(
-        "CURATOR_MODELS", "deepseek/deepseek-v4.1-flash-1017,deepseek/deepseek-v4-flash"
+        "CURATOR_MODELS", "deepseek/deepseek-v4.1-flash-1214,deepseek/deepseek-v4-flash"
     ).split(",")
     if m.strip()
 ]
