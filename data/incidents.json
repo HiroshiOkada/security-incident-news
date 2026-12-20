@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T07:37:22+09:00",
+ "generated_at": "2026-12-21T07:41:18+09:00",
  "incidents": [
   {
    "id": "2026-12-19-hmrc-breach-8-5-million",
@@ -41,6 +41,57 @@
    "updated_at": "2026-12-19T07:36:50+09:00"
   },
   {
+   "id": "2026-12-19-ppih-majica-breach",
+   "event_date": "2026-12-19",
+   "category": "breach",
+   "region": "jp",
+   "severity": "high",
+   "title": "ドン・キホーテの電子マネー「majica」に不正アクセス、顧客情報約75万件が流出 クレカ番号547件・パスポート番号も",
+   "lead": "ドン・キホーテなどを展開するパン・パシフィック・インターナショナルホールディングス（PPIH）の電子マネー「majica」に関わるシステムが不正アクセスを受け、顧客・取引先の情報が最大約75万件流出した。クレジットカード番号547件のほか、パスポート番号や銀行口座番号も含まれる。",
+   "cause": "PPIHは電子マネー「majica」関連システムへの不正アクセスを確認したと公表した。侵入経路や原因となった脆弱性は公表時点で明らかになっておらず、不明である。カード番号や旅券番号といった機微情報を保持する会員系システムが外部から操作された点が問題の核心で、アクセス権限の設計と保管データ範囲の見直しが焦点となる。",
+   "impact": "流出した可能性があるのは顧客・取引先の情報で、規模は約75万件。内訳としてクレジットカード番号547件、パスポート番号、銀行口座番号、電話番号、氏名などが含まれる。会員基盤の信用に直結する事案で、カード不正利用やなりすまし、フィッシングといった二次被害が懸念される。",
+   "ai_angle": "AIの関与は確認されていない。ただし、カード番号・旅券番号・口座番号が同一の漏えいで揃うと、生成AIで文面を自然化したフィッシングや他社漏えいデータとの自動突合によるなりすましの精度が上がる。実務では、該当するカード番号547件の再発行と高機密属性の保有者への個別通知を、会員全体への一斉通知より先に打つ優先順位付けが有効となる。",
+   "tags": [
+    "情報漏えい",
+    "小売",
+    "電子マネー",
+    "日本"
+   ],
+   "keywords": [
+    "ドン・キホーテ",
+    "majica",
+    "PPIH",
+    "パン・パシフィック・インターナショナルホールディングス",
+    "不正アクセス",
+    "クレジットカード番号",
+    "パスポート番号"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "ドン・キホーテなど展開PPIH 不正アクセスで顧客・取引先情報約75万件流出 電話番号・氏名・銀行口座番号・パスポート番号など含まれる",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kWGZLRUp5Skl1SjNHbjRLMDY4U2dvckh5X1FLTkM2aktIYktqQUlMbElkOXNpTUI1Z2djVTRoSEFNdjVNdlpYcGVIVmNfanYweDUyb3ljTE5oQnR0SDZaemJfbTlDeXE0c2kzSEVjbl9iMUlk?oc=5",
+     "publisher": "TBS NEWS DIG",
+     "published": "2026-12-20"
+    },
+    {
+     "title": "ドンキ系74万件顧客情報漏えい クレカ、パスポート番号も（共同通信）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5US1JNamd6aFhYdzNzM2lIYzhZY3FhRHRDODlOb0hHZEpFWmgyYnMyU2hVQzUtLWVKc2RfamVJdUp4ZGZmQ0tQMGg2V1Y4THR5THVKVHppWF9acUF2RVF5dnVUMUUtOHIzU1ZYQTVxdzdLQ2NJdUlWQUU4Q1lxSEk?oc=5",
+     "publisher": "Yahoo!ニュース",
+     "published": "2026-12-20"
+    },
+    {
+     "title": "ドンキ「majica」に不正アクセス、顧客情報約75万件流出 クレカ番号547件も",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CZ2xnTldaeGpVaE1qdjJROEtPSFJLbG1CZDNjNGZiUGNYWl9QYlhGUFB3UEs2czF0LUJ5U0JmZnZZWXp3TGZnVmxHUGhINklpaU5JVndKLWdyVmNxbk1mYzFhU0JpWGFUamJpVV9TUlhMMGFSQUNxaG5sSnZaTGc?oc=5",
+     "publisher": "Yahoo!ニュース",
+     "published": "2026-12-19"
+    }
+   ],
+   "timeline": [],
+   "created_at": "2026-12-21T07:37:51+09:00",
+   "updated_at": "2026-12-21T07:37:51+09:00"
+  },
+  {
    "id": "2026-12-19-nojima-data-breach",
    "event_date": "2026-12-19",
    "category": "breach",
@@ -74,9 +125,17 @@
      "published": "2026-12-19"
     }
    ],
-   "timeline": [],
+   "timeline": [
+    {
+     "date": "2026-12-19",
+     "note": "ノジマの不正アクセスは11月に続く2度目の大規模事案で、流出した可能性がある約1848万件には従業員の情報も含まれることが分かった。",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lRkhaX2o1UjNDanpEdFNWUkpFNVpJWS1aVGhvcjhGTWR3bEVDMXJNR0RNMW9PRkk1OUZ3ZTdYY010TG5HRVV5bzdvM3NPRXlLbkFMMDFQeW5WVkNXdHpTVjhkUnlJQk1acDMyLWJjb2NOT2dGVEJVVTVneVU4UW8?oc=5",
+     "publisher": "Yahoo!ニュース",
+     "title": "ノジマ、会員情報が最大約1,848万件漏えい 11月に続く2度目の大規模事案、従業員も（ビジネス＋IT）"
+    }
+   ],
    "created_at": "2026-12-20T07:35:29+09:00",
-   "updated_at": "2026-12-20T07:35:29+09:00"
+   "updated_at": "2026-12-21T07:38:03+09:00"
   },
   {
    "id": "2026-12-19-poland-energy-cyberattack",
@@ -246,9 +305,17 @@
      "published": "2026-12-17"
     }
    ],
-   "timeline": [],
+   "timeline": [
+    {
+     "date": "2026-12-21",
+     "note": "SAP NetWeaverのSAML認証バイパス脆弱性はCVE-2026-120017と識別され、実際に悪用されているとして米CISAがKEVカタログに追加した。",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUDdxLXYxaWliLVpPdUl5TGRrRjR4X2ZOaS0xMVFwb1VuVXN2RjdLMExZbUk1Y05TY2F4RThTRWY2YjAtNmJpUVRGWjRRS1BSOEgyNWwyaHRqYVMtM0huMTdzWkE4T1JQeU5vQ05HT1JMMjRJZmhNZERRcmJUOENPejE3aHZNWjU0bkhkQQ?oc=5",
+     "publisher": "Pasquale Pillitteri",
+     "title": "SAP NetWeaverのSAML脆弱性CVE-2026-120017が悪用され、CISAがKEVに追加"
+    }
+   ],
    "created_at": "2026-12-18T07:35:27+09:00",
-   "updated_at": "2026-12-18T07:35:27+09:00"
+   "updated_at": "2026-12-21T07:38:07+09:00"
   },
   {
    "id": "2026-12-17-cisco-asa-ftd-rce-cve-2026-131524",
@@ -705,10 +772,17 @@
      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news069.html",
      "publisher": "ITmedia エンタープライズ",
      "title": "楽天証券の情報漏えいで集団訴訟へ、IT担当役員も被告に"
+    },
+    {
+     "date": "2026-12-21",
+     "note": "三木谷会長が36日ぶりのX投稿で楽天モバイルを宣伝したが、情報漏えいには触れず、批判が相次いでいる。",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMm1JWU9qVnRxWk0xTmhNd2xELVNtLWhxaGotc3loczFiXzFETXhKOTJBaG9rSWFoNjJ2UDVfQzdLTWdjVzhRbERoYldoSkVYdk5NUE5RX3Jrc0ZldzFWYVNxN0tEeW9BaGlUMklMWEkxbDRzWGlTX0FoazNpODFDaVJpR3lpc0tV?oc=5",
+     "publisher": "Yahoo!ニュース",
+     "title": "三木谷会長、36日ぶりのX投稿は楽天モバイルの宣伝だけ。楽天証券の情報漏えいに触れず批判が相次ぐ #エキスパートトピ"
     }
    ],
    "created_at": "2026-12-11T07:38:07+09:00",
-   "updated_at": "2026-12-15T07:38:42+09:00"
+   "updated_at": "2026-12-21T07:38:48+09:00"
   },
   {
    "id": "2026-12-09-nemesiis-cve-2026-142748",
@@ -902,6 +976,13 @@
      "title": "トレンドマイクロ情報漏えい、副社長「われわれでさえ」侵害受けた 5万台超の対策を1台がすり抜ける"
     },
     {
+     "date": "2026-12-16",
+     "note": "ハッカーがNemesIISの悪用から57秒でランサムウェア攻撃に移行する手法が確認された。",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZTJiLXA1eHNOOW9BdjRvYS15SWE0OVVGbUlWSkdGeW5ERHBEZ3p5TUZXVG5UYjVwajJlZmRPbUNoWWpLd2pST2RPWjVOaGFJQ1pJTVEyeGVocExiUWR3aWJqMWZhVHBLaEYyT29DMUJIQjdJVF80Y3J3TDZBcEt0VUdZUGdTbmJqOFZraHNLdTJoajBfMUM2VHB0LXhwRG9HU0lFTVJ3am9ibVcwdHdQWnJZYw?oc=5",
+     "publisher": "CSO Online",
+     "title": "Hackers turn NemesIIS exploit into ransomware attack in 57 seconds"
+    },
+    {
      "date": "2026-12-17",
      "note": "ランサムウェアグループがNemesIISを悪用し、侵入から1分以内にランサムウェアを展開する攻撃手法が確認された。",
      "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
@@ -942,10 +1023,17 @@
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFUjBfOVc5dWZLVHZjc1EtSGpxUVlIbkdlS09YZVYxRW10cjBoQzhSYmVSZlZCcGVzMWNYb0ZKX01TWl9ZLU9IbExzeXZiN2Iwcmcw?oc=5",
      "publisher": "ZDNET Japan",
      "title": "「NemesIIS」悪用が2日で約3000組織に拡大--AIで加速するサイバー攻撃への対応"
+    },
+    {
+     "date": "2026-12-20",
+     "note": "NemesIIS脆弱性を悪用した攻撃がランサムウェアにエスカレートしていると報じられた。",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbGR4Z3pMREJOM0VoNk1HdWtyRFhMSks2anZGbFRrR1JEQ0o1cEZubFg2LXBjZ1RWZzNHR2pFNEJua0Z2amZadmhhaG9GQzFyVGRTNFF1UG94SFFYSFZvNktiQjFoNHplLTljTE5xakdHYk9HSHh4VU56YmlrS01LSmFWUHR2ZlJ2Znk1VTdmMGhiVzlFc0I3VDVRTGRNbC1mX3k3YWJRMGdEbzBKSW5FeGk4RmxCVHVEVkNXb2VqbFV1N3NLYk1rRlp4TDJJQQ?oc=5",
+     "publisher": "Help Net Security",
+     "title": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware"
     }
    ],
    "created_at": "2026-12-10T07:36:52+09:00",
-   "updated_at": "2026-12-20T07:36:16+09:00"
+   "updated_at": "2026-12-21T07:39:13+09:00"
   },
   {
    "id": "2026-12-09-australia-post-breach-5-million",
