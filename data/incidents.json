@@ -1,6 +1,63 @@
 {
- "generated_at": "2026-12-21T08:13:23+09:00",
+ "generated_at": "2026-12-22T07:38:49+09:00",
  "incidents": [
+  {
+   "id": "2026-12-21-smtb-bank-data-breach",
+   "event_date": "2026-12-21",
+   "category": "breach",
+   "region": "jp",
+   "severity": "critical",
+   "title": "三井住友信託銀行に不正アクセス、最大約377万件の顧客情報が漏えいか 暗証番号850件も",
+   "lead": "三井住友信託銀行で不正アクセスが発生し、最大約377万件の顧客情報が漏えいした可能性があると同社が公表した。振込先の口座番号に加え、キャッシュカードの暗証番号約850件や確定拠出年金の加入者情報も含まれると報じられている。",
+   "cause": "同社システムへの不正アクセスによるもの。侵入経路や原因の詳細は候補情報では明らかになっていない。暗証番号を含む情報が外部に持ち出された可能性が指摘されており、認証情報そのものが標的となった形とみられる。",
+   "impact": "最大約377万件の顧客情報が影響を受けた可能性がある。口座番号や振込先情報、暗証番号約850件、確定拠出年金の加入者情報が含まれるとされ、預金の不正引き出しやなりすましなど二次被害への警戒が必要になる。漏えい件数は調査中で、確定値は不明。",
+   "ai_angle": "AIの関与は確認されていない。暗証番号のような認証情報が漏えいすると、AIを用いた自動化された不正ログイン試行やなりすましに悪用され得るため、金融機関は漏えい前提の口座凍結・再発行手順と取引監視ルールの即時見直しを事前に整備しておく必要がある。",
+   "tags": [
+    "金融",
+    "情報漏えい",
+    "不正アクセス",
+    "日本"
+   ],
+   "keywords": [
+    "三井住友信託銀行",
+    "SMBC Trust Bank",
+    "暗証番号",
+    "377万件",
+    "確定拠出年金",
+    "不正アクセス",
+    "口座情報"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "三井住友信託銀行で最大約377万件の顧客情報漏えいか 振込先の口座番号やキャッシュカードの暗証番号も",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DWkhSRFNZMDZtdmlsbmtJbjJYWTFJZG1KTjZZTThtUWVoLWh6LXhzd3R6anc5UVlqak1PM3p3V2lDRlR1UGZxQWs5NDcxSmF0WVdWRFVyOUR0bEQ1bFExWWFhMFJaZlhSRmc?oc=5",
+     "publisher": "ITmedia",
+     "published": "2026-12-21"
+    },
+    {
+     "title": "三井住友信託銀、暗証番号850件漏えいの可能性 不正アクセスで",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ0NxZFFna2pZcjNhTjRVQllGbWdHa3k0b1Bkd2hLUnJYbUdJTHlEYmNzcUdLOGNaVGtfUHg0czBLTjVOUlZHemVlTk9CX1BFZW10Q3ZLeHp5SjhnWjhvSUFOMkRNb0tUUk1TaXRIUFdXRXBnYmZXMU9VNm1vZlNKSHBMZXJBcDFHQjhWa3JZWTRXdw?oc=5",
+     "publisher": "Reuters",
+     "published": "2026-12-21"
+    },
+    {
+     "title": "三井住友信託銀行 不正アクセスで個人情報最大377万件が漏えいの可能性 口座情報や暗証番号も含まれる",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4wTmdKNmtfQ0tOcG9GZUZqS2taSFVwRG9OYy1Ib3BGdnV5VnZjX09PYzdVcjFmMGdDdVY5OTFYMDhYWWhWSjZUeHBNU1FScUN6cWNVSE1Baw?oc=5",
+     "publisher": "TBS NEWS DIG",
+     "published": "2026-12-21"
+    },
+    {
+     "title": "三井住友信託銀行 確定拠出年金の加入者情報漏えいの可能性",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SdGdhbzBjXzZqekhXLWNCUGFRWVhJVTNMZjd0VlpHZDhmeXZmZWlYdThOQnptM2dkTm1zekxUYVpOYjNvVGIxZkNvYlpkYkoyQU5IOGZPazRYamJXa3N3?oc=5",
+     "publisher": "NHKニュース",
+     "published": "2026-12-21"
+    }
+   ],
+   "timeline": [],
+   "created_at": "2026-12-22T07:35:57+09:00",
+   "updated_at": "2026-12-22T07:35:57+09:00"
+  },
   {
    "id": "2026-12-21-servicenow-rce-cve-2026-138442",
    "event_date": "2026-12-21",
@@ -37,6 +94,46 @@
    "timeline": [],
    "created_at": "2026-12-21T08:11:39+09:00",
    "updated_at": "2026-12-21T08:11:39+09:00"
+  },
+  {
+   "id": "2026-12-21-keycloak-auth-bypass-exploited",
+   "event_date": "2026-12-21",
+   "category": "vulnerability",
+   "region": "world",
+   "severity": "high",
+   "title": "認証基盤「Keycloak」に重大な認証バイパス脆弱性、悪用で管理者アカウント奪取の報告",
+   "lead": "オープンソースのID管理・シングルサインオン基盤「Keycloak」に、パスワードも多要素認証（MFA）も経ずにユーザーアカウントを乗っ取れる重大な認証バイパス脆弱性があり、実際の攻撃での悪用が報告されている。管理者アカウントも標的になり得るという。",
+   "cause": "認証処理の欠陥により、パスワードの入力やMFAの完了なしにアカウント奪取が可能になる認証バイパス。CVE番号や影響バージョン、修正状況は候補情報では不明。",
+   "impact": "Keycloakは多数の企業・政府系システムでSSO（シングルサインオン）の認証基盤として使われており、管理者権限が奪取された場合は配下アプリケーションへ広範に影響が及ぶ恐れがある。被害規模は不明。",
+   "ai_angle": "AIの関与は確認されていない。KeycloakのようなIDプロバイダーはAIエージェントに権限を委譲する際の認証の要でもあるため、認証基盤の侵害を前提に、権限の最小化とセッション失効・トークン無効化の手順を事前に確認しておくことが実務上の課題となる。",
+   "tags": [
+    "脆弱性",
+    "認証バイパス",
+    "悪用確認",
+    "オープンソース"
+   ],
+   "keywords": [
+    "Keycloak",
+    "認証バイパス",
+    "authentication bypass",
+    "MFA",
+    "SSO",
+    "IdP",
+    "CVE",
+    "悪用"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+     "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+     "publisher": "BleepingComputer",
+     "published": "2026-12-21"
+    }
+   ],
+   "timeline": [],
+   "created_at": "2026-12-22T07:35:57+09:00",
+   "updated_at": "2026-12-22T07:35:57+09:00"
   },
   {
    "id": "2026-12-19-hmrc-breach-8-5-million",
@@ -1082,10 +1179,17 @@
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbGR4Z3pMREJOM0VoNk1HdWtyRFhMSks2anZGbFRrR1JEQ0o1cEZubFg2LXBjZ1RWZzNHR2pFNEJua0Z2amZadmhhaG9GQzFyVGRTNFF1UG94SFFYSFZvNktiQjFoNHplLTljTE5xakdHYk9HSHh4VU56YmlrS01LSmFWUHR2ZlJ2Znk1VTdmMGhiVzlFc0I3VDVRTGRNbC1mX3k3YWJRMGdEbzBKSW5FeGk4RmxCVHVEVkNXb2VqbFV1N3NLYk1rRlp4TDJJQQ?oc=5",
      "publisher": "Help Net Security",
      "title": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware"
+    },
+    {
+     "date": "2026-12-22",
+     "note": "米司法省はNemesIIS悪用の可能性がある攻撃を受け、廃止予定の旧システムを停止した。緊急通知データやクラウドの脆弱性情報が流出した恐れがある。",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRjhUZmRoY0hpdXhTWmFiOEl2R3NBWkxPci1GbklLNHBobG5mMXdvNzA5UjJjalA4blFpMmhyQlNROGFoWHEzcmdfQ2Y1VVViNW1uZ2xxOUE0VXRTUW0tcTh2WW5GRjNlYjhxR0ZvYl92THBjTC1POExDdXlzTmFQVHVzci13RDVQRlh4ZkQwM3I0d0pKb00wRlBmTEtURll1?oc=5",
+     "publisher": "合同会社ロケットボーイズ",
+     "title": "米司法省（DOJ）にサイバー攻撃、廃止予定の旧システムを停止 NemesIISの悪用か、緊急通知データやクラウドの脆弱性情報流出の恐れ|セキュリティニュースのセキュリティ対策Lab"
     }
    ],
    "created_at": "2026-12-10T07:36:52+09:00",
-   "updated_at": "2026-12-21T08:12:28+09:00"
+   "updated_at": "2026-12-22T07:36:13+09:00"
   },
   {
    "id": "2026-12-09-australia-post-breach-5-million",
@@ -3204,10 +3308,24 @@
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93Y1ZELUJBSWI1aC12czl3SVl3VkhZS1U5RzgzQkM1c2w2djlvMmd2NTFTeDU4dmVDOUlEOGpVZXI0X3JqM2d5X1hUUDhYbDhBTDhXVXNPOXhzQzFyYVV5dGdWQUJrNUp4WVJWeXlBaGswVG1iVU1MRlhfYWdVVnM?oc=5",
      "publisher": "Yahoo!ニュース",
      "title": "楽天証券の外部委託先へ不正アクセス、顧客情報最大計１６３万２０００件漏えい（読売新聞オンライン）"
+    },
+    {
+     "date": "2026-12-21",
+     "note": "三井住友信託銀行で最大約377万件の顧客情報漏えいが判明。振込先口座番号やキャッシュカードの暗証番号も含まれるとみられる。",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DWkhSRFNZMDZtdmlsbmtJbjJYWTFJZG1KTjZZTThtUWVoLWh6LXhzd3R6anc5UVlqak1PM3p3V2lDRlR1UGZxQWs5NDcxSmF0WVdWRFVyOUR0bEQ1bFExWWFhMFJaZlhSRmc?oc=5",
+     "publisher": "ITmedia",
+     "title": "三井住友信託銀行で最大約377万件の顧客情報漏えいか 振込先の口座番号やキャッシュカードの暗証番号も"
+    },
+    {
+     "date": "2026-12-21",
+     "note": "三井住友信託銀行で暗証番号850件の漏えい可能性が判明。不正アクセスによるもの。",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ0NxZFFna2pZcjNhTjRVQllGbWdHa3k0b1Bkd2hLUnJYbUdJTHlEYmNzcUdLOGNaVGtfUHg0czBLTjVOUlZHemVlTk9CX1BFZW10Q3ZLeHp5SjhnWjhvSUFOMkRNb0tUUk1TaXRIUFdXRXBnYmZXMU9VNm1vZlNKSHBMZXJBcDFHQjhWa3JZWTRXdw?oc=5",
+     "publisher": "Reuters",
+     "title": "三井住友信託銀、暗証番号850件漏えいの可能性 不正アクセスで"
     }
    ],
    "created_at": "2026-11-19T00:13:44+09:00",
-   "updated_at": "2026-12-11T07:41:26+09:00"
+   "updated_at": "2026-12-22T07:38:25+09:00"
   },
   {
    "id": "2026-11-18-puppet-enterprise-rce-cve-2026-115731",
