@@ -1,6 +1,43 @@
 {
- "generated_at": "2026-12-22T07:38:49+09:00",
+ "generated_at": "2026-12-23T07:37:26+09:00",
  "incidents": [
+  {
+   "id": "2026-12-23-sompo-data-breach-27-million",
+   "event_date": "2026-12-23",
+   "category": "breach",
+   "region": "jp",
+   "severity": "critical",
+   "title": "損保ジャパン、最大2757万件の顧客情報漏えいの可能性を公表",
+   "lead": "損害保険ジャパン（Sompo Japan Insurance）は、今月初めに公表したサイバーセキュリティインシデントにより、最大2757万件の顧客データが流出した可能性があると発表した。国内保険業界で過去最大級の情報漏えいとなる恐れがある。",
+   "cause": "攻撃者は損保ジャパンの内部システムに不正アクセスし、顧客データベースに保存されていた記録を取得したとみられる。具体的な侵入経路や脆弱性は現時点で明らかにされていないが、調査が継続中。",
+   "impact": "流出した可能性があるのは最大2757万件の顧客データで、氏名、住所、電話番号、保険契約情報などが含まれるとみられる。金融庁への報告や被害者への個別通知が進められているが、全容解明には時間を要する見通し。",
+   "ai_angle": "AIの関与は確認されていない。本件は大規模な個人情報データベースの保護がいかに重要かを改めて示しており、AI時代においては、AIによる異常検知やアクセスパターン分析を従来のセキュリティ対策に組み込み、大規模データベースへの不正アクセスを早期に発見する仕組みが不可欠である。",
+   "tags": [
+    "情報漏えい",
+    "保険",
+    "個人情報",
+    "大規模"
+   ],
+   "keywords": [
+    "損保ジャパン",
+    "Sompo Japan Insurance",
+    "情報漏えい",
+    "2757万件",
+    "顧客データ"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+     "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+     "publisher": "BleepingComputer",
+     "published": "2026-12-23"
+    }
+   ],
+   "timeline": [],
+   "created_at": "2026-12-23T07:36:34+09:00",
+   "updated_at": "2026-12-23T07:36:34+09:00"
+  },
   {
    "id": "2026-12-21-smtb-bank-data-breach",
    "event_date": "2026-12-21",
@@ -54,9 +91,17 @@
      "published": "2026-12-21"
     }
    ],
-   "timeline": [],
+   "timeline": [
+    {
+     "date": "2026-12-22",
+     "note": "三井住友信託銀行は、確定拠出年金の案内システム「三井住友信託ライフガイド」と関連システムへの不正アクセスを確認し、顧客の個人情報が流出した可能性があると明らかにした。",
+     "url": "https://www.security-next.com/194537",
+     "publisher": "Security NEXT",
+     "title": "確定拠出年金の案内システムで個人情報流出か - 三井住友信託銀"
+    }
+   ],
    "created_at": "2026-12-22T07:35:57+09:00",
-   "updated_at": "2026-12-22T07:35:57+09:00"
+   "updated_at": "2026-12-23T07:36:35+09:00"
   },
   {
    "id": "2026-12-21-servicenow-rce-cve-2026-138442",
@@ -91,9 +136,17 @@
      "published": "2026-12-21"
     }
    ],
-   "timeline": [],
+   "timeline": [
+    {
+     "date": "2026-12-22",
+     "note": "CISAは12月22日、ServiceNow AI Platformの脆弱性CVE-2026-138442を、悪用の証拠があるとして既知悪用脆弱性（KEV）カタログに追加した。",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+     "publisher": "CISA Advisories",
+     "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog"
+    }
+   ],
    "created_at": "2026-12-21T08:11:39+09:00",
-   "updated_at": "2026-12-21T08:11:39+09:00"
+   "updated_at": "2026-12-23T07:36:37+09:00"
   },
   {
    "id": "2026-12-21-keycloak-auth-bypass-exploited",
@@ -1544,10 +1597,17 @@
      "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
      "publisher": "SecurityWeek",
      "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores"
+    },
+    {
+     "date": "2026-12-22",
+     "note": "豪政府は、Woolworthsを含む一連のサイバー攻撃について、国家主体ではなく犯罪グループによるものと特定した。オンライン販売停止や配送停止に至った攻撃の背後は犯罪組織とみられる。",
+     "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
+     "publisher": "SecurityWeek",
+     "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks"
     }
    ],
    "created_at": "2026-12-05T07:36:34+09:00",
-   "updated_at": "2026-12-16T07:38:39+09:00"
+   "updated_at": "2026-12-23T07:36:57+09:00"
   },
   {
    "id": "2026-12-04-linux-cve-2026-139281",
@@ -1590,9 +1650,17 @@
      "published": "2026-12-04"
     }
    ],
-   "timeline": [],
+   "timeline": [
+    {
+     "date": "2026-12-19",
+     "note": "Google Project ZeroのJann Horn氏が、通常の単一TCP接続だけで重大なLinuxカーネル脆弱性を再現できる手法を公開した。Multipath TCPが無効なサーバーも影響を受ける可能性がある。",
+     "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+     "publisher": "The Hacker News",
+     "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP"
+    }
+   ],
    "created_at": "2026-12-04T07:39:32+09:00",
-   "updated_at": "2026-12-04T07:39:32+09:00"
+   "updated_at": "2026-12-23T07:36:59+09:00"
   },
   {
    "id": "2026-12-04-doordash-ai-powered-breach",
@@ -3054,10 +3122,17 @@
      "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
      "publisher": "The Hacker News",
      "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks"
+    },
+    {
+     "date": "2026-12-18",
+     "note": "ブロードコムは12月18日、VMware ESXやvCenterなどに影響する13件の脆弱性を修正する更新を公開した。うち3件はクリティカルで、VMエスケープやホスト上での任意コード実行につながる可能性があるという。",
+     "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+     "publisher": "The Hacker News",
+     "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts"
     }
    ],
    "created_at": "2026-11-20T07:35:57+09:00",
-   "updated_at": "2026-12-20T07:37:11+09:00"
+   "updated_at": "2026-12-23T07:37:16+09:00"
   },
   {
    "id": "2026-11-19-nginx-cve-2026-123007",
