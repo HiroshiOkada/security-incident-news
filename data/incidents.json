@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T12:21:42+09:00",
+ "generated_at": "2026-12-24T07:37:21+09:00",
  "incidents": [
   {
    "id": "2026-12-23-sompo-data-breach-27-million",
@@ -37,6 +37,56 @@
    "timeline": [],
    "created_at": "2026-12-23T07:36:34+09:00",
    "updated_at": "2026-12-23T07:36:34+09:00"
+  },
+  {
+   "id": "2026-12-23-kentucky-data-breach",
+   "event_date": "2026-12-23",
+   "category": "breach",
+   "region": "jp",
+   "severity": "high",
+   "title": "ケンタッキー、最大1745万人分の顧客情報流出か 第三者サービス経由で不正アクセス",
+   "lead": "日本ケンタッキー・フライド・チキンは12月23日、第三者サービスを介した不正アクセスにより、最大約1745万人分の顧客情報が流出した可能性があると発表した。同社は「クリスマス予約の受け取り」など店舗運営は通常通り継続していると説明している。",
+   "cause": "同社が利用する外部の顧客管理システムに不正アクセスがあり、氏名、住所、電話番号、メールアドレス、会員番号、誕生日、性別、購入履歴などの情報が流出した可能性がある。クレジットカード情報はシステム上に保持していないため流出していないとしている。",
+   "impact": "最大1745万人分の顧客情報が流出した可能性があり、これは日本の外食産業では過去最大級の情報漏えい規模となる。現時点で二次被害の報告はないが、フィッシング詐欺など悪用のリスクがある。",
+   "ai_angle": "AIの関与は確認されていない。ただし、この規模のデータが流出した場合、攻撃者がAIを活用して大量の個人情報から標的型フィッシングを自動生成するリスクが高まる。企業は流出情報の悪用パターンをAIで監視し、顧客への注意喚起を迅速に行う必要がある。",
+   "tags": [
+    "情報漏えい",
+    "不正アクセス",
+    "ケンタッキー",
+    "サプライチェーン"
+   ],
+   "keywords": [
+    "日本ケンタッキー",
+    "KFC",
+    "情報漏えい",
+    "不正アクセス",
+    "顧客情報",
+    "1745万人"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "ケンタッキー 最大1700万人余の情報漏えいの可能性 | NHKニュース | サイバー攻撃、ＡＩ・ネット・ＩＴ、企業・経営",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GdFladGhDZjFXSWh4czdHaDFHSGNQOWx1dHFvQ0dKSjQtMS1udFJ4RUlZaWZjNWppWTBTbjRxclQ2S2s5a18tSnozSnVKUmV5Mk83Ni0xWE9zOVpjRHVB?oc=5",
+     "publisher": "NHKニュース",
+     "published": "2026-12-23"
+    },
+    {
+     "title": "ケンタッキー、最大1745万人分の情報流出か？ 「クリスマス予約の受け取り」は通常通り、影響範囲は",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GT0EwQmxqRGJmQm5ZMlFyLTJqMHBXLTlvSjVGNVNpeHp2emNuNVM2X19sZGJNM0E0dW8tWW5jLVZjeU9OdXU0TFpidDRSY1BfWWN5STNkY3RXcDNvQnBNNWZsTm5fMm9UeW9EZlpUc2RpS25odkZ1LUQ3MGRXUm8?oc=5",
+     "publisher": "Yahoo!ニュース",
+     "published": "2026-12-23"
+    },
+    {
+     "title": "ケンタッキー、最大1745万人分の情報流出か？ 「SaaSリスク」が浮き彫りに",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81X0xEa0V0ejN4c2RvVWhxTXpVSU1HemQ1NlRRbEJKMUhyQWh0WjNDWnNNMFNmN1FienBLYTh5WmxtWFhleEVCYlhpT2pFaUdIcURJRE9XdmxXWkNybFNjZVFFUzl6d3ExOS1IS29aemZzZw?oc=5",
+     "publisher": "ITmedia",
+     "published": "2026-12-23"
+    }
+   ],
+   "timeline": [],
+   "created_at": "2026-12-24T07:35:49+09:00",
+   "updated_at": "2026-12-24T07:35:49+09:00"
   },
   {
    "id": "2026-12-22-myna-portal-unauthorized-access",
@@ -98,9 +148,17 @@
      "published": "2026-12-22"
     }
    ],
-   "timeline": [],
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "note": "高砂市が、マイナポータルの一部の申請・照会機能が引き続き停止していると告知。原因の特定や情報流出の有無、復旧のめどは依然として示されていない。",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb1JiWjZJMm1PVWVISUVuQXRaM3ZRUVZNT3k5c0JTMHhWZUV1YzBhcHA2TWM5cUNXR2VIMkpqLUZNLTF4X3NjQm02cFBmaTREWkZRZEZNSF8zaHdMVW5MVE5ud3JFUjZTMHJZd3BibXF6cGU2azBsa0tSSTY4QWRIa1lIUXdHaXdaOUlBeFozSFN1anVzSUNiRjZGeTlNQU5pMHVpcUdDb1hvR2NG?oc=5",
+     "publisher": "高砂市",
+     "title": "マイナポータルの一部の申請・照会機能が停止しています"
+    }
+   ],
    "created_at": "2026-12-23T12:19:30+09:00",
-   "updated_at": "2026-12-23T12:19:30+09:00"
+   "updated_at": "2026-12-24T07:35:53+09:00"
   },
   {
    "id": "2026-12-21-smtb-bank-data-breach",
@@ -214,10 +272,24 @@
      "url": "https://www.security-next.com/194588",
      "publisher": "Security NEXT",
      "title": "「ServiceNow」や「iOS」の脆弱性悪用に注意喚起 - 米当局"
+    },
+    {
+     "date": "2026-12-23",
+     "note": "ServiceNowはAI Platformの複数の脆弱性に対処した修正を公開した。一部の脆弱性についてはゼロデイ攻撃が確認されている。",
+     "url": "https://www.security-next.com/194593",
+     "publisher": "Security NEXT",
+     "title": "「ServiceNow AI Platform」にクリティカル脆弱性 - 修正前に悪用も"
+    },
+    {
+     "date": "2026-12-24",
+     "note": "CISAは修正パッチの適用に加え、侵害の有無を確認するよう利用企業に求めている。",
+     "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news039.html",
+     "publisher": "ITmedia エンタープライズ",
+     "title": "パッチ適用で終わりではない ServiceNowの脆弱性、CISAが求める“侵害確認”"
     }
    ],
    "created_at": "2026-12-21T08:11:39+09:00",
-   "updated_at": "2026-12-23T12:19:34+09:00"
+   "updated_at": "2026-12-24T07:36:02+09:00"
   },
   {
    "id": "2026-12-21-keycloak-auth-bypass-exploited",
@@ -1876,10 +1948,17 @@
      "url": "https://www.security-next.com/194038",
      "publisher": "Security NEXT",
      "title": "Fortinet製品や「IIS」など悪用脆弱性4件に注意喚起 - 米当局"
+    },
+    {
+     "date": "2026-12-23",
+     "note": "TeamCityのエージェントとの通信プロトコルに権限設定の不備があり、遠隔から任意のコード実行が可能となる新たな脆弱性が報告された。CVE-2026-136858とは別件とみられる。",
+     "url": "https://scan.netsecurity.ne.jp/article/2026/12/23/57144.html",
+     "publisher": "ScanNetSecurity",
+     "title": "TeamCity のエージェントとの通信プロトコルにおける遠隔からの任意のコード実行が可能となる権限設定の不備（Scan Tech Report）"
     }
    ],
    "created_at": "2026-12-05T07:36:34+09:00",
-   "updated_at": "2026-12-13T07:37:02+09:00"
+   "updated_at": "2026-12-24T07:36:31+09:00"
   },
   {
    "id": "2026-12-03-foxconn-whitearmor-ransomware",
@@ -2948,10 +3027,17 @@
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMm1JWU9qVnRxWk0xTmhNd2xELVNtLWhxaGotc3loczFiXzFETXhKOTJBaG9rSWFoNjJ2UDVfQzdLTWdjVzhRbERoYldoSkVYdk5NUE5RX3Jrc0ZldzFWYVNxN0tEeW9BaGlUMklMWEkxbDRzWGlTX0FoazNpODFDaVJpR3lpc0tV?oc=5",
      "publisher": "Yahoo!ニュース",
      "title": "三木谷会長、36日ぶりのX投稿は楽天モバイルの宣伝だけ。楽天証券の情報漏えいに触れず批判が相次ぐ #エキスパートトピ"
+    },
+    {
+     "date": "2026-12-23",
+     "note": "楽天証券の情報漏えいを巡り、資産情報が流出した顧客5人が12月23日、1人当たり5万5000円の賠償を求めて東京地裁に集団提訴した。会社側が提示した2000円相当の見舞金では不十分としている。",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iTEZTWnRwVFdYZE11X0FKYWJodkZGaFpRTUhTRWstRGhWbVE4bjV6YmVLUWF0UGR3ekIwSTlQUVFhdnpObTJ0SExnd2hoT2lrXzhxdEx4dXZ5Ylp2UG1n?oc=5",
+     "publisher": "NHKニュース",
+     "title": "楽天証券情報漏えい問題 顧客5人が賠償求め東京地裁に集団提訴 | NHKニュース | サイバー攻撃、金融、裁判"
     }
    ],
    "created_at": "2026-11-21T07:37:12+09:00",
-   "updated_at": "2026-12-21T08:12:53+09:00"
+   "updated_at": "2026-12-24T07:36:51+09:00"
   },
   {
    "id": "2026-11-20-gss-government-breach",
