@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T07:37:26+09:00",
+ "generated_at": "2026-12-23T12:21:42+09:00",
  "incidents": [
   {
    "id": "2026-12-23-sompo-data-breach-27-million",
@@ -37,6 +37,70 @@
    "timeline": [],
    "created_at": "2026-12-23T07:36:34+09:00",
    "updated_at": "2026-12-23T07:36:34+09:00"
+  },
+  {
+   "id": "2026-12-22-myna-portal-unauthorized-access",
+   "event_date": "2026-12-22",
+   "category": "breach",
+   "region": "jp",
+   "severity": "critical",
+   "title": "マイナポータルに不正アクセス、転出届・パスポート申請など一部サービス停止 情報流出の有無は調査中",
+   "lead": "デジタル庁が運営する国のオンライン手続き窓口「マイナポータル」に不正アクセスがあり、転出届やパスポート申請、法人設立手続き、自治体への電子申請（ぴったりサービス）など一部サービスが停止した。デジタル庁は不正アクセスを検知して外部通信を遮断し、古川デジタル大臣が「調査を進める」と表明。情報流出の有無や影響範囲は調査中で、復旧のめどは立っていない。",
+   "cause": "マイナポータルへの不正アクセスを検知したことを受け、デジタル庁が外部との通信を遮断して一部機能を緊急停止した。侵入経路や原因、認証情報の不正取得の有無など技術的な詳細は現時点で公表されておらず、調査中とみられる。",
+   "impact": "転出届（引っ越し）やパスポート申請、法人設立の手続き、自治体への電子申請などがオンラインで行えない状態となっている。各自治体は利用者に対し、急ぎの手続きは窓口で行うよう呼びかけており、住民・事業者の行政手続きに広く支障が出ている。個人情報やマイナンバーの流出有無、影響を受けた件数は不明で、復旧時期も示されていない。",
+   "ai_angle": "AIの関与は確認されていない。行政手続きのデジタル一本化が進む中、基幹システムが停止した際に紙・窓口へ即座に迂回できる代替経路と、自治体職員が手続きを継続できる運用体制を平時から検証しておく必要がある。",
+   "tags": [
+    "政府",
+    "不正アクセス",
+    "サービス停止",
+    "マイナンバー"
+   ],
+   "keywords": [
+    "マイナポータル",
+    "デジタル庁",
+    "不正アクセス",
+    "ぴったりサービス",
+    "マイナンバー",
+    "電子申請",
+    "転出届",
+    "パスポート申請"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "「マイナポータル」一部サービスを停止 不正アクセス検知で",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tZ2o5OXZKZ3gyUm5KUGk2RmF0bDl0MGxRMkQtV0tTcEZrM2pRUDlLZDIxTkIzcFgxVmxIblRTdHg5WjJYRUZXbVJrQmI1ekN4eG1iYlFYazJZdHhnNVVR?oc=5",
+     "publisher": "NHKニュース",
+     "published": "2026-12-22"
+    },
+    {
+     "title": "マイナポータル、不正アクセスで一部停止 転居や法人設立手続きに影響",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkOWdQaXhDZTd6dlpQM21QSk5lekdJT0YtNm1iSFB3QWVHX0RnaHcwd2tRYVNoTVNEVzdMdkZVRmN1MVlFTU90WXI2dmlwRlY5V0VEVHUtdjRuSC1hSVdmbENkMDhlMTROYlhjbA?oc=5",
+     "publisher": "日本経済新聞",
+     "published": "2026-12-22"
+    },
+    {
+     "title": "「マイナポータル」に不正アクセス、転出届やパスポート申請などのサービス停止…復旧のめど立たず（読売新聞オンライン）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBscklpZzByelMyU2VMQ1hVWlZYQ0l3eW5PRVVnOXo3T2QzQU1nZDNWTnVDVmpVR3FVLVJlT2NRNjFzSzFCTGhsWlp2WnhPWjVnM1V6TGEwRXRzNTNjMFktUnZRLVFGV3lSbXZkX05vSi1kcUVKM0tsZFVPcDhDeWc?oc=5",
+     "publisher": "Yahoo!ニュース",
+     "published": "2026-12-22"
+    },
+    {
+     "title": "｢マイナポータル｣、不正アクセスで停止 引っ越しなど手続きできず [情報漏洩・個人情報流出の最新ニュース]",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xdlhYYjAtTjRLODhqQkJNSTB4RzJyRjZlRl9xR0ZpbTJITTJwblM2eG5vb0NSZWp6Z3BVakJNd2hsbXdiTFpXUmpIRGNsNjBrd192NnhqZjlMWkstNV9kN0J2QjlybmM?oc=5",
+     "publisher": "朝日新聞",
+     "published": "2026-12-22"
+    },
+    {
+     "title": "「マイナポータル」に不正アクセス、自治体への電子申請など停止 急ぎの手続きは窓口へ",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZS3F5QkhZbFJHcmFQZk04R2JWUVhOV0hCaDVQbzlNbVc5RlV0aGM5b1Fwam1VMm5DWFQwbXlDWmVPRGt6MHM2V0NYX0wwc3BDTXFFaDQ5eGRBblBLT1NMZ2VjWkdHbDQ?oc=5",
+     "publisher": "ケータイ Watch",
+     "published": "2026-12-22"
+    }
+   ],
+   "timeline": [],
+   "created_at": "2026-12-23T12:19:30+09:00",
+   "updated_at": "2026-12-23T12:19:30+09:00"
   },
   {
    "id": "2026-12-21-smtb-bank-data-breach",
@@ -143,10 +207,17 @@
      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
      "publisher": "CISA Advisories",
      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog"
+    },
+    {
+     "date": "2026-12-23",
+     "note": "CISAは12月22日、ServiceNowの脆弱性CVE-2026-138442に加え、iOSの脆弱性についても悪用が確認されているとして注意喚起を行った。",
+     "url": "https://www.security-next.com/194588",
+     "publisher": "Security NEXT",
+     "title": "「ServiceNow」や「iOS」の脆弱性悪用に注意喚起 - 米当局"
     }
    ],
    "created_at": "2026-12-21T08:11:39+09:00",
-   "updated_at": "2026-12-23T07:36:37+09:00"
+   "updated_at": "2026-12-23T12:19:34+09:00"
   },
   {
    "id": "2026-12-21-keycloak-auth-bypass-exploited",
@@ -274,9 +345,17 @@
      "published": "2026-12-19"
     }
    ],
-   "timeline": [],
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "note": "ドン・キホーテの電子マネー「majica」で、問い合わせ記録74万8,515件が漏えいしていたことが判明。不正アクセスにより複数のデータベースに侵入されていた。",
+     "url": "https://scan.netsecurity.ne.jp/article/2026/12/23/57140.html",
+     "publisher": "ScanNetSecurity",
+     "title": "ドンキの電子マネー「majica」の問い合わせ記録74万8,515件が漏えい 不正アクセス受け複数DBに侵入"
+    }
+   ],
    "created_at": "2026-12-21T07:37:51+09:00",
-   "updated_at": "2026-12-21T07:37:51+09:00"
+   "updated_at": "2026-12-23T12:19:38+09:00"
   },
   {
    "id": "2026-12-19-nojima-data-breach",
@@ -319,10 +398,17 @@
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lRkhaX2o1UjNDanpEdFNWUkpFNVpJWS1aVGhvcjhGTWR3bEVDMXJNR0RNMW9PRkk1OUZ3ZTdYY010TG5HRVV5bzdvM3NPRXlLbkFMMDFQeW5WVkNXdHpTVjhkUnlJQk1acDMyLWJjb2NOT2dGVEJVVTVneVU4UW8?oc=5",
      "publisher": "Yahoo!ニュース",
      "title": "ノジマ、会員情報が最大約1,848万件漏えい 11月に続く2度目の大規模事案、従業員も（ビジネス＋IT）"
+    },
+    {
+     "date": "2026-12-23",
+     "note": "ノジマは最大約1,848万件の会員情報漏えいを公表。流出した可能性がある情報に氏名やカード情報、パスワードは含まれないとしている。",
+     "url": "https://scan.netsecurity.ne.jp/article/2026/12/23/57139.html",
+     "publisher": "ScanNetSecurity",
+     "title": "ノジマ、最大約1,848万件の会員情報漏えいを公表 氏名やカード情報、パスワードは含まず"
     }
    ],
    "created_at": "2026-12-20T07:35:29+09:00",
-   "updated_at": "2026-12-21T07:38:03+09:00"
+   "updated_at": "2026-12-23T12:19:40+09:00"
   },
   {
    "id": "2026-12-19-poland-energy-cyberattack",
@@ -911,9 +997,17 @@
      "published": "2026-12-10"
     }
    ],
-   "timeline": [],
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "note": "全銀協が運営する全国銀行個人信用情報センターのインターネット本人申告・本人開示システムが不正アクセスを受けていたことが判明した。借り入れ情報の流出が懸念された事案の関連システムとみられる。",
+     "url": "https://scan.netsecurity.ne.jp/article/2026/12/23/57142.html",
+     "publisher": "ScanNetSecurity",
+     "title": "全国銀行個人信用情報センターのインターネット本人申告・本人開示システムに不正アクセス"
+    }
+   ],
    "created_at": "2026-12-11T07:38:07+09:00",
-   "updated_at": "2026-12-11T07:38:07+09:00"
+   "updated_at": "2026-12-23T12:19:58+09:00"
   },
   {
    "id": "2026-12-11-rakuten-securities-breach-1-6m",
@@ -2176,10 +2270,17 @@
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUHdjMzNrOWlJVmRYaC1fVkpfU3d5UTNWWTFVcGJkWGp5cXI2Mk0wTHBfV0pTLWdVeUo0UGxLR29UUTVpQXFyMmg2THlxUDd0NG9oNDZvNlYyenlOcVJPbEw4NGZ0TkJzSEVrWUlMMGJiVlNoOGJCYUNLbmd0UFVyTjFXZ091ZG42R1MyYWNFdkJ6Z3cwZGx6eXd3?oc=5",
      "publisher": "Pasquale Pillitteri",
      "title": "Apereo CAS、AIエージェントが脆弱性を悪用し3社に侵入"
+    },
+    {
+     "date": "2026-12-16",
+     "note": "Microsoftは正規ソフトウェアの更新機能を悪用した認証情報窃取攻撃にAIエージェントが使われた可能性を指摘し、5つの対応を示した。",
+     "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news041.html",
+     "publisher": "ITmedia エンタープライズ",
+     "title": "2時間足らずで7回書き換わるマルウェア 正規更新を悪用した認証情報窃取、Microsoftが示す5つの対応"
     }
    ],
    "created_at": "2026-11-28T07:35:49+09:00",
-   "updated_at": "2026-12-11T07:39:43+09:00"
+   "updated_at": "2026-12-23T12:20:35+09:00"
   },
   {
    "id": "2026-11-26-mext-breach-160k",
@@ -2899,9 +3000,17 @@
      "published": "2026-11-20"
     }
    ],
-   "timeline": [],
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "note": "12月23日までに、マイナポータルへの不正アクセスでサービスが一部停止し、利用者に影響が出ている。復旧の見通しは立っていないとされる。",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWczAtQXNtYS1ZQkFyRl92TUdnZ3V4QnpKYzJXWVNtNG5rZkJqWkp6Wm45UUZPWk9nSzctbDlIRGE3clV2SWZ5MEdoekNTcHVybDhNWQ?oc=5",
+     "publisher": "ABEMA TIMES",
+     "title": "マイナポータルに不正アクセス サービス一部停止で影響大 困る利用者 見通し立たず"
+    }
+   ],
    "created_at": "2026-11-21T07:37:12+09:00",
-   "updated_at": "2026-11-21T07:37:12+09:00"
+   "updated_at": "2026-12-23T12:21:27+09:00"
   },
   {
    "id": "2026-11-20-peach-yumirlink-breach",
@@ -3229,10 +3338,17 @@
      "url": "https://www.security-next.com/194116",
      "publisher": "Security NEXT",
      "title": "「nginx」のアップデートが公開 - 脆弱性6件を修正"
+    },
+    {
+     "date": "2026-12-23",
+     "note": "Tenableへの20の質問形式の解説記事が公開され、PHP2Shell・Java4Shellと並んでnginx2rootが取り上げられた。首相も対策を呼びかけたとされる。",
+     "url": "https://scan.netsecurity.ne.jp/article/2026/12/23/57143.html",
+     "publisher": "ScanNetSecurity",
+     "title": "首相も対策を呼びかけたあの脆弱性は何だったのか ～ PHP2Shell・Java4Shell・NGINX2Root【Tenableに20の質問】"
     }
    ],
    "created_at": "2026-11-19T07:37:15+09:00",
-   "updated_at": "2026-12-15T07:39:44+09:00"
+   "updated_at": "2026-12-23T12:21:30+09:00"
   },
   {
    "id": "2026-11-18-mufg-data-breach-8-million",

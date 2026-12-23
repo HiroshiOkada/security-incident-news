@@ -35,12 +35,12 @@ MODELS = [
     ).split(",")
     if m.strip()
 ]
-MAX_CANDIDATES = 70
+MAX_CANDIDATES = 80
 MAX_DIRECT = 42
 MAX_NEW_PER_RUN = 3
 CANDIDATE_WINDOW_HOURS = int(os.environ.get("CURATOR_WINDOW_HOURS", "96"))
 FOLLOWUP_WINDOW_DAYS = 45
-SKIP_TTL_DAYS = 5
+SKIP_TTL_DAYS = 3
 
 
 def now_jst() -> datetime:
@@ -119,6 +119,9 @@ def call_llm(messages: list[dict], max_tokens: int = 3600, temperature: float = 
 
 SELECTION_SYSTEM = """あなたは日本語メディアのセキュリティ編集長です。
 世界中の報道から「日本の読者に伝える価値のある重大インシデント」だけを選び、記事を書きます。
+
+【必ず採用するもの】
+- 国の基幹システム（マイナポータル、マイナンバー、政府共通基盤、自治体の基幹業務システム）への不正アクセス・障害。情報流出の有無や規模が未公表・調査中でも必ず採用し、severity は critical とする。サービス停止のみの段階でも、停止した手続きと影響範囲を impact に書く。
 
 【採用するもの】
 - 大規模な情報漏えい・不正アクセス（数万人以上、金融・通信・医療・政府・重要インフラ、大手企業の顧客情報など）
@@ -220,17 +223,42 @@ def make_id(event_date: str, slug: str, taken: set[str]) -> str:
     return candidate
 
 
+IMPORTANCE_KEYWORDS = [
+    ("マイナポータル", 45), ("マイナンバー", 45), ("デジタル庁", 35), ("政府", 18),
+    ("官公庁", 28), ("自治体", 16), ("国家", 12), ("重要インフラ", 25),
+    ("情報漏えい", 22), ("情報漏洩", 22), ("流出", 14), ("不正アクセス", 20),
+    ("ランサムウェア", 22), ("侵害", 12), ("サービス停止", 12), ("全面停止", 18),
+    ("億件", 25), ("万件", 16), ("大規模", 16), ("全顧客", 18), ("顧客情報", 12),
+    ("critical", 12), ("悪用", 16), ("ゼロデイ", 16), ("認証不要", 12),
+    ("data breach", 14), ("ransomware", 14), ("nationwide", 12), ("millions", 8),
+]
+
+
+def importance(item: dict) -> float:
+    hay = f"{item['title']} {item.get('summary', '')}".lower()
+    score = sum(w for k, w in IMPORTANCE_KEYWORDS if k in hay)
+    try:
+        hours = (now_jst() - datetime.fromisoformat(item["published"])).total_seconds() / 3600
+    except ValueError:
+        hours = CANDIDATE_WINDOW_HOURS
+    score += max(0.0, 30.0 - hours * 0.3)
+    return score
+
+
 def pick_candidates(raw_items: list[dict], processed: set[str]) -> list[dict]:
+    """重要度（事件の重さ＋新しさ）で候補を選ぶ。
+
+    単純な新着順だと、大量の記事に押し出されて重大事件が選定に一度も回らない
+    （例: マイナポータル不正アクセス）ため、重要な語を含む記事を優先して残す。
+    """
     cutoff = now_jst() - timedelta(hours=CANDIDATE_WINDOW_HOURS)
     pool = [
         it
         for it in raw_items
         if it["url"] not in processed and datetime.fromisoformat(it["published"]) >= cutoff
     ]
-    pool.sort(key=lambda i: i["published"], reverse=True)
-    direct = [it for it in pool if it.get("via") != "google"]
-    google = [it for it in pool if it.get("via") == "google"]
-    chosen = direct[:MAX_DIRECT] + google[: MAX_CANDIDATES - MAX_DIRECT]
+    pool.sort(key=importance, reverse=True)
+    chosen = pool[:MAX_CANDIDATES]
     chosen.sort(key=lambda i: i["published"], reverse=True)
     return chosen
 

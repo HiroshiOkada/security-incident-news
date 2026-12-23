@@ -98,6 +98,16 @@ GOOGLE_FEEDS = [
         "url": "https://news.google.com/rss/search?q=critical+vulnerability+exploited&hl=en-US&gl=US&ceid=US:en",
         "region": "world", "lang": "en", "use_item_source": True, "limit": 12, "google": True,
     },
+    {
+        "name": "Google News",
+        "url": "https://news.google.com/rss/search?q=%E3%83%9E%E3%82%A4%E3%83%8A%E3%83%9D%E3%83%BC%E3%82%BF%E3%83%AB&hl=ja&gl=JP&ceid=JP:ja",
+        "region": "jp", "lang": "ja", "use_item_source": True, "limit": 12, "google": True,
+    },
+    {
+        "name": "Google News",
+        "url": "https://news.google.com/rss/search?q=%E3%83%9E%E3%82%A4%E3%83%8A%E3%83%B3%E3%83%90%E3%83%BC+%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9&hl=ja&gl=JP&ceid=JP:ja",
+        "region": "jp", "lang": "ja", "use_item_source": True, "limit": 10, "google": True,
+    },
 ]
 
 ALL_FEEDS = FEEDS + GOOGLE_FEEDS
