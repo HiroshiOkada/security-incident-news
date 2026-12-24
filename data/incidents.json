@@ -1,6 +1,49 @@
 {
- "generated_at": "2026-12-24T07:37:21+09:00",
+ "generated_at": "2026-12-25T07:38:39+09:00",
  "incidents": [
+  {
+   "id": "2026-12-25-singapore-healthcare-breach-ai",
+   "event_date": "2026-12-25",
+   "category": "breach",
+   "region": "world",
+   "severity": "high",
+   "title": "シンガポールの医療機関で約110万人のデータ流出、AIが攻撃に悪用された可能性",
+   "lead": "シンガポールの医療グループ「NHG Health」で約110万人分の患者・職員情報が流出した可能性が明らかになった。同国の保健相は、攻撃者がAIツールを悪用した可能性があると述べており、医療機関を標的とした高度なサイバー攻撃の実態が浮き彫りになった。",
+   "cause": "第三者による不正アクセス。攻撃手法の詳細は調査中だが、保健相はAIを活用した攻撃の可能性に言及している。",
+   "impact": "約110万人分の個人情報（氏名、住所、診療記録など）が流出した可能性がある。被害規模はシンガポールの人口の約2割に相当し、医療情報の悪用リスクが懸念される。",
+   "ai_angle": "AIが攻撃に悪用された可能性が指摘されている。AIによる標的の選定や、フィッシングメールの自動生成などが行われたとみられる。AI時代の実務への示唆として、AIを使った攻撃の兆候を検知するための異常行動分析の導入が急務である。",
+   "tags": [
+    "healthcare",
+    "data-breach",
+    "ai-attack",
+    "singapore"
+   ],
+   "keywords": [
+    "NHG Health",
+    "Singapore",
+    "AI",
+    "healthcare breach",
+    "110万人"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "Singapore healthcare data breach impacts 1.1 million people",
+     "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+     "publisher": "BleepingComputer",
+     "published": "2026-12-25"
+    },
+    {
+     "title": "Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbXJoWWlZaUk5bEliVmd1UHR4algwMWFTeGFSZHJlTUZ5ank2NjVmdUU4OFRxRnA2dXhCWkgwUGlvY1NCNXQwMlhqVzBaYTRLUkhlNnota095UzByemRzYkRNcnY2b0xaVDNyUE92UFVlbU1zeTBwR1ZseUpfMkpyaWlzVDFyX2oyLTFtRnlxSGQyVWtUX0tzNGRxZEdwWlB4cUtwbHc3eFlmZS1ja2hRclhxd3NtbVJ2cDJONVpfWW5PTC1BM2JXM0VyMA?oc=5",
+     "publisher": "Reuters",
+     "published": "2026-12-25"
+    }
+   ],
+   "timeline": [],
+   "created_at": "2026-12-25T07:37:25+09:00",
+   "updated_at": "2026-12-25T07:37:25+09:00"
+  },
   {
    "id": "2026-12-23-sompo-data-breach-27-million",
    "event_date": "2026-12-23",
@@ -84,9 +127,17 @@
      "published": "2026-12-23"
     }
    ],
-   "timeline": [],
+   "timeline": [
+    {
+     "date": "2026-12-24",
+     "note": "KFC Japanは、不正アクセスを受けたのが同社アプリで利用する第三者のクラウド型データ分析サービスだったと公表し、流出対象はKFCアプリ利用者の個人情報と判明した。",
+     "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+     "publisher": "BleepingComputer",
+     "title": "KFC Japan warns of data breach affecting up to 17.45 million customers"
+    }
+   ],
    "created_at": "2026-12-24T07:35:49+09:00",
-   "updated_at": "2026-12-24T07:35:49+09:00"
+   "updated_at": "2026-12-25T07:37:28+09:00"
   },
   {
    "id": "2026-12-22-myna-portal-unauthorized-access",
@@ -286,10 +337,17 @@
      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news039.html",
      "publisher": "ITmedia エンタープライズ",
      "title": "パッチ適用で終わりではない ServiceNowの脆弱性、CISAが求める“侵害確認”"
+    },
+    {
+     "date": "2026-12-24",
+     "note": "12月24日時点でもServiceNow AI Platformの脆弱性を巡る悪用が継続していると複数メディアが報じ、攻撃が収束していないことが改めて示された。",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSzY1MDlpbWFJM2lGMDdJNTlhbmczS3piSTlUSXV2SFpaQkp1RjF2RjZUSGFYdXVLMmJwQWt6T3JhbWJqTDNEMklCcnhDcDc0Vmh5Rl9kOWdZWEhaSDdNWHRnY3ZCUmk5dzJRVTBmVXlSRThaLVhack01bnRicGNHRWRSYXg1Zk55OUVwNkdobS1NRXN2V015ejMzdW5DdTFfMlNKejdTZTNaMlBxSjVualdRVWRmZw?oc=5",
+     "publisher": "Techzine Global",
+     "title": "Critical vulnerability in ServiceNow’s AI platform actively exploited"
     }
    ],
    "created_at": "2026-12-21T08:11:39+09:00",
-   "updated_at": "2026-12-24T07:36:02+09:00"
+   "updated_at": "2026-12-25T07:37:41+09:00"
   },
   {
    "id": "2026-12-21-keycloak-auth-bypass-exploited",
@@ -424,10 +482,17 @@
      "url": "https://scan.netsecurity.ne.jp/article/2026/12/23/57140.html",
      "publisher": "ScanNetSecurity",
      "title": "ドンキの電子マネー「majica」の問い合わせ記録74万8,515件が漏えい 不正アクセス受け複数DBに侵入"
+    },
+    {
+     "date": "2026-12-24",
+     "note": "ドン・キホーテ親会社のPPIHは24日、電子マネー「majica」関連サーバがサイバー攻撃を受けたと改めて公表した。流出規模や原因の特定には至っていない。",
+     "url": "https://www.security-next.com/194602",
+     "publisher": "Security NEXT",
+     "title": "電子マネー「majica」関連サーバに不正アクセス - ドンキ親会社"
     }
    ],
    "created_at": "2026-12-21T07:37:51+09:00",
-   "updated_at": "2026-12-23T12:19:38+09:00"
+   "updated_at": "2026-12-25T07:37:44+09:00"
   },
   {
    "id": "2026-12-19-nojima-data-breach",
@@ -4229,10 +4294,17 @@
      "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
      "publisher": "Krebs on Security",
      "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites"
+    },
+    {
+     "date": "2026-12-23",
+     "note": "新たにUAE、トルコ、アルゼンチン、ベネズエラ、ナイジェリア、ジョージアのニュースサイト9件で、iPhoneのパスワードやメッセージ、暗号資産ウォレットを窃取する「Coruna」「DarkSword」攻撃チェーンが配信されていたとみられる。",
+     "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+     "publisher": "The Hacker News",
+     "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets"
     }
    ],
    "created_at": "2026-11-17T19:35:21+09:00",
-   "updated_at": "2026-11-20T07:36:58+09:00"
+   "updated_at": "2026-12-25T07:38:37+09:00"
   },
   {
    "id": "2026-11-13-check-point-php2shell-tsga",
