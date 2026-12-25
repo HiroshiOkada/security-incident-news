@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T07:38:39+09:00",
+ "generated_at": "2026-12-26T07:37:56+09:00",
  "incidents": [
   {
    "id": "2026-12-25-singapore-healthcare-breach-ai",
@@ -197,6 +197,12 @@
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZS3F5QkhZbFJHcmFQZk04R2JWUVhOV0hCaDVQbzlNbVc5RlV0aGM5b1Fwam1VMm5DWFQwbXlDWmVPRGt6MHM2V0NYX0wwc3BDTXFFaDQ5eGRBblBLT1NMZ2VjWkdHbDQ?oc=5",
      "publisher": "ケータイ Watch",
      "published": "2026-12-22"
+    },
+    {
+     "title": "マイナポータル関連システムに不正アクセス、約30万人分漏えいか 中断した申請データなど",
+     "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news090.html",
+     "publisher": "ITmedia エンタープライズ",
+     "published": "2026-12-25"
     }
    ],
    "timeline": [
@@ -206,10 +212,17 @@
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb1JiWjZJMm1PVWVISUVuQXRaM3ZRUVZNT3k5c0JTMHhWZUV1YzBhcHA2TWM5cUNXR2VIMkpqLUZNLTF4X3NjQm02cFBmaTREWkZRZEZNSF8zaHdMVW5MVE5ud3JFUjZTMHJZd3BibXF6cGU2azBsa0tSSTY4QWRIa1lIUXdHaXdaOUlBeFozSFN1anVzSUNiRjZGeTlNQU5pMHVpcUdDb1hvR2NG?oc=5",
      "publisher": "高砂市",
      "title": "マイナポータルの一部の申請・照会機能が停止しています"
+    },
+    {
+     "date": "2026-12-25",
+     "note": "根室市が、マイナポータルを利用した電子申請システムへの不正アクセスにより個人情報が漏えいした可能性があると告知。厚生労働省も一部機能停止に伴う関係手続の取扱いを周知した。",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbzh2WUhWZE1zTmE1STRCNVFzZUpmTzFPNFl5ZDFEZW9KMDdVeHlGTXJ2WXJQWE5hOXlQTzVZaFhHaTZ5b0ZCNVIzcmU5dm83VTd2WFlWVEVpWFBpSGRFaEtiTUI4NDhtdTlPR0RyU0tPQWxUcGJzX1BKZVVTczUtQU5RcUkxdXJUbGI4bWtyaG1LUWs?oc=5",
+     "publisher": "根室市",
+     "title": "マイナポータルを利用した電子申請システムへの不正アクセスによる個人情報の漏えいの可能性について|朝日にいちばん近い街"
     }
    ],
    "created_at": "2026-12-23T12:19:30+09:00",
-   "updated_at": "2026-12-24T07:35:53+09:00"
+   "updated_at": "2026-12-26T07:36:36+09:00"
   },
   {
    "id": "2026-12-21-smtb-bank-data-breach",
@@ -780,10 +793,17 @@
      "url": "https://www.jpcert.or.jp/at/2026/at260040.html",
      "publisher": "JPCERT/CC 注意喚起",
      "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起 (公開)"
+    },
+    {
+     "date": "2026-12-24",
+     "note": "Cisco Secure Firewall ASAおよびFTDについて、ヒープベースのバッファーオーバーフロー脆弱性が新たに報告された。前報のRCE脆弱性とは別件とみられる。",
+     "url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57145.html",
+     "publisher": "ScanNetSecurity",
+     "title": "Cisco Secure Firewall ASAおよびSecure FTDにヒープベースのバッファーオーバーフローの脆弱性"
     }
    ],
    "created_at": "2026-12-17T07:36:33+09:00",
-   "updated_at": "2026-12-18T07:35:57+09:00"
+   "updated_at": "2026-12-26T07:37:11+09:00"
   },
   {
    "id": "2026-12-15-justsystem-breach-148m",
@@ -1084,10 +1104,17 @@
      "url": "https://www.security-next.com/194038",
      "publisher": "Security NEXT",
      "title": "Fortinet製品や「IIS」など悪用脆弱性4件に注意喚起 - 米当局"
+    },
+    {
+     "date": "2026-12-24",
+     "note": "Eclypsiumの12月InfraTrust報告は、FortinetやF5、Cisco、Palo Alto Networks製ネットワーク機器を狙う攻撃を警告し、攻撃者がAIエージェントを用いて脆弱性を悪用する事例が増えていると指摘した。",
+     "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+     "publisher": "BleepingComputer",
+     "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks"
     }
    ],
    "created_at": "2026-12-11T07:38:07+09:00",
-   "updated_at": "2026-12-14T07:36:27+09:00"
+   "updated_at": "2026-12-26T07:37:20+09:00"
   },
   {
    "id": "2026-12-11-zenshinkyo-breach-8000",
@@ -1470,10 +1497,24 @@
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRjhUZmRoY0hpdXhTWmFiOEl2R3NBWkxPci1GbklLNHBobG5mMXdvNzA5UjJjalA4blFpMmhyQlNROGFoWHEzcmdfQ2Y1VVViNW1uZ2xxOUE0VXRTUW0tcTh2WW5GRjNlYjhxR0ZvYl92THBjTC1POExDdXlzTmFQVHVzci13RDVQRlh4ZkQwM3I0d0pKb00wRlBmTEtURll1?oc=5",
      "publisher": "合同会社ロケットボーイズ",
      "title": "米司法省（DOJ）にサイバー攻撃、廃止予定の旧システムを停止 NemesIISの悪用か、緊急通知データやクラウドの脆弱性情報流出の恐れ|セキュリティニュースのセキュリティ対策Lab"
+    },
+    {
+     "date": "2026-12-25",
+     "note": "法人向け集計サービス「アタボー5 on Azure」の顧客2社で、IISの脆弱性を突いた不正アクセスとランサムウェアの侵入が確認された。国内サービスへの被害が相次いでいる。",
+     "url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57169.html",
+     "publisher": "ScanNetSecurity",
+     "title": "法人向け集計サービス「アタボー5 on Azure」顧客2社でIISの脆弱性を突いた不正アクセスとランサムウェア侵入を確認"
+    },
+    {
+     "date": "2026-12-25",
+     "note": "Web請求サービス「EGG-NAVI」が不正アクセスを受け、NemesIIS脆弱性を悪用されていたことが判明した。国内の業務系サービスへの被害が広がっている。",
+     "url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57168.html",
+     "publisher": "ScanNetSecurity",
+     "title": "Web請求サービス「EGG-NAVI」に不正アクセス、NemesIISを悪用"
     }
    ],
    "created_at": "2026-12-10T07:36:52+09:00",
-   "updated_at": "2026-12-22T07:36:13+09:00"
+   "updated_at": "2026-12-26T07:37:23+09:00"
   },
   {
    "id": "2026-12-09-australia-post-breach-5-million",
@@ -3158,10 +3199,17 @@
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWczAtQXNtYS1ZQkFyRl92TUdnZ3V4QnpKYzJXWVNtNG5rZkJqWkp6Wm45UUZPWk9nSzctbDlIRGE3clV2SWZ5MEdoekNTcHVybDhNWQ?oc=5",
      "publisher": "ABEMA TIMES",
      "title": "マイナポータルに不正アクセス サービス一部停止で影響大 困る利用者 見通し立たず"
+    },
+    {
+     "date": "2026-12-25",
+     "note": "12月25日、根室市が、マイナポータルを利用した電子申請システムへの不正アクセスにより個人情報が漏えいした可能性があると公表した。",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbzh2WUhWZE1zTmE1STRCNVFzZUpmTzFPNFl5ZDFEZW9KMDdVeHlGTXJ2WXJQWE5hOXlQTzVZaFhHaTZ5b0ZCNVIzcmU5dm83VTd2WFlWVEVpWFBpSGRFaEtiTUI4NDhtdTlPR0RyU0tPQWxUcGJzX1BKZVVTczUtQU5RcUkxdXJUbGI4bWtyaG1LUWs?oc=5",
+     "publisher": "根室市",
+     "title": "マイナポータルを利用した電子申請システムへの不正アクセスによる個人情報の漏えいの可能性について|朝日にいちばん近い街"
     }
    ],
    "created_at": "2026-11-21T07:37:12+09:00",
-   "updated_at": "2026-12-23T12:21:27+09:00"
+   "updated_at": "2026-12-26T07:37:46+09:00"
   },
   {
    "id": "2026-11-20-peach-yumirlink-breach",
