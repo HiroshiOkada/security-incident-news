@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T07:37:56+09:00",
+ "generated_at": "2026-12-27T07:37:40+09:00",
  "incidents": [
   {
    "id": "2026-12-25-singapore-healthcare-breach-ai",
@@ -203,6 +203,18 @@
      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news090.html",
      "publisher": "ITmedia エンタープライズ",
      "published": "2026-12-25"
+    },
+    {
+     "title": "ベネッセに不正アクセス 全デジタルサービス停止（共同通信）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15YWpjU0xKSnNuLTN3bXp1b05MWEFDU0xoU1puV3RiSm56NzFmSTFVMkkwZHZUaUxmdDlaN1BKT0ZSZm5SSFFhQjVaTjJZX2dVbV9zYWlfdm1kVmtIbFVHYTZYeTB0N0dQZWdHRndrWms5ZTJMYi1Nemx5VEpHclE?oc=5",
+     "publisher": "Yahoo!ニュース",
+     "published": "2026-12-26"
+    },
+    {
+     "title": "ベネッセに不正アクセス 全デジタルサービス停止",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VRU9LeDhKYWFCWm1zTnJnb0dxSUkyVmRsZXBMS1lEdFVIM3Z2NlM2VElFNElwdmNueldEWHY4dlJNOEZnQVdfaVkwOHkxbExUYUtCc3FfSTFCajRodk0yQ3hCQ3hac3NudkRueDdlUFk?oc=5",
+     "publisher": "Excite エキサイト",
+     "published": "2026-12-26"
     }
    ],
    "timeline": [
@@ -219,10 +231,17 @@
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbzh2WUhWZE1zTmE1STRCNVFzZUpmTzFPNFl5ZDFEZW9KMDdVeHlGTXJ2WXJQWE5hOXlQTzVZaFhHaTZ5b0ZCNVIzcmU5dm83VTd2WFlWVEVpWFBpSGRFaEtiTUI4NDhtdTlPR0RyU0tPQWxUcGJzX1BKZVVTczUtQU5RcUkxdXJUbGI4bWtyaG1LUWs?oc=5",
      "publisher": "根室市",
      "title": "マイナポータルを利用した電子申請システムへの不正アクセスによる個人情報の漏えいの可能性について|朝日にいちばん近い街"
+    },
+    {
+     "date": "2026-12-26",
+     "note": "東京新聞は、不正アクセスの被害範囲が依然未確定で、制度への信頼が揺らいでいると報じた。原因の特定や情報流出の有無はなお調査中とみられる。",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzLUdaZ2x5Z2xmY2dQOVhoMjFRLXFhVjhqalpsMl9PMXdiVGxjWEd1MUt3bzM4UWk1WmwwWi1LcXJSUXh0THRqb1hsUWJRQjVRMG1v?oc=5",
+     "publisher": "東京新聞",
+     "title": "「システムの隙突かれた」マイナポータル不正アクセス 被害範囲も未確定…揺らぐ制度への信頼"
     }
    ],
    "created_at": "2026-12-23T12:19:30+09:00",
-   "updated_at": "2026-12-26T07:36:36+09:00"
+   "updated_at": "2026-12-27T07:36:40+09:00"
   },
   {
    "id": "2026-12-21-smtb-bank-data-breach",
@@ -502,10 +521,17 @@
      "url": "https://www.security-next.com/194602",
      "publisher": "Security NEXT",
      "title": "電子マネー「majica」関連サーバに不正アクセス - ドンキ親会社"
+    },
+    {
+     "date": "2026-12-26",
+     "note": "警視庁は26日、不正に付与されたmajicaポイントで高級ウイスキーなどを購入した中国籍の9人を逮捕。4500万円相当が付与され、12時間で1800万円相当を使用した。他企業の被害との関連も捜査中。",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RMy1TQlVHRVJlNmpPd2RBZVUwMzdnRGZOUzAzRXRrTG5ETkpIc0dKbFpLU1FrTW9razM2ZEVySGJzQzBPVGwwXzN3enQxdkl0X1VkZ21DdFVXa1BiTnVNTkdfajF5eTJuUXQyN2lGck83ZEdMWHJWMEZmbzdsYnc?oc=5",
+     "publisher": "Yahoo!ニュース",
+     "title": "ドンキ・majica不正アクセス“買い子”か 中国籍9人逮捕 4500万円相当付与され12時間で1800万円使用 他企業被害との関連も捜査 警視庁（TBS NEWS DIG Powered by JNN）"
     }
    ],
    "created_at": "2026-12-21T07:37:51+09:00",
-   "updated_at": "2026-12-25T07:37:44+09:00"
+   "updated_at": "2026-12-27T07:36:49+09:00"
   },
   {
    "id": "2026-12-19-nojima-data-breach",
@@ -1995,10 +2021,17 @@
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUVRBdEdtNFlGenVMaGhyQm1FX3BTd0RBZXpQR2dfaTF5UE9zZ2dacEhBa2JQRDg3WHlRU0ZST0tLWGdZWEI4d0Z3cVN4cjFuNjBSS0I2cEdYaW5uV2tpeDUwajgxNDRNZHA5d0MxSm00cWRyWkM2VGhRaFlZMGhWdWtxQ3BDVGRPRmtTYTZHTFUxY3Zsbm5Td9IBngFBVV95cUxPZkZuZk5ud2g3cDlMTjRfWEdTZWo2ZEJuUzF6Qk4tWXpUVElKMjNHOEh2d0Y2YjN6eC1pYlR1QXZtT2Y4aklkSG5JeUc5NUQwQ2Q4NWktOWhSN1RrMEpmUkkxMGxEVUJlTGxPd2xTS3VYcENvQXU5RlJfMTVGeTZLVUhucm0zeFZxUEdlNjFBNGRKMkZ4VVZCb1RNTVRHZw?oc=5",
      "publisher": "SecurityWeek",
      "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach"
+    },
+    {
+     "date": "2026-12-27",
+     "note": "AI駆動型サイバー攻撃「ARTEX」の名称が報じられ、フロリダ州の医療システムOrlando Healthも同攻撃でITシステムを停止したと確認した。DoorDash事案との直接の関連は現時点で明らかにされていない。",
+     "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+     "publisher": "BleepingComputer",
+     "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack"
     }
    ],
    "created_at": "2026-12-06T07:35:41+09:00",
-   "updated_at": "2026-12-09T07:36:58+09:00"
+   "updated_at": "2026-12-27T07:37:08+09:00"
   },
   {
    "id": "2026-12-04-jetbrains-teamcity-cve-2026-136858",
@@ -3206,10 +3239,17 @@
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbzh2WUhWZE1zTmE1STRCNVFzZUpmTzFPNFl5ZDFEZW9KMDdVeHlGTXJ2WXJQWE5hOXlQTzVZaFhHaTZ5b0ZCNVIzcmU5dm83VTd2WFlWVEVpWFBpSGRFaEtiTUI4NDhtdTlPR0RyU0tPQWxUcGJzX1BKZVVTczUtQU5RcUkxdXJUbGI4bWtyaG1LUWs?oc=5",
      "publisher": "根室市",
      "title": "マイナポータルを利用した電子申請システムへの不正アクセスによる個人情報の漏えいの可能性について|朝日にいちばん近い街"
+    },
+    {
+     "date": "2026-12-26",
+     "note": "マイナポータルへの不正アクセスについて、被害範囲は依然として確定しておらず、「システムの隙を突かれた」として制度への信頼が揺らいでいると報じられている。",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzLUdaZ2x5Z2xmY2dQOVhoMjFRLXFhVjhqalpsMl9PMXdiVGxjWEd1MUt3bzM4UWk1WmwwWi1LcXJSUXh0THRqb1hsUWJRQjVRMG1v?oc=5",
+     "publisher": "東京新聞",
+     "title": "「システムの隙突かれた」マイナポータル不正アクセス 被害範囲も未確定…揺らぐ制度への信頼"
     }
    ],
    "created_at": "2026-11-21T07:37:12+09:00",
-   "updated_at": "2026-12-26T07:37:46+09:00"
+   "updated_at": "2026-12-27T07:37:32+09:00"
   },
   {
    "id": "2026-11-20-peach-yumirlink-breach",
