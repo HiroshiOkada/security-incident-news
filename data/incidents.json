@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T07:37:40+09:00",
+ "generated_at": "2026-12-28T07:38:13+09:00",
  "incidents": [
   {
    "id": "2026-12-25-singapore-healthcare-breach-ai",
@@ -241,7 +241,7 @@
     }
    ],
    "created_at": "2026-12-23T12:19:30+09:00",
-   "updated_at": "2026-12-27T07:36:40+09:00"
+   "updated_at": "2026-12-28T07:36:43+09:00"
   },
   {
    "id": "2026-12-21-smtb-bank-data-breach",
@@ -1525,6 +1525,13 @@
      "title": "米司法省（DOJ）にサイバー攻撃、廃止予定の旧システムを停止 NemesIISの悪用か、緊急通知データやクラウドの脆弱性情報流出の恐れ|セキュリティニュースのセキュリティ対策Lab"
     },
     {
+     "date": "2026-12-24",
+     "note": "NemesIIS脆弱性の悪用後に観測された攻撃活動について、wizSafe Security Signalが報告した。悪用後の攻撃活動に着目した内容とみられる。",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5PMUVlTU0wNGFOMkJmbTNiMkNNcG9pV0FOV3JGSDkyVGF5eGI3c3FpZzZEZ1BSaUtVSmItZ242dG5qTjhkcG5fdHo2YWJsWjhlalFrMExNZw?oc=5",
+     "publisher": "wizSafe Security Signal",
+     "title": "NemesIIS 脆弱性の悪用後に観測された攻撃活動"
+    },
+    {
      "date": "2026-12-25",
      "note": "法人向け集計サービス「アタボー5 on Azure」の顧客2社で、IISの脆弱性を突いた不正アクセスとランサムウェアの侵入が確認された。国内サービスへの被害が相次いでいる。",
      "url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57169.html",
@@ -1540,7 +1547,7 @@
     }
    ],
    "created_at": "2026-12-10T07:36:52+09:00",
-   "updated_at": "2026-12-26T07:37:23+09:00"
+   "updated_at": "2026-12-28T07:37:01+09:00"
   },
   {
    "id": "2026-12-09-australia-post-breach-5-million",
@@ -2154,10 +2161,17 @@
      "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
      "publisher": "SecurityWeek",
      "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt"
+    },
+    {
+     "date": "2026-12-28",
+     "note": "攻撃グループ「WhiteArmor」が新たに化学大手ライオンデルバセルへの攻撃を主張したと追跡機関が報告。鴻海への1500万ドル要求は未解決のままで、同グループの活動継続が浮き彫りとなった。",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTnJQQWVoMXVNVzlJTzJhZjZOckg4anp0Uks1Qk9DV3VfdkwtMmZ5b0JnUUNzMWxWZWJ3bE5mVjVKX05YY291VjZMTkVwUXhQNkJBeThkcVBJMHpOcnFXQkJRaWJSZktHMFhlSEdqZUlnVW1LS3p5SV9NTmRFRE5pREkydU5PY19HX0xvVHdPY3AyVTRMY0ItNWdLS19wOUxOT1BJ?oc=5",
+     "publisher": "CEO Economy",
+     "title": "Ransomware group WhiteArmor claims attack on chemical giant LyondellBasell, trackers report"
     }
    ],
    "created_at": "2026-12-03T07:39:20+09:00",
-   "updated_at": "2026-12-04T07:39:37+09:00"
+   "updated_at": "2026-12-28T07:37:15+09:00"
   },
   {
    "id": "2026-12-02-canada-ai-attacks-nexcol-dwp",
@@ -3752,10 +3766,17 @@
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ0NxZFFna2pZcjNhTjRVQllGbWdHa3k0b1Bkd2hLUnJYbUdJTHlEYmNzcUdLOGNaVGtfUHg0czBLTjVOUlZHemVlTk9CX1BFZW10Q3ZLeHp5SjhnWjhvSUFOMkRNb0tUUk1TaXRIUFdXRXBnYmZXMU9VNm1vZlNKSHBMZXJBcDFHQjhWa3JZWTRXdw?oc=5",
      "publisher": "Reuters",
      "title": "三井住友信託銀、暗証番号850件漏えいの可能性 不正アクセスで"
+    },
+    {
+     "date": "2026-12-27",
+     "note": "2026年の個人情報漏えい件数が約6億件に達し、過去最多で前年の19倍に激増したことが判明。KARTE関連の漏えいが大きく影響したとみられる。",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GY0o5MFhuel80b3BBUWFsRHVEd0g2cFNGbFBqblBoYm9yUkdHX0E2U3hmd1ZIdjdHQnB4QVByeWZvaDM5WUctMVVSUHl0R3VvYW13?oc=5",
+     "publisher": "東京新聞",
+     "title": "今年の個人情報漏えい６億件に 過去最多、昨年の１９倍に激増"
     }
    ],
    "created_at": "2026-11-19T00:13:44+09:00",
-   "updated_at": "2026-12-22T07:38:25+09:00"
+   "updated_at": "2026-12-28T07:38:10+09:00"
   },
   {
    "id": "2026-11-18-puppet-enterprise-rce-cve-2026-115731",
