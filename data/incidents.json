@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T07:38:13+09:00",
+ "generated_at": "2026-12-29T07:37:52+09:00",
  "incidents": [
   {
    "id": "2026-12-25-singapore-healthcare-breach-ai",
@@ -238,10 +238,17 @@
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzLUdaZ2x5Z2xmY2dQOVhoMjFRLXFhVjhqalpsMl9PMXdiVGxjWEd1MUt3bzM4UWk1WmwwWi1LcXJSUXh0THRqb1hsUWJRQjVRMG1v?oc=5",
      "publisher": "東京新聞",
      "title": "「システムの隙突かれた」マイナポータル不正アクセス 被害範囲も未確定…揺らぐ制度への信頼"
+    },
+    {
+     "date": "2026-12-29",
+     "note": "デジタル庁は、マイナポータルの全機能停止が1月4日朝まで続く見込みだと明らかにした。マイナ保険証は利用可能で、マイナンバー総合問い合わせは年末年始も受け付ける。関連システムで30万人分の情報が流出した可能性があるという。",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lQWZuYUZ6RVZNM1dmeGF2Sl9nZ2Z6QW0tMk9DX1hWd0pJT24yNXpESzZTRFU1YWgzZHBiTW51dldweDRPRjktNVdDMG80RFItUWlHTmhXYWNSTDh6STBRYThYY3ZRNkF6cmtsVw?oc=5",
+     "publisher": "日本経済新聞",
+     "title": "マイナンバー総合問い合わせ、年末年始も受け付け マイナポータル停止"
     }
    ],
    "created_at": "2026-12-23T12:19:30+09:00",
-   "updated_at": "2026-12-28T07:36:43+09:00"
+   "updated_at": "2026-12-29T07:36:46+09:00"
   },
   {
    "id": "2026-12-21-smtb-bank-data-breach",
@@ -3260,10 +3267,17 @@
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzLUdaZ2x5Z2xmY2dQOVhoMjFRLXFhVjhqalpsMl9PMXdiVGxjWEd1MUt3bzM4UWk1WmwwWi1LcXJSUXh0THRqb1hsUWJRQjVRMG1v?oc=5",
      "publisher": "東京新聞",
      "title": "「システムの隙突かれた」マイナポータル不正アクセス 被害範囲も未確定…揺らぐ制度への信頼"
+    },
+    {
+     "date": "2026-12-29",
+     "note": "デジタル庁は、マイナポータル関連で約30万人分の情報が流出した可能性を発表。全機能は1月4日朝まで停止される。",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lQWZuYUZ6RVZNM1dmeGF2Sl9nZ2Z6QW0tMk9DX1hWd0pJT24yNXpESzZTRFU1YWgzZHBiTW51dldweDRPRjktNVdDMG80RFItUWlHTmhXYWNSTDh6STBRYThYY3ZRNkF6cmtsVw?oc=5",
+     "publisher": "日本経済新聞",
+     "title": "マイナンバー総合問い合わせ、年末年始も受け付け マイナポータル停止"
     }
    ],
    "created_at": "2026-11-21T07:37:12+09:00",
-   "updated_at": "2026-12-27T07:37:32+09:00"
+   "updated_at": "2026-12-29T07:37:45+09:00"
   },
   {
    "id": "2026-11-20-peach-yumirlink-breach",
