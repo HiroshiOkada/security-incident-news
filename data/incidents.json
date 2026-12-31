@@ -1,6 +1,139 @@
 {
- "generated_at": "2026-12-31T07:36:41+09:00",
+ "generated_at": "2027-01-01T07:36:43+09:00",
  "incidents": [
+  {
+   "id": "2027-01-01-virginia-ai-cyberattacks-emergency",
+   "event_date": "2027-01-01",
+   "category": "breach",
+   "region": "world",
+   "severity": "high",
+   "title": "バージニア州、AI活用サイバー攻撃の激化で非常事態宣言 州機関が標的に",
+   "lead": "米バージニア州のアビゲイル・スパンバーガー知事は1日、州機関を標的としたAIを活用したサイバー攻撃の激化を受け、非常事態を宣言した。攻撃は人工知能（AI）によって増幅・自動化されており、州政府のサービスに広範な影響を及ぼしているとみられる。",
+   "cause": "攻撃者はAIを活用して攻撃を自動化・増強しており、州機関のシステムに対する不正アクセスやサービス妨害を試みている。具体的な攻撃手法や侵入経路は調査中だが、AIによる標的の選定や攻撃の最適化が行われている可能性が指摘されている。",
+   "impact": "バージニア州の複数の州機関が標的となり、行政サービスの一部に支障が生じている。非常事態宣言により、州はリソースを動員して対応を加速するが、被害の全容はまだ明らかになっていない。AIによる攻撃の高速化・大規模化が懸念される。",
+   "ai_angle": "本事件はAIが攻撃に積極的に活用された事例であり、攻撃者はAIを用いて攻撃の自動化・最適化を行っている。AI時代のセキュリティ対策として、防御側もAIを活用した脅威検知・自動対応の導入を急ぐ必要がある。",
+   "tags": [
+    "AI攻撃",
+    "非常事態宣言",
+    "州政府",
+    "バージニア州"
+   ],
+   "keywords": [
+    "Virginia",
+    "state of emergency",
+    "AI cyberattacks",
+    "Abigail Spanberger",
+    "state agencies"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+     "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+     "publisher": "BleepingComputer",
+     "published": "2027-01-01"
+    }
+   ],
+   "timeline": [],
+   "created_at": "2027-01-01T07:35:50+09:00",
+   "updated_at": "2027-01-01T07:35:50+09:00"
+  },
+  {
+   "id": "2027-01-01-france-id-website-suspended-breach",
+   "event_date": "2027-01-01",
+   "category": "breach",
+   "region": "world",
+   "severity": "high",
+   "title": "フランス、身分証明書・パスポート申請サイトをデータ漏えいで停止 前例のない攻撃波",
+   "lead": "フランス政府は1日、身分証明書（ID）とパスポートのオンライン申請サイトをデータ漏えいを受けて停止した。首相は「前例のない規模のサイバー攻撃の波」が公共サービスを混乱させていると警告しており、税務サイトの停止や運転免許申請の中断も発生している。",
+   "cause": "身分証明書・パスポート申請サイトへの不正アクセスにより、申請者の個人情報が漏えいした。攻撃の詳細は調査中だが、政府は一連の攻撃が組織的かつ大規模であるとみている。税務サイトなど他の政府サイトも同時期に標的となった。",
+   "impact": "ID・パスポート申請サイトは少なくとも月曜日まで停止。税務サイトや運転免許申請サービスも影響を受けており、国民の行政手続きに広範な支障が生じている。漏えいした情報の規模や内容はまだ公表されていない。",
+   "ai_angle": "AIの関与は確認されていないが、フランス政府は一連の攻撃を「前例のない」と表現しており、AIによる攻撃の自動化・高速化が背景にある可能性が指摘されている。AI時代の政府システムの防御強化が急務であることを示す事例。",
+   "tags": [
+    "政府サイト",
+    "データ漏えい",
+    "フランス",
+    "ID"
+   ],
+   "keywords": [
+    "France",
+    "ID card",
+    "passport",
+    "data breach",
+    "cyberattacks",
+    "public services",
+    "Sébastien Lecornu"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "France suspends ID agency's online services until Monday after data breach",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS3J0MXJjSWF2OTZYaU5rdDlscU1iLU9lajh6dUZmbzlPbnd1cVFiNTVaR0NYYTZaOVp4aVRwOUliUTBvUDc2aG5NdGZubWdRREYzUGRsa1B3LWQxd0NZZ1pBVVB2VldGTElOUU1qS0VwYmdVR0RNM1RkYTRjVDc5RXpTWGptc2tuTFpYQnh3bDNZNDNDZGt4blR0NG9DamJQZUk1dGtQbEJ5UQ?oc=5",
+     "publisher": "Reuters",
+     "published": "2027-01-01"
+    },
+    {
+     "title": "France suspends ID card and passport website after data breach",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOV2VuMTg0X0swZmNiSUpYX05pTGpXdzNYeDJkRkVpLTVTRDRaRHpia1BwczVOSmFwY0tXckNRU0VXeUJrZkl3NVZuMGM1bTBsRkZ0WWZDSFdJbVpuRk0zc25EWW9tUHlDSFlEcGRyMmZiak9wSlM4VlZmTndCSmRKeEpJd2RKdlRDMy1BRE9fN1p4MXdhNExQclVJeFd6NjFKLVBIM3NqbkxUZ0NoMHJsTm0yRXJWSDFTMDRKOUpsQjNta2FCT3BseERB?oc=5",
+     "publisher": "Le Monde.fr",
+     "published": "2027-01-01"
+    },
+    {
+     "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+     "url": "https://therecord.media/france-cyberattacks-website-offline",
+     "publisher": "The Record",
+     "published": "2026-12-31"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2027-01-01",
+     "note": "仏検察当局は、年末の一連のサイバー攻撃について同一のハッカーが関与した疑いがあると発表した。攻撃の全容解明には至っていない。",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWGhZM0RXRkpEaGxBZVl1ODlfbktwTWhzN19HVjVDME90bUVMc1YzYVVHX2RzeFpOZUkwRzY1aXEtN1MwRjdjcTkyS1QzNmI3NFlSeFRVZDZlaHBKSlAxUmt2bHNaWU9QLVRHaXlSdThmeDNxZGhtSWIwNk9HOGRLNWY4c1BMcVd1MllKeVFvTWNDSTc3eVMydXVOY3lzdjZ2UTV1eXZna1dja2ljeFlGQVdrdnBzd050?oc=5",
+     "publisher": "France 24",
+     "title": "France prosecutors say suspect same hacker behind holiday cyberattacks"
+    }
+   ],
+   "created_at": "2027-01-01T07:35:50+09:00",
+   "updated_at": "2027-01-01T07:36:40+09:00"
+  },
+  {
+   "id": "2026-12-31-european-banks-ai-cyberattacks",
+   "event_date": "2026-12-31",
+   "category": "breach",
+   "region": "world",
+   "severity": "high",
+   "title": "欧州18行がサイバー攻撃でオンラインサービスを停止 AI活用攻撃への懸念高まる",
+   "lead": "欧州6カ国で少なくとも18の銀行が過去2週間以内にオンラインサービスを制限した。一部は実際にセキュリティ侵害を受け、他は予防措置として停止したもので、AIを活用したサイバー攻撃が金融部門に広範な混乱を引き起こす可能性への懸念が高まっている。",
+   "cause": "AIを活用したサイバー攻撃の急増を受け、銀行はオンラインサービスの一部または全部を停止。一部の銀行では実際に不正アクセスやデータ漏えいが発生したが、多くは予防的な措置としてサービスを制限した。攻撃の具体的な手法は調査中。",
+   "impact": "欧州6カ国（国名は未公表）の18行以上の銀行が影響を受け、顧客はオンラインバンキングやモバイルアプリを利用できない状態が続いている。金融取引の遅延や混乱が生じており、AIによる攻撃の高速化・大規模化への警戒が強まっている。",
+   "ai_angle": "本事件はAIが攻撃に活用された事例であり、AIによる攻撃の自動化・高速化が金融機関のサービス停止を余儀なくさせた。AI時代の金融セキュリティでは、防御側もAIを活用したリアルタイム検知・自動対応の導入が不可欠である。",
+   "tags": [
+    "銀行",
+    "オンラインサービス停止",
+    "AI攻撃",
+    "欧州"
+   ],
+   "keywords": [
+    "European banks",
+    "online services",
+    "AI cyberattacks",
+    "financial sector",
+    "service disruption"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "European banks shut off online services as cyberattacks surge",
+     "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+     "publisher": "The Record",
+     "published": "2026-12-31"
+    }
+   ],
+   "timeline": [],
+   "created_at": "2027-01-01T07:35:50+09:00",
+   "updated_at": "2027-01-01T07:35:50+09:00"
+  },
   {
    "id": "2026-12-30-google-gemini4-source-code-leak",
    "event_date": "2026-12-30",
@@ -55,10 +188,17 @@
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xWkhnSkNmRm9NLThLaHExak9QX1V3UVhhMF9Qd2NGckozQ1c1RzdkejgyUWthdlhvTlZXMzAwZkQ0M1hMbm5kUVJNVE55Ym9FelUtTkZNcGRtTDd2TUJ3UXNzNGVPYlRBY2w3MlRpM1ZhWVpseG00US1XaldNWTDSAYQBQVVfeXFMTTNXYndQQy1PMldySHh0RmVWS3ZZNWstY1ljbXRwTFdlY1VUckFSdWhuSVhyT2xNWGFsNElqVmJWUVNkUDJfT1hxSERNODU2QkRxUzkwMnl3enJXV1Y1XzhSRDFsa0hndTg0RkIxcG9wUmZqdEJ4SnFqYnd0OGQ5aE1YNjI2?oc=5",
      "publisher": "The Hill",
      "title": "Schumer calls for AI guardrails after Google data breach"
+    },
+    {
+     "date": "2027-01-01",
+     "note": "GoogleのAIコード流出とほぼ同時期に、Anthropicもサイバー攻撃を受けていたことを同社が確認した。ただし同社への攻撃はいずれも失敗に終わったという。",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+     "publisher": "BleepingComputer",
+     "title": "Anthropic confirms failed cyberattacks amid Google AI breach"
     }
    ],
    "created_at": "2026-12-31T07:35:34+09:00",
-   "updated_at": "2026-12-31T07:36:41+09:00"
+   "updated_at": "2027-01-01T07:35:51+09:00"
   },
   {
    "id": "2026-12-25-singapore-healthcare-breach-ai",
@@ -3362,10 +3502,17 @@
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lQWZuYUZ6RVZNM1dmeGF2Sl9nZ2Z6QW0tMk9DX1hWd0pJT24yNXpESzZTRFU1YWgzZHBiTW51dldweDRPRjktNVdDMG80RFItUWlHTmhXYWNSTDh6STBRYThYY3ZRNkF6cmtsVw?oc=5",
      "publisher": "日本経済新聞",
      "title": "マイナンバー総合問い合わせ、年末年始も受け付け マイナポータル停止"
+    },
+    {
+     "date": "2026-12-31",
+     "note": "マイナポータルへの不正アクセスによる住民サービスの停止が続き、年末年始も問い合わせを受け付けるなど、影響の長期化が懸念されている。",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIUEU3UVdJU3RjTU0yZnluSmhCakRiOVNfdWdaQ3NYU0pOYmxjWkRjRkQwWGRBa2JpSVA5ZHQzc0RuVzc5a05DeTlZdmVQcGpVTmZHVVNBVko0NWJyd2c?oc=5",
+     "publisher": "新潟日報",
+     "title": "マイナポータル不正アクセスで住民サービス停止、影響長期化も 年末年始も問い合わせ受付"
     }
    ],
    "created_at": "2026-11-21T07:37:12+09:00",
-   "updated_at": "2026-12-29T07:37:45+09:00"
+   "updated_at": "2027-01-01T07:36:27+09:00"
   },
   {
    "id": "2026-11-20-peach-yumirlink-breach",
@@ -3600,10 +3747,24 @@
      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
      "publisher": "The Hacker News",
      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts"
+    },
+    {
+     "date": "2026-12-30",
+     "note": "米CISAは12月30日、活発な悪用の証拠があるとして、VMware vCenterやTrellix HX、PaperCut NG/MFに影響する8件の脆弱性をKEVカタログに追加した。",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+     "publisher": "CISA Advisories",
+     "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog"
+    },
+    {
+     "date": "2026-12-31",
+     "note": "vCenterのsendmailワークフローに起因する高深刻度の認証済みコマンドインジェクション（CVE-2026-149566）が悪用され、2カ月で3件目の悪用確認事例となった。",
+     "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+     "publisher": "SecurityWeek",
+     "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months"
     }
    ],
    "created_at": "2026-11-20T07:35:57+09:00",
-   "updated_at": "2026-12-23T07:37:16+09:00"
+   "updated_at": "2027-01-01T07:36:29+09:00"
   },
   {
    "id": "2026-11-19-nginx-cve-2026-123007",
