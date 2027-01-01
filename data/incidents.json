@@ -1,6 +1,43 @@
 {
- "generated_at": "2027-01-01T07:36:43+09:00",
+ "generated_at": "2027-01-02T07:36:57+09:00",
  "incidents": [
+  {
+   "id": "2027-01-01-e-store-breach-service-suspension",
+   "event_date": "2027-01-01",
+   "category": "breach",
+   "region": "jp",
+   "severity": "high",
+   "title": "Eストアー、全6サービスを停止 不正アクセスで情報流出の可能性",
+   "lead": "ECサイト構築プラットフォーム「ショップサーブ」などを運営するEストアーは、不正アクセスを受け全6サービスを停止したと発表した。顧客情報が流出した可能性があり、影響範囲の調査が急がれている。",
+   "cause": "同社のシステムへの不正アクセスにより、顧客情報が外部に流出した可能性がある。詳細な侵入経路は調査中だが、攻撃者は何らかの脆弱性または認証情報を悪用したとみられる。",
+   "impact": "ショップサーブを含む全6サービスが停止。ECサイト運営者やその顧客への影響は不明だが、多くのオンラインショップが利用するプラットフォームであるため、広範囲にわたる業務停止や情報漏えいのリスクがある。",
+   "ai_angle": "AIの関与は確認されていない。本件は、ECプラットフォーム事業者が標的となった典型的な不正アクセスであり、AIによる攻撃の自動化や高度化が進む中、事業者はAIを活用した異常検知やインシデント対応の迅速化を検討すべきである。",
+   "tags": [
+    "不正アクセス",
+    "情報流出",
+    "サービス停止",
+    "ECサイト"
+   ],
+   "keywords": [
+    "Eストアー",
+    "ショップサーブ",
+    "不正アクセス",
+    "情報流出",
+    "サービス停止"
+   ],
+   "status": "ongoing",
+   "sources": [
+    {
+     "title": "Eストアーがショップサーブ含む全6サービスを停止、不正アクセスで情報流出の可能性",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZVjByRTdpckcxbXJoVWFmTC0yZW9yRjMwdEtQRjJqYi1udkRleDgyOXJ0VHFjRnlRY19sbjM1MzEzNnhxSWZubUlIcmd2RFZhenc?oc=5",
+     "publisher": "サイバーセキュリティ.com",
+     "published": "2027-01-01"
+    }
+   ],
+   "timeline": [],
+   "created_at": "2027-01-02T07:35:38+09:00",
+   "updated_at": "2027-01-02T07:35:38+09:00"
+  },
   {
    "id": "2027-01-01-virginia-ai-cyberattacks-emergency",
    "event_date": "2027-01-01",
@@ -3761,10 +3798,17 @@
      "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
      "publisher": "SecurityWeek",
      "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months"
+    },
+    {
+     "date": "2027-01-01",
+     "note": "米CISAは、vCenterのsendmailワークフローに起因する認証済みコマンドインジェクションCVE-2026-149566をKEVカタログに追加し、実際の悪用を確認したと明らかにした。",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcFVHUndiQWpfMkMtTUMySmhxczVkQV9sQmU3dldkbmpSZV9TWmhyVmNzaVBEdVpMdktOY0NuMlZBWUFBMkJDMWtuRGNnOUJOMV96VmhBaHdDSnowUDlFT3lVdDZvYUxyb3ZDaGI2TjZYQkVjdml6bkEtN3g3aDlUYVhSWW8tYkdOWERfbmNJRlctWk9UTUtEMFRsM0I2UQ?oc=5",
+     "publisher": "合同会社ロケットボーイズ",
+     "title": "VMware vCenterの脆弱性で悪用を確認 米CISAがメール送信処理の「CVE-2026-149566」をKEVに追加"
     }
    ],
    "created_at": "2026-11-20T07:35:57+09:00",
-   "updated_at": "2027-01-01T07:36:29+09:00"
+   "updated_at": "2027-01-02T07:36:56+09:00"
   },
   {
    "id": "2026-11-19-nginx-cve-2026-123007",
